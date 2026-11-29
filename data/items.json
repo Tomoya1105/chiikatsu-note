@@ -1512,7 +1512,7 @@
   "time": "",
   "updatedAt": "2026-11-04",
   "srcType": "official",
-  "verifiedAt": "2026-11-27",
+  "verifiedAt": "2026-11-29",
   "srcs": [
    "https://www.inside-games.jp/article/2026/11/04/190359.html"
   ],
@@ -3980,7 +3980,7 @@
   "q": "ちいかわ ウエハース エールカードコレクション",
   "src": "https://www.bandai.co.jp/candy/products/2026/4570117930188000.html",
   "srcType": "partner",
-  "verifiedAt": "2026-11-27",
+  "verifiedAt": "2026-11-29",
   "note": "メタリックに輝くキラキラカード全25種（うちシークレット1種）入りのウエハース。2026年12月発売予定（日付は未発表）。",
   "autoAdded": true,
   "addedAt": "2026-10-15",
@@ -7440,7 +7440,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_anrt/index.html"
   ],
-  "verifiedAt": "2026-11-27",
+  "verifiedAt": "2026-11-29",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-14",
@@ -7466,7 +7466,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_ahny/index.html"
   ],
-  "verifiedAt": "2026-11-27",
+  "verifiedAt": "2026-11-29",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-14",
@@ -7662,7 +7662,7 @@
   "q": "",
   "src": "https://www.chiikawamogumogu.jp/2026/11/17/post-2782/",
   "srcType": "official",
-  "verifiedAt": "2026-11-27",
+  "verifiedAt": "2026-11-29",
   "how": [
    "11/30(月)からは毎日、入店にデジタルチケットの事前取得が必要",
    "入店予約（先着）はちいかわもぐもぐ本舗のLINE公式アカウントで、来店前日の夜20時から受付",
@@ -8601,7 +8601,7 @@
   "srcs": [
    "https://www.sej.co.jp/cmp/ck2612/"
   ],
-  "verifiedAt": "2026-11-27",
+  "verifiedAt": "2026-11-29",
   "how": [
    "セブン‐イレブンの店頭で予約（申込期間 12/3(木)10:01〜12/18(金)）。詳しくは店頭のチラシで",
    "ちいかわ・ハチワレ・うさぎの3種から選べる。各5,000個限定で、予定数に達したら終了",
@@ -8664,7 +8664,7 @@
   "q": "",
   "src": "https://www.tokyoeki-1bangai.co.jp/feature/detail/?cd=000048",
   "srcType": "partner",
-  "verifiedAt": "2026-11-27",
+  "verifiedAt": "2026-11-29",
   "how": [
    "スマホで参加するデジタルスタンプラリー。キャンペーンページで初回だけアンケートに答えて「はじめる」をタップ",
    "館内3か所のスタンプスポットで二次元コードを読み取る",
@@ -8788,16 +8788,20 @@
    "https://prtimes.jp/main/html/rd/p/000000083.000168561.html",
    "https://chiikawamarket.jp/products/4570189213653"
   ],
-  "verifiedAt": "2026-11-28",
+  "verifiedAt": "2026-11-29",
   "how": [
    "ちいかわマーケットで12/11(金)11時から販売。予約・数量限定の商品は1会計につき各1個まで",
    "予約商品は2027年4月中旬以降の順次発送で、通常商品と同時に買えない（発送が遅れてもキャンセル不可）"
   ],
-  "note": "第2弾は84商品（12/11発売ページの件数）。歯なみんなのマスコット（9種・1,540円）、レントゲンだもん！光る3Dマグネット（1,650円）、ないぞういろいろチャームマーカー、リール付きキーケース、レンチキュラートートバッグ（5,500円）、血行促進リラクシングウェア（上下セット・M/L・8,800円）など。一部は予約・数量限定。",
+  "note": "第2弾は84商品（12/11発売ページの件数）。歯なみんなのマスコット（9種・1,540円）、レントゲンだもん！光る3Dマグネット（1,650円）、ないぞういろいろチャームマーカー、リール付きキーケース、レンチキュラートートバッグ（5,500円）、ボンボンドロップシール（ナースなみんな・からだのいろいろ／各550円）、血行促進リラクシングウェア（上下セット・M/L・8,800円）など。一部は予約・数量限定。",
   "autoAdded": true,
   "addedAt": "2026-11-26",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "log": [
+   {
+    "d": "2026-11-29",
+    "t": "第2弾にボンボンドロップシール（2種・各550円）があることを確かめました"
+   },
    {
     "d": "2026-11-28",
     "t": "12/11発売の商品ページが84件になりました"
@@ -8993,7 +8997,7 @@
   "qNone": "期間限定ショップでの販売",
   "src": "https://prtimes.jp/main/html/rd/p/000002214.000025606.html",
   "srcType": "press",
-  "verifiedAt": "2026-11-27",
+  "verifiedAt": "2026-11-29",
   "how": [
    "ちいかわバナナプリンケーキ8個入・クッキーサンド18枚入にはステッカー1枚（ちいかわ・ハチワレ・うさぎからランダム）",
    "エコバッグはプリンケーキとのセットのみ（単品販売なし）"
@@ -9158,5 +9162,103 @@
     "t": "予約販売（予定数に達し次第終了）と、お届けの時期を追加しました"
    }
   ]
+ },
+ {
+  "region": "jp",
+  "cat": "event",
+  "s": "2026-12-11",
+  "sp": "day",
+  "e": "2026-12-27",
+  "time": "",
+  "eNote": "",
+  "price": "",
+  "q": "",
+  "src": "https://chiikawa-info.jp/pus.html",
+  "srcType": "official",
+  "srcs": [
+   "https://x.com/chiikawa_popup"
+  ],
+  "verifiedAt": "2026-11-29",
+  "id": "20261211-pus-aeon-sano",
+  "t": "ちいかわPOP UP STORE＠イオンモール佐野新都市",
+  "place": "イオンモール佐野新都市 1F グランサックス前（栃木県佐野市）",
+  "area": "佐野",
+  "note": "",
+  "xpostNote": "2026-11-29 検索（chiikawa_popup 佐野新都市）。公式アカウントのページの抜粋に会場と会期（12/11〜12/27）が出たが、投稿のURLが確かめられず未登録",
+  "autoAdded": true,
+  "addedAt": "2026-11-29",
+  "updatedAt": "2026-11-29"
+ },
+ {
+  "region": "jp",
+  "cat": "event",
+  "s": "2026-12-11",
+  "sp": "day",
+  "e": "2026-12-27",
+  "time": "",
+  "eNote": "",
+  "price": "",
+  "q": "",
+  "src": "https://chiikawa-info.jp/pus.html",
+  "srcType": "official",
+  "srcs": [
+   "https://x.com/chiikawa_popup"
+  ],
+  "verifiedAt": "2026-11-29",
+  "id": "20261211-pus-aeon-shimoda",
+  "t": "ちいかわPOP UP STORE＠イオンモール下田",
+  "place": "イオンモール下田 1F 中央北口前通路（青森県上北郡おいらせ町）",
+  "area": "八戸",
+  "note": "",
+  "xpostNote": "2026-11-29 検索（chiikawa_popup イオンモール下田）。公式アカウントのページの抜粋に会場と会期（12/11〜12/27）が出たが、投稿のURLが確かめられず未登録",
+  "autoAdded": true,
+  "addedAt": "2026-11-29",
+  "updatedAt": "2026-11-29"
+ },
+ {
+  "cat": "event",
+  "sp": "day",
+  "time": "",
+  "eNote": "",
+  "price": "",
+  "q": "",
+  "src": "https://x.com/chiikawa_popup",
+  "srcType": "official",
+  "verifiedAt": "2026-11-29",
+  "id": "20261211-pus-marui-mizonokuchi",
+  "region": "jp",
+  "t": "ちいかわPOP UP STORE＠マルイファミリー溝口",
+  "s": "2026-12-11",
+  "e": "2027-01-10",
+  "place": "マルイファミリー溝口 4F 溝ノ口テラス（神奈川県川崎市高津区）",
+  "area": "溝の口",
+  "note": "ちいかわPOP UP STORE公式Xの告知で確認（会場ページでの確認は次回）。",
+  "xpostNote": "2026-11-29 検索（ちいかわPOP UP STORE公式 開催が決定 2026年12月）。公式アカウントのページの抜粋に会場と会期が出たが、投稿のURLが確かめられず未登録",
+  "autoAdded": true,
+  "addedAt": "2026-11-29",
+  "updatedAt": "2026-11-29"
+ },
+ {
+  "cat": "event",
+  "sp": "day",
+  "time": "",
+  "eNote": "",
+  "price": "",
+  "q": "",
+  "src": "https://x.com/chiikawa_popup",
+  "srcType": "official",
+  "verifiedAt": "2026-11-29",
+  "id": "20261212-tw-pus-taichung-station",
+  "region": "tw",
+  "t": "ちいかわPOP UP STORE（台中・台中驛鐵道 A2）",
+  "s": "2026-12-12",
+  "e": "2027-02-14",
+  "place": "台中・台中驛鐵道 A2",
+  "area": "台中",
+  "note": "ちいかわPOP UP STORE公式Xの告知で確認。原文：台中驛鐵道 A2",
+  "xpostNote": "2026-11-29 検索（ちいかわPOP UP STORE公式 開催が決定 2026年12月）。公式アカウントのページの抜粋に会場と会期が出たが、投稿のURLが確かめられず未登録",
+  "autoAdded": true,
+  "addedAt": "2026-11-29",
+  "updatedAt": "2026-11-29"
  }
 ]
