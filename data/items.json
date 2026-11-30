@@ -2657,7 +2657,7 @@
    "https://times.abema.tv/articles/-/10286120",
    "https://news.yahoo.co.jp/articles/5c70123b84eb14800e3dbd78e6c8c955a908dc9d"
   ],
-  "verifiedAt": "2026-11-28",
+  "verifiedAt": "2026-11-30",
   "dl": [
    {
     "k": "抽選",
@@ -2681,10 +2681,10 @@
    "url": "https://contents-abema.com/chiikawa-christmas-market/",
    "src": "https://prtimes.jp/main/html/rd/p/000004081.000064643.html"
   },
-  "note": "約6,000㎡の会場に高さ約6mのツリーや限定フード・限定グッズ。チケット購入者には「飛び出す！クリスマスカード」と巨大ガチャガチャ1回無料（オーナメント全16種からランダム）。限定グッズはブッシュドノエルなスノードーム（4,620円）、クリスマスマーケットなぬいぐるみ（各3,190円）など。",
+  "note": "約6,000㎡の会場に高さ約6mのツリーや限定フード・限定グッズ。チケット購入者には「飛び出す！クリスマスカード」と巨大ガチャガチャ1回無料（オーナメント全16種からランダム）。限定グッズはブッシュドノエルなスノードーム（4,620円）、クリスマスマーケットなぬいぐるみ（各3,190円）など。フード「シュワっとシャンメリー」のアレルギー表示は、正しくは乳（乳成分）・大豆・ゼラチン（11/29に公式が訂正）。",
   "autoAdded": true,
   "addedAt": "2026-10-09",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-30",
   "how": [
    "入場は日時指定チケット制（全日程完売）",
    "会場で税込3,300円以上で刺繍缶バッジ（全8種）、6,600円以上で巾着（全3種）も（ランダム・会場限定・合算不可）",
@@ -2694,6 +2694,10 @@
    "チケットの払い戻しは12/2(水)23:59まで（11/24〜27分は来場を問わず、11/28以降分は未使用のときだけ。11/28以降分を払い戻すと第1弾は対象外）"
   ],
   "log": [
+   {
+    "d": "2026-11-30",
+    "t": "シャンメリーのアレルギー表示（乳・大豆）の訂正を追加しました"
+   },
    {
     "d": "2026-11-28",
     "t": "鎧さんマーケットの商品も受注販売の対象になりました"
@@ -5249,7 +5253,7 @@
   "srcs": [
    "https://prtimes.jp/main/html/rd/p/000004138.000003639.html"
   ],
-  "verifiedAt": "2026-11-28",
+  "verifiedAt": "2026-11-30",
   "org": {
    "name": "株式会社パルコ",
    "url": "https://cafe.parco.jp/",
@@ -5563,7 +5567,7 @@
    "https://chiikawa-info.jp/p26/pus_tbun/index.html",
    "https://www.tobu-u-dept.jp/event.html"
   ],
-  "verifiedAt": "2026-11-28",
+  "verifiedAt": "2026-11-30",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-10-31",
@@ -5750,7 +5754,7 @@
   "srcs": [
    "https://prtimes.jp/main/html/rd/p/000000335.000086964.html"
   ],
-  "verifiedAt": "2026-11-28",
+  "verifiedAt": "2026-11-30",
   "how": [
    "サンタ姿のちいかわ・ハチワレ・うさぎパンは11/13(金)〜12/27(日)、表参道とOSAKAの両店で販売",
    "3個買うと限定デザインのBOXに入れてもらえる（キャラクターは自由に選べる）",
@@ -6386,7 +6390,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_ahmi/index.html"
   ],
-  "verifiedAt": "2026-11-28",
+  "verifiedAt": "2026-11-30",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-07",
@@ -6412,7 +6416,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_amot/index.html"
   ],
-  "verifiedAt": "2026-11-28",
+  "verifiedAt": "2026-11-30",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-07",
@@ -7974,7 +7978,7 @@
    "https://gourmet.watch.impress.co.jp/docs/news/2157822.html",
    "https://animeanime.jp/article/2026/11/19/104922.html"
   ],
-  "verifiedAt": "2026-11-28",
+  "verifiedAt": "2026-11-30",
   "how": [
    "LINE抽選は11/25の初日に全店で当選枠100万個に達し、予定より早く終了（くら寿司の公式発表）",
    "当選するとクーポンが表示される。引き換えは当選した店舗で11/27〜12/6の11:00〜20:00",
@@ -8232,7 +8236,7 @@
   "qNone": "店頭限定の食べもの",
   "src": "https://prtimes.jp/main/html/rd/p/000000026.000157539.html",
   "srcType": "press",
-  "verifiedAt": "2026-11-28",
+  "verifiedAt": "2026-11-30",
   "how": [
    "幕張新都心店：モモンガ 11/27〜、くりまんじゅう 12/7〜、ラッコ 12/14〜、いずれも1/11まで",
    "横浜・名古屋：週がわり（モモンガ 11/27〜12/6・12/21〜27、くりまんじゅう 12/7〜13・12/28〜1/3、ラッコ 12/14〜20・1/4〜11）",
@@ -9292,5 +9296,67 @@
   "addedAt": "2026-11-30",
   "updatedAt": "2026-11-30",
   "xpostNote": "2026-11-30 検索（grayparkasevice 東京コミコン2026 ちいかわ だらけフィギュア）。今回の出展の公式ポストは見つからず"
+ },
+ {
+  "id": "20261130-tokyobanana-omiya",
+  "region": "jp",
+  "t": "ちいかわ×東京ばな奈 POP UP＠エキュート大宮（JR大宮駅）",
+  "cat": "food",
+  "s": "2026-11-30",
+  "sp": "day",
+  "e": "2026-12-13",
+  "time": "",
+  "eNote": "",
+  "place": "エキュート大宮 JR大宮駅 中央改札(南)内 コモレビ広場（埼玉県さいたま市大宮区）",
+  "area": "大宮",
+  "price": "",
+  "q": "",
+  "qNone": "期間限定ショップでの販売",
+  "src": "https://www.tokyobanana.jp/products/banana_chiikawa.html",
+  "srcType": "partner",
+  "verifiedAt": "2026-11-30",
+  "org": {
+   "name": "株式会社グレープストーン",
+   "url": "https://www.tokyobanana.jp/",
+   "src": "https://www.tokyobanana.jp/products/banana_chiikawa.html"
+  },
+  "how": [
+   "JR大宮駅の中央改札(南)内（改札内）のコモレビ広場で11/30(月)〜12/13(日)に販売",
+   "店舗によって整理券や入場制限、取り扱いのない商品がある（東京ばな奈の公式ページの案内）"
+  ],
+  "note": "東京ばな奈の公式ページの「ちいかわ×東京ばな奈」特別催事の一覧に掲載。ちいかわバナナプリンケーキ・クッキーサンド・エコバッグのシリーズ。",
+  "autoAdded": true,
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "xpostNote": "2026-11-30 検索（東京ばな奈 ちいかわ エキュート大宮）。今回の回の一覧にある公式アカウントの投稿は見つからず"
+ },
+ {
+  "id": "20261201-parade-shisa-superbig",
+  "region": "jp",
+  "t": "ちいかわ シーサー超BIGぬいぐるみ（プライズ）",
+  "cat": "goods",
+  "s": "2026-12-01",
+  "sp": "month",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "全国のアミューズメント施設（パレードのプライズ）",
+  "area": "",
+  "price": "",
+  "q": "",
+  "qNone": "プライズ（ゲームセンターの景品）",
+  "src": "https://x.com/parade_prize/status/2127236448919445993",
+  "srcType": "partner",
+  "srcs": [
+   "https://www.inside-games.jp/article/2026/11/30/191794.html"
+  ],
+  "verifiedAt": "2026-11-30",
+  "how": [
+   "ゲームセンターなどのクレーンゲームの景品（プライズ）。12月から登場予定で、くわしくは後日パレードから発表"
+  ],
+  "note": "全長約45cmのシーサーの超BIGぬいぐるみ。パレード プライズ公式Xの「12月プライズ新情報」（11/30）で予告。",
+  "autoAdded": true,
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30"
  }
 ]
