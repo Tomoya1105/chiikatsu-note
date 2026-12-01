@@ -1,5 +1,39 @@
 [
  {
+  "id": "20261201-mogumogu-kamakura",
+  "date": "2026-12-01",
+  "tag": "goods",
+  "title": "もぐもぐ本舗の4号店が鎌倉に、12/21開店",
+  "sum": "ちいかわもぐもぐ本舗 鎌倉店が12/21に鶴岡八幡宮の二の鳥居そばにオープン。大仏や紫陽花の限定グッズがあり、1/11までは抽選の入店予約制。",
+  "source": "PR TIMES（寺子屋）",
+  "src": "https://prtimes.jp/main/html/rd/p/000000192.000035374.html",
+  "itemId": "20261221-mogumogu-kamakura",
+  "x": "https://x.com/chiikawamgmg/status/2127568506010915131",
+  "addedAt": "2026-12-01"
+ },
+ {
+  "id": "20261201-movie-hochi-award",
+  "date": "2026-12-01",
+  "tag": "anime",
+  "title": "映画ちいかわ、報知映画賞でアニメ作品賞",
+  "sum": "『映画ちいかわ 人魚の島のひみつ』が第51回報知映画賞のアニメ作品賞に選ばれた。興行収入は11/29時点で192億円を超え、ロングラン上映が続いている。",
+  "source": "アニメ！アニメ！",
+  "src": "https://animeanime.jp/article/2026/12/01/105241.html",
+  "itemId": "",
+  "addedAt": "2026-12-01"
+ },
+ {
+  "id": "20261201-parade-fuwafuwa-cushion",
+  "date": "2026-12-01",
+  "tag": "goods",
+  "title": "顔がエンボスのふわふわクッション、12月中旬にプライズで",
+  "sum": "パレードのプライズ「ちいかわ ふわふわクッション」が12月中旬から全国のゲームセンターに順次登場。ブルーとパープルの2種で、両面に顔のデザイン。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/01/191880.html",
+  "itemId": "20261215-parade-fuwafuwa-cushion",
+  "addedAt": "2026-12-01"
+ },
+ {
   "id": "20261130-vol9-flash-ad-tokyo",
   "date": "2026-11-30",
   "tag": "book",
