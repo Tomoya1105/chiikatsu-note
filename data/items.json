@@ -278,7 +278,7 @@
   "time": "",
   "updatedAt": "2026-10-03",
   "srcType": "official",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-02",
   "xpost": "https://x.com/chiikawa_popup/status/2084569969304760322",
   "xpostNote": "投稿日2026-08-04。本文に「0%NAHA」「2026年8月13日(木)～」（終了日はその後延長）"
  },
@@ -1589,7 +1589,7 @@
   "time": "",
   "updatedAt": "2026-09-27",
   "srcType": "partner",
-  "verifiedAt": "2026-11-29",
+  "verifiedAt": "2026-12-02",
   "srcs": [
    "https://animeanime.jp/article/2026/09/26/103251.html"
   ]
@@ -5261,7 +5261,7 @@
   "srcs": [
    "https://prtimes.jp/main/html/rd/p/000004138.000003639.html"
   ],
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-02",
   "org": {
    "name": "株式会社パルコ",
    "url": "https://cafe.parco.jp/",
@@ -6150,7 +6150,7 @@
    "https://escape.id/chiikawa/",
    "https://escape.id/chiikawa-org/p-chiikawa-kit/"
   ],
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-02",
   "how": [
    "ESCAPE.IDで11/4から郵送販売、11/9(月)から順次発送",
    "ローソンメトロス11店舗（赤坂見附・池袋南西口・渋谷・新宿東口など）で11/9から店頭販売",
@@ -6767,7 +6767,7 @@
   "srcs": [
    "https://animeanime.jp/article/2026/11/09/104614.html"
   ],
-  "verifiedAt": "2026-11-29",
+  "verifiedAt": "2026-12-02",
   "autoAdded": true,
   "addedAt": "2026-11-09",
   "updatedAt": "2026-11-09",
@@ -7850,7 +7850,7 @@
   "srcs": [
    "https://supertaste.tvbs.com.tw/travel/362420"
   ],
-  "verifiedAt": "2026-11-29",
+  "verifiedAt": "2026-12-02",
   "how": [
    "1会計NT$800以上で限定ステッカー（全8種）をランダムで1枚（1会計1枚まで・なくなり次第終了）",
    "入場方法・商品・購入ルールは主催者の最新の案内に従う（報道）"
@@ -9275,7 +9275,7 @@
   "q": "",
   "src": "https://x.com/chiikawa_popup",
   "srcType": "official",
-  "verifiedAt": "2026-11-29",
+  "verifiedAt": "2026-12-02",
   "id": "20261212-tw-pus-taichung-station",
   "region": "tw",
   "t": "ちいかわPOP UP STORE（台中・台中驛鐵道 A2）",
@@ -9603,6 +9603,117 @@
    }
   ],
   "xpostNote": "2026-12-02 検索（chiikawa_kouhou しまむら）。今回の発売の公式ポストは見つからず",
+  "autoAdded": true,
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02"
+ },
+ {
+  "id": "20261202-talking-rakko",
+  "region": "jp",
+  "t": "ちいかわ ラッコデザイン（Talking ODM 受注生産）",
+  "cat": "goods",
+  "s": "2026-12-02",
+  "sp": "day",
+  "e": null,
+  "time": "12:00〜",
+  "eNote": "受注生産",
+  "place": "Talking ODM（オンラインショップ）",
+  "area": "",
+  "price": "",
+  "q": "",
+  "qNone": "Talking ODMのオンラインショップのみの受注生産",
+  "src": "https://odm-shop.talking.design/blogs/news/ck-rakko-2026-lp",
+  "srcType": "partner",
+  "srcs": [
+   "https://www.inside-games.jp/article/2026/12/02/191930.html",
+   "https://odm-shop.talking.design/collections/ck-rakko-2026-onsentowel-keyband"
+  ],
+  "verifiedAt": "2026-12-02",
+  "how": [
+   "Talking ODMのオンラインショップで注文する完全受注生産。入金の翌日から5〜10営業日ほどで発送"
+  ],
+  "note": "ラッコのデザイン全7種。Tシャツ・スエット・パーカー・キャップ・マグカップ・ブランケットなどの定番に加え、温泉タオルと温泉風キーホルダーのセット（2,900円）が初登場。",
+  "log": [
+   {
+    "d": "2026-12-02",
+    "t": "ラッコデザインが登場しました（12/2 12時から）"
+   }
+  ],
+  "xpostNote": "2026-12-02 一覧にある公式アカウントの投稿は未確認（トーキング公式は一覧にないアカウント）",
+  "autoAdded": true,
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02"
+ },
+ {
+  "id": "20261204-market-leisure-sheet",
+  "region": "jp",
+  "t": "アニメ『ちいかわ』レジャーシートS・ふんわりレジャーシート（ちいかわマーケット 12/4発売）",
+  "cat": "goods",
+  "s": "2026-12-04",
+  "sp": "day",
+  "e": null,
+  "time": "11:00〜",
+  "eNote": "",
+  "place": "ちいかわマーケット（公式通販）",
+  "area": "",
+  "price": "レジャーシートS 880円・ふんわりレジャーシート 1畳2,970円／2畳3,850円",
+  "q": "",
+  "qNone": "発売前で、楽天への出品は未確認（12/2確認）",
+  "src": "https://x.com/chiikawa_market/status/2127689752266854863",
+  "srcType": "official",
+  "srcs": [
+   "https://x.com/chiikawa_market/status/2127689789772280087",
+   "https://nijimen.kusuguru.co.jp/topics/674007",
+   "https://nijimen.kusuguru.co.jp/topics/673996"
+  ],
+  "verifiedAt": "2026-12-02",
+  "how": [
+   "12/4(金)11時から、ちいかわマーケット（公式通販）で発売"
+  ],
+  "note": "ひとり用の小さなレジャーシートS（ピンクのチェック柄にちいかわたち7人の顔）と、厚めのふんわりレジャーシート（約90×180cmの1畳・約180×180cmの2畳）。",
+  "log": [
+   {
+    "d": "2026-12-02",
+    "t": "ちいかわマーケット公式の告知をもとに掲載しました"
+   }
+  ],
+  "xpostNote": "2026-12-02 ちいかわマーケット公式の投稿（IDから2026-12-01 18:02 JST）を報道で確認。本文を直接読めていないため xpost は未登録",
+  "autoAdded": true,
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02"
+ },
+ {
+  "id": "20261204-kids-uraketrainer",
+  "region": "jp",
+  "t": "アニメ「ちいかわ」KIDS裏毛トレーナー（スポーツデポ・アルペン）",
+  "cat": "goods",
+  "s": "2026-12-04",
+  "sp": "day",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "全国のスポーツデポ（一部店舗を除く）・アルペンオンラインストア",
+  "area": "",
+  "price": "各3,999円",
+  "q": "",
+  "qNone": "スポーツデポ・アルペンの店舗とオンラインストアでの販売",
+  "src": "https://x.com/chiikawa_kouhou/status/2127960964486291552",
+  "srcType": "official",
+  "srcs": [
+   "https://nijimen.kusuguru.co.jp/topics/674121"
+  ],
+  "verifiedAt": "2026-12-02",
+  "how": [
+   "12/4(金)から順次、全国のスポーツデポ（一部店舗を除く）で発売。アルペンオンラインストアは12/4 0時から"
+  ],
+  "note": "子ども用の裏毛トレーナー2柄（討伐柄、パジャマパーティーズ柄）。サイズは100〜140cm。",
+  "log": [
+   {
+    "d": "2026-12-02",
+    "t": "ちいかわグッズ公式の告知をもとに掲載しました"
+   }
+  ],
+  "xpostNote": "2026-12-02 ちいかわグッズ公式の投稿（IDから2026-12-02 12:00 JST）を報道で確認。本文を直接読めていないため xpost は未登録",
   "autoAdded": true,
   "addedAt": "2026-12-02",
   "updatedAt": "2026-12-02"
