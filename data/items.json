@@ -6703,7 +6703,7 @@
   "srcs": [
    "https://animeanime.jp/article/2026/11/09/104614.html"
   ],
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-03",
   "autoAdded": true,
   "addedAt": "2026-11-09",
   "updatedAt": "2026-11-09",
@@ -8185,7 +8185,7 @@
   "srcs": [
    "https://news.dellows.jp/1288006"
   ],
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-03",
   "how": [
    "12/4(金)12時から、Talking 公式WEBショップなどで発売。店ごとに取り扱いが違う"
   ],
@@ -8449,9 +8449,10 @@
   "src": "https://www.sej.co.jp/cmp/ck2612/",
   "srcType": "partner",
   "srcs": [
-   "https://prtimes.jp/main/html/rd/p/000001373.000155396.html"
+   "https://prtimes.jp/main/html/rd/p/000001373.000155396.html",
+   "https://game.watch.impress.co.jp/docs/news/2161244.html"
   ],
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-03",
   "org": {
    "name": "株式会社セブン‐イレブン・ジャパン",
    "url": "https://www.sej.co.jp/cmp/ck2612/",
@@ -8461,12 +8462,13 @@
    "コラボ商品12品を11/30(月)から順次発売（ハチワレのトルティーヤ巻き巻きが11/30〜、オムライス・サラダ・スープなどは12/1〜、中華まんは12/3〜）",
    "対象商品のセット購入で限定景品：シャカプニチャーム12/3〜、A5ノート12/5〜、チャーム12/8〜、A4クリアファイル12/10〜（各10:00から・なくなり次第終了）",
    "LINEミニアプリのシリアル応募キャンペーンは12/3〜12/18（応募締切12/27）",
-   "店舗を巡るLINEスタンプラリーは12/26〜2027/1/4（引換締切1/6）"
+   "店舗を巡るLINEスタンプラリーは12/26〜2027/1/4（引換締切1/6）",
+   "公式Xキャンペーン：セブン‐イレブン公式（@711SEJ）をフォローして対象ポストを引用ポスト（12/3〜12/9 23:59）。抽選50名に光るちいかわ中華まんライト"
   ],
   "note": "作中の食べ物をイメージしたオムライス・背徳ラーメン・きのこクリームスープなど全12品。発売日は店舗により前後します。",
   "autoAdded": true,
   "addedAt": "2026-11-24",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "xpostNote": "2026-11-24 セブン‐イレブン公式（711SEJ）の予告ポストは見つかったが、一覧にないアカウントのため xpost には入れず",
   "dl": [
    {
@@ -8474,6 +8476,18 @@
     "n": "セブン‐イレブン LINEミニアプリのシリアル応募キャンペーン",
     "until": "2026-12-27T23:59",
     "u": "https://www.sej.co.jp/cmp/ck2612/"
+   },
+   {
+    "k": "応募",
+    "n": "セブン‐イレブン公式Xのフォロー＆引用ポストキャンペーン",
+    "until": "2026-12-09T23:59",
+    "u": "https://www.sej.co.jp/cmp/ck2612/"
+   }
+  ],
+  "log": [
+   {
+    "d": "2026-12-03",
+    "t": "公式Xの引用ポストキャンペーン（12/3〜12/9）を追加しました"
    }
   ]
  },
@@ -8493,7 +8507,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000339.000086964.html",
   "srcType": "press",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-03",
   "org": {
    "name": "株式会社エルティーアール（ちいかわベーカリー運営）",
    "url": "https://chiikawabakery.jp/",
@@ -8894,7 +8908,7 @@
   "qNone": "期間限定ショップでの販売",
   "src": "https://prtimes.jp/main/html/rd/p/000002212.000025606.html",
   "srcType": "press",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-03",
   "org": {
    "name": "株式会社グレープストーン",
    "url": "https://www.tokyobanana.jp/",
@@ -9097,7 +9111,7 @@
   "q": "",
   "src": "https://www.chiikawamogumogu.jp/2026/11/27/post-2850",
   "srcType": "official",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-03",
   "how": [
    "ちいかわもぐもぐ本舗のLINE公式アカウントで、来店前日の20時から先着で整理券を取る",
    "1人1枚必要（小学生以下は整理券を持つ人と一緒なら入店できる）・入店は1日1回まで",
@@ -9305,7 +9319,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000085.000168561.html",
   "srcType": "press",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-03",
   "org": {
    "name": "株式会社グレイ・パーカー・サービス",
    "url": "https://x.com/grayparkasevice",
@@ -9338,7 +9352,7 @@
   "qNone": "期間限定ショップでの販売",
   "src": "https://www.tokyobanana.jp/products/banana_chiikawa.html",
   "srcType": "partner",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-03",
   "org": {
    "name": "株式会社グレープストーン",
    "url": "https://www.tokyobanana.jp/",
@@ -9803,5 +9817,38 @@
   "autoAdded": true,
   "addedAt": "2026-12-02",
   "updatedAt": "2026-12-02"
+ },
+ {
+  "id": "20261204-market-sealing-pins",
+  "region": "jp",
+  "t": "ちいかわ シーリングピンズ（全8種・BOX販売／ちいかわマーケット 12/4発売）",
+  "cat": "goods",
+  "s": "2026-12-04",
+  "sp": "day",
+  "e": null,
+  "time": "11:00〜",
+  "eNote": "",
+  "place": "ちいかわマーケット（公式通販）",
+  "area": "",
+  "price": "1BOX（8個入）4,400円",
+  "q": "",
+  "qNone": "ちいかわマーケットのBOX販売で、楽天への出品は未確認（12/3確認）",
+  "src": "https://x.com/chiikawa_market/status/2128052252950884809",
+  "srcType": "official",
+  "verifiedAt": "2026-12-03",
+  "how": [
+   "12/4(金)11時から、ちいかわマーケット（公式通販）で発売",
+   "ランダム8種のBOX販売のみ（1BOX 8個入）"
+  ],
+  "note": "きらきらラメ入りの、シーリングスタンプ風のバッジ。ゆらゆら揺れるビーズチャームつき。",
+  "log": [
+   {
+    "d": "2026-12-03",
+    "t": "ちいかわマーケット公式の告知をもとに掲載しました"
+   }
+  ],
+  "autoAdded": true,
+  "addedAt": "2026-12-03",
+  "updatedAt": "2026-12-03"
  }
 ]

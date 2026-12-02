@@ -1,5 +1,27 @@
 [
  {
+  "id": "20261203-seven-fair-start",
+  "date": "2026-12-03",
+  "tag": "goods",
+  "title": "セブンのちいかわ冬フェアが12/3から本格開始",
+  "sum": "中華まんや包み紙が12/3に登場し、チョコ2個でもらえるシャカプニチャームなど購入特典も順次スタート。LINEのシリアル応募は12/18まで。",
+  "source": "GAME Watch",
+  "src": "https://game.watch.impress.co.jp/docs/news/2161244.html",
+  "itemId": "20261130-seven-chiikawa-fair",
+  "addedAt": "2026-12-03"
+ },
+ {
+  "id": "20261202-fns-usagi-rap",
+  "date": "2026-12-02",
+  "tag": "anime",
+  "title": "FNS歌謡祭で「うさぎラップ」が地上波初披露",
+  "sum": "12/2放送のFNS歌謡祭第1夜で、映画ちいかわの曲メドレーを披露。うさぎ・モモンガ・くりまんじゅうのうさぎラップが地上波で初めて流れ、自由な動きが話題に。",
+  "source": "ORICON NEWS",
+  "src": "https://news.infoseek.co.jp/article/oricon_2496958",
+  "itemId": "",
+  "addedAt": "2026-12-03"
+ },
+ {
   "id": "20261202-omamori-heart-ramune",
   "date": "2026-12-02",
   "tag": "goods",
