@@ -1,5 +1,27 @@
 [
  {
+  "id": "20261204-carddass-secret",
+  "date": "2026-12-04",
+  "tag": "goods",
+  "title": "カードダスのちいかわ、めくると別絵のシークレットも",
+  "sum": "バンダイのカードダス「アニメちいかわ」が12/4発売。1パック3枚入り220円で全30種、金の箔押しやホロ仕様のほか、めくると別のカードが出てくるシークレットもあります。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/04/192040.html",
+  "itemId": "20261204-38",
+  "addedAt": "2026-12-04"
+ },
+ {
+  "id": "20261203-yurayura-solar",
+  "date": "2026-12-03",
+  "tag": "goods",
+  "title": "映画ちいかわの揺れるソーラーがプライズで再登場",
+  "sum": "光で揺れる「映画ちいかわ 人魚の島のひみつ ゆらゆらソーラー」全8種が、12月中旬からゲームセンターなどのプライズとして順次再登場します。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/03/192032.html",
+  "itemId": "20261215-parade-yurayura-solar",
+  "addedAt": "2026-12-04"
+ },
+ {
   "id": "20261203-timetree-movie-award",
   "date": "2026-12-03",
   "tag": "anime",

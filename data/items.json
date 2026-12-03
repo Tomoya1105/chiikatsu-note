@@ -7143,7 +7143,7 @@
    "https://x.com/chiikawa_land/status/2123342094295289875",
    "https://x.com/kiddyevent/status/2125874296228888727"
   ],
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-04",
   "org": {
    "name": "株式会社キデイランド",
    "url": "https://www.kiddyland.co.jp/",
@@ -7457,7 +7457,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_anrt/index.html"
   ],
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-04",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-14",
@@ -7483,7 +7483,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_ahny/index.html"
   ],
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-04",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-14",
@@ -8629,7 +8629,7 @@
   "sp": "day",
   "e": "2026-12-18",
   "time": "10:01〜",
-  "eNote": "数量限定（各5,000個・予定数に達し次第終了）",
+  "eNote": "完売",
   "place": "全国のセブン‐イレブン（店頭で予約）",
   "area": "",
   "price": "3,300円",
@@ -8641,7 +8641,7 @@
    {
     "n": "",
     "u": "https://www.sej.co.jp/cmp/ck2612/",
-    "so": false
+    "so": true
    }
   ],
   "src": "https://www.sej.co.jp/company/news_release/news/2026/20261124.html",
@@ -8649,17 +8649,23 @@
   "srcs": [
    "https://www.sej.co.jp/cmp/ck2612/"
   ],
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-04",
   "how": [
    "セブン‐イレブンの店頭で予約（申込期間 12/3(木)10:01〜12/18(金)）。詳しくは店頭のチラシで",
    "ちいかわ・ハチワレ・うさぎの3種から選べる。各5,000個限定で、予定数に達したら終了",
    "お届けは2027年5月中旬〜下旬ごろの予定"
   ],
-  "note": "帽子の部分がふたになるマグカップ。セブン‐イレブンの冬のちいかわコラボフェアに合わせた予約商品。",
+  "note": "帽子の部分がふたになるマグカップ。セブン‐イレブンの冬のちいかわコラボフェアに合わせた予約商品。 セブン‐イレブンの公式ページで「ご好評につき予約受付は終了しました」と案内されています。",
   "autoAdded": true,
   "addedAt": "2026-11-25",
-  "updatedAt": "2026-11-25",
-  "xpostNote": "2026-11-26 検索（chiikawa_kouhou ふたつきマグカップ セブン）。一覧にある公式アカウントの今回の投稿は見つからず"
+  "updatedAt": "2026-12-04",
+  "xpostNote": "2026-11-26 検索（chiikawa_kouhou ふたつきマグカップ セブン）。一覧にある公式アカウントの今回の投稿は見つからず",
+  "log": [
+   {
+    "d": "2026-12-04",
+    "t": "ご好評につき予約受付が終了しました（公式ページで確認）"
+   }
+  ]
  },
  {
   "id": "20270426-oekaki-parfait-kaoridama",
@@ -9045,7 +9051,7 @@
   "qNone": "期間限定ショップでの販売",
   "src": "https://prtimes.jp/main/html/rd/p/000002214.000025606.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-04",
   "how": [
    "ちいかわバナナプリンケーキ8個入・クッキーサンド18枚入にはステッカー1枚（ちいかわ・ハチワレ・うさぎからランダム）",
    "エコバッグはプリンケーキとのセットのみ（単品販売なし）"
@@ -9445,7 +9451,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000009232.000001719.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-04",
   "how": [
    "11/30(月)から1週間（12/6(日)まで）、丸ノ内線新宿駅のメトロプロムナードに掲出（予定は変わることがある）",
    "フラッシュをONにして撮影すると、背景はそのままでイラストがまったく別のものに変わる（東京は2種類）",
@@ -9577,7 +9583,7 @@
   "srcs": [
    "https://www.inside-games.jp/article/2026/12/01/191905.html"
   ],
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-04",
   "how": [
    "ゲームセンターなどのクレーンゲームの景品（プライズ）。12月上旬から全国のアミューズメント施設で順次展開予定"
   ],
@@ -9951,5 +9957,62 @@
   "autoAdded": true,
   "addedAt": "2026-12-03",
   "updatedAt": "2026-12-03"
+ },
+ {
+  "id": "20261215-parade-yurayura-solar",
+  "region": "jp",
+  "t": "映画ちいかわ 人魚の島のひみつ ゆらゆらソーラー（プライズ・再販）",
+  "cat": "goods",
+  "s": "2026-12-15",
+  "sp": "mid",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "全国のアミューズメント施設・オンラインクレーン（パレードのプライズ）",
+  "area": "",
+  "price": "",
+  "q": "",
+  "qNone": "プライズ（ゲームセンターの景品）",
+  "src": "https://www.parade-inc.net/products/p260803",
+  "srcType": "partner",
+  "srcs": [
+   "https://www.inside-games.jp/article/2026/12/03/192032.html"
+  ],
+  "verifiedAt": "2026-12-04",
+  "how": [
+   "ゲームセンターやオンラインクレーンゲームの景品（プライズ）。12月中旬から順次登場予定"
+  ],
+  "note": "光に反応してゆらゆら揺れるソーラーマスコット（全8種・約H10〜12cm）。2026年8月に登場した島の衣装のシリーズの再販です。",
+  "autoAdded": true,
+  "addedAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
+ },
+ {
+  "id": "20261127-hk-clinic-moko",
+  "region": "hk",
+  "t": "ちいかわクリニック 特設エリア（香港・CHIIKAWA SHOP MOKO）",
+  "cat": "event",
+  "s": "2026-11-27",
+  "sp": "day",
+  "e": "2027-01-12",
+  "time": "",
+  "eNote": "Klookでの事前予約制",
+  "place": "香港・旺角 MOKO 2F Shop 236（CHIIKAWA SHOP）",
+  "area": "香港",
+  "price": "",
+  "q": "",
+  "src": "https://anihk.com/en/news/chiikawa-clinic-hong-kong-klook-first-reservation",
+  "srcType": "news",
+  "verifiedAt": "2026-12-04",
+  "how": [
+   "入場はKlookでの時間指定の事前予約制（1予約2人まで）",
+   "予約の第1回は香港時間11/24 10:00〜（入場11/27〜12/3）、第2回は12/1 10:00〜（入場12/4〜12/10）",
+   "予約には身分証と同じ英語表記の名前・電話番号・メールが必要。確認メールのQRコードで入場（報道）",
+   "各回の開始15分を過ぎると予約は無効。1人1日1回まで（報道）"
+  ],
+  "note": "日本で11/27から開かれる「ちいかわクリニック」の香港の常設店での特設エリア。公式の告知が読めないため報道で確認。原文：CHIIKAWA SHOP（MOKO）Chiikawa Clinic。",
+  "autoAdded": true,
+  "addedAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
  }
 ]
