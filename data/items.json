@@ -3744,7 +3744,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000144.000074811.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-03",
   "how": [
    "入場は公式サイトのチケットが必要。当日入場できない場合があるので事前に確認。",
    "限定グッズ（スウェット・ファーハット・マフラー）は11/24(火)発売。",
@@ -6450,7 +6450,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_aake/index.html"
   ],
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-03",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-07",
@@ -6977,7 +6977,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_ikek/index.html"
   ],
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-03",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-11",
@@ -7140,7 +7140,8 @@
    "https://prtimes.jp/main/html/rd/p/000000083.000168561.html",
    "https://x.com/kiddyevent/status/2120714543215304734",
    "https://x.com/chiikawa_market/status/2121128477948813591",
-   "https://x.com/chiikawa_land/status/2123342094295289875"
+   "https://x.com/chiikawa_land/status/2123342094295289875",
+   "https://x.com/kiddyevent/status/2125874296228888727"
   ],
   "verifiedAt": "2026-12-01",
   "org": {
@@ -7159,8 +7160,12 @@
   "note": "ナースやお医者さんの姿になったちいかわたちがテーマの期間限定ショップ。グッズ第2弾は12/11(金)発売予定。営業時間は会場ごとに異なる。オンラインくじ「ちいかわくじ」で11/27に予定していた一部の商品は販売見合わせ（販売するときは改めて案内）。",
   "autoAdded": true,
   "addedAt": "2026-11-12",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-03",
   "log": [
+   {
+    "d": "2026-12-03",
+    "t": "第2弾（12/11〜）も一部会場はLINEの入店予約制と発表されました"
+   },
    {
     "d": "2026-11-20",
     "t": "ちいかわらんども入店予約制になりました（LINEで申込）"
@@ -7332,7 +7337,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_ekky/index.html"
   ],
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-03",
   "note": "JR京都駅の西口改札前の特設会場で開かれるちいかわPOP UP STORE。",
   "autoAdded": true,
   "addedAt": "2026-11-13",
@@ -7709,7 +7714,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000004262.000064643.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-03",
   "how": [
    "11/21(土)〜12/20(日)の毎週土曜・日曜に開設。各週末の2日間でアニメ第1話〜第382話を3周くり返し放送",
    "放送後1週間は無料配信あり（12/27(日)まで）",
@@ -7877,7 +7882,7 @@
   "qNone": "期間限定ショップでの販売",
   "src": "https://prtimes.jp/main/html/rd/p/000002201.000025606.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-03",
   "org": {
    "name": "株式会社グレープストーン",
    "url": "https://www.tokyobanana.jp/",
@@ -8026,7 +8031,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000047.000156996.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-03",
   "how": [
    "ちいかわクリスマスマーケットの入場チケットがなくても立ち寄れる",
    "アプリ『ちいかわぽけっと』のホーム画面を見せると「ちいぽけクリスマスリースカード」（全1種）を1人1枚（なくなり次第終了）"
@@ -8469,7 +8474,7 @@
   "autoAdded": true,
   "addedAt": "2026-11-24",
   "updatedAt": "2026-12-03",
-  "xpostNote": "2026-11-24 セブン‐イレブン公式（711SEJ）の予告ポストは見つかったが、一覧にないアカウントのため xpost には入れず",
+  "xpostNote": "2026-12-03 確認：ちいかわグッズ公式の投稿（IDから2026-12-03 10:00 JST）。本文に「ちいかわ × セブン‐イレブン コラボ」「全国のセブン‐イレブンにて本日12/3(木)からスタート」とあり一致。（以前：2026-11-24 セブン‐イレブン公式（711SEJ）の予告ポストは見つかったが、一覧にないアカウントのため xpost には入れず）",
   "dl": [
    {
     "k": "応募",
@@ -8489,7 +8494,8 @@
     "d": "2026-12-03",
     "t": "公式Xの引用ポストキャンペーン（12/3〜12/9）を追加しました"
    }
-  ]
+  ],
+  "xpost": "https://x.com/chiikawa_kouhou/status/2128293140633456963"
  },
  {
   "id": "20261211-bakery-nagoya-popup",
@@ -9398,6 +9404,32 @@
   "updatedAt": "2026-11-30"
  },
  {
+  "id": "20261201-parade-collect-book",
+  "region": "jp",
+  "t": "ちいかわ コレクトブック（プライズ）",
+  "cat": "goods",
+  "s": "2026-12-01",
+  "sp": "month",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "全国のアミューズメント施設（パレードのプライズ）",
+  "area": "",
+  "price": "",
+  "q": "",
+  "qNone": "プライズ（ゲームセンターの景品）",
+  "src": "https://x.com/parade_prize/status/2127930755934236729",
+  "srcType": "partner",
+  "verifiedAt": "2026-12-03",
+  "how": [
+   "ゲームセンターなどのクレーンゲームの景品（プライズ）。12月から登場予定で、くわしくは後日パレードから発表"
+  ],
+  "note": "シールやカードを集めて入れられるコレクトブック。パレード プライズ公式Xの「12月プライズ新情報」（12/2）で予告。",
+  "autoAdded": true,
+  "addedAt": "2026-12-03",
+  "updatedAt": "2026-12-03"
+ },
+ {
   "id": "20261130-vol9-flash-ad-tokyo",
   "region": "jp",
   "t": "『ちいかわ』9巻発売記念 フラッシュ広告（東京・新宿駅メトロプロムナード）",
@@ -9849,7 +9881,9 @@
   ],
   "autoAdded": true,
   "addedAt": "2026-12-03",
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-03",
+  "xpost": "https://x.com/chiikawa_market/status/2128052252950884809",
+  "xpostNote": "2026-12-03 確認：ちいかわマーケット公式の投稿（IDから2026-12-02 18:02 JST）。本文に「シーリングピンズ（全8種）1BOX 8個入 4,400円」「12/4(金)11時発売」とあり一致"
  },
  {
   "id": "20261211-clinic-gpsbox-otasuke",
