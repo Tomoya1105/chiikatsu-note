@@ -2664,7 +2664,7 @@
    "https://times.abema.tv/articles/-/10286120",
    "https://news.yahoo.co.jp/articles/5c70123b84eb14800e3dbd78e6c8c955a908dc9d"
   ],
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-04",
   "dl": [
    {
     "k": "抽選",
@@ -5270,7 +5270,7 @@
   "srcs": [
    "https://prtimes.jp/main/html/rd/p/000004138.000003639.html"
   ],
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-04",
   "org": {
    "name": "株式会社パルコ",
    "url": "https://cafe.parco.jp/",
@@ -5771,7 +5771,7 @@
   "srcs": [
    "https://prtimes.jp/main/html/rd/p/000000335.000086964.html"
   ],
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-04",
   "how": [
    "サンタ姿のちいかわ・ハチワレ・うさぎパンは11/13(金)〜12/27(日)、表参道とOSAKAの両店で販売",
    "3個買うと限定デザインのBOXに入れてもらえる（キャラクターは自由に選べる）",
@@ -6159,7 +6159,7 @@
    "https://escape.id/chiikawa/",
    "https://escape.id/chiikawa-org/p-chiikawa-kit/"
   ],
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-04",
   "how": [
    "ESCAPE.IDで11/4から郵送販売、11/9(月)から順次発送",
    "ローソンメトロス11店舗（赤坂見附・池袋南西口・渋谷・新宿東口など）で11/9から店頭販売",
@@ -6407,7 +6407,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_ahmi/index.html"
   ],
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-04",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-07",
@@ -6433,7 +6433,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_amot/index.html"
   ],
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-04",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-07",
@@ -8007,7 +8007,7 @@
    "https://gourmet.watch.impress.co.jp/docs/news/2157822.html",
    "https://animeanime.jp/article/2026/11/19/104922.html"
   ],
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-04",
   "how": [
    "LINE抽選は11/25の初日に全店で当選枠100万個に達し、予定より早く終了（くら寿司の公式発表）",
    "当選するとクーポンが表示される。引き換えは当選した店舗で11/27〜12/6の11:00〜20:00",
@@ -10234,6 +10234,62 @@
     "t": "セブン‐イレブン公式のキャンペーンページをもとに掲載しました"
    }
   ],
+  "autoAdded": true,
+  "addedAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
+ },
+ {
+  "id": "20261212-photoparty-kumiyama",
+  "region": "jp",
+  "t": "ちいかわ むちゃフォトパーティ!!＠イオンモール久御山",
+  "cat": "event",
+  "s": "2026-12-12",
+  "sp": "day",
+  "e": "2026-12-12",
+  "time": "撮影会 11:00・14:00・16:00（各30分）／ARラリー 10:00〜17:00",
+  "eNote": "",
+  "place": "イオンモール久御山 1F 憩いの広場（京都府久世郡久御山町）",
+  "area": "久御山",
+  "price": "参加無料",
+  "q": "",
+  "src": "https://www.aeon.jp/sc/kumiyama/event/event_e96653_as.html",
+  "srcType": "partner",
+  "verifiedAt": "2026-12-04",
+  "how": [
+   "撮影会（ちいかわ・ハチワレ・うさぎ）は参加券が必要。各回50組・合計150組、1組1枚の先着順",
+   "参加券とARラリーの景品引換券は当日9:00から南東バス停側の入口（屋外）で配布",
+   "ARラリーは自分のスマートフォンで参加。先着300名にちいかわシール（予定）。景品がなくなっても遊べる",
+   "撮影は自分のカメラで。握手・ハイタッチは不可"
+  ],
+  "note": "ちいかわ・ハチワレ・うさぎとの写真撮影会と、館内をめぐるARラリー。",
+  "autoAdded": true,
+  "addedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "xpostNote": "2026-12-04 検索（ちいかわ むちゃフォトパーティ イオンモール久御山）。一覧にある公式アカウントの久御山の告知は見つからず"
+ },
+ {
+  "id": "20261229-kakurenbo-ibaraki",
+  "region": "jp",
+  "t": "ちいかわとかくれんぼ！＠イオンモール茨木",
+  "cat": "event",
+  "s": "2026-12-29",
+  "sp": "day",
+  "e": "2026-12-30",
+  "time": "12/29 10:00〜21:00・12/30 10:00〜18:00",
+  "eNote": "",
+  "place": "イオンモール茨木 1F ジョイプラザ ほか館内（大阪府茨木市）",
+  "area": "茨木",
+  "price": "参加無料",
+  "q": "",
+  "src": "https://www.aeon.jp/sc/ibaraki/event/event_e95633_as.html",
+  "srcType": "partner",
+  "verifiedAt": "2026-12-04",
+  "how": [
+   "館内のポイントで自分のスマートフォンを使ってスタンプを集める（キャラクターの近くのQRコードを読み取る）",
+   "整理券の配布はなし",
+   "全部集めるとスマートフォン用のオリジナル壁紙がもらえる"
+  ],
+  "note": "館内にかくれたちいかわたちを探すスマホのフォトスタンプラリー。",
   "autoAdded": true,
   "addedAt": "2026-12-04",
   "updatedAt": "2026-12-04"
