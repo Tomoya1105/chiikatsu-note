@@ -8272,7 +8272,7 @@
   "qNone": "店頭限定の食べもの",
   "src": "https://prtimes.jp/main/html/rd/p/000000026.000157539.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-05",
   "how": [
    "幕張新都心店：モモンガ 11/27〜、くりまんじゅう 12/7〜、ラッコ 12/14〜、いずれも1/11まで",
    "横浜・名古屋：週がわり（モモンガ 11/27〜12/6・12/21〜27、くりまんじゅう 12/7〜13・12/28〜1/3、ラッコ 12/14〜20・1/4〜11）",
@@ -8307,7 +8307,7 @@
   "q": "",
   "src": "https://www.topstarnews.net/news/articleView.html?idxno=16280064",
   "srcType": "news",
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-05",
   "how": [
    "100%事前予約制（ポップコーンDプレイ）。1次予約は11/23 14:00から（入場 11/27〜12/10）、2次予約は12/7 14:00から（入場 12/11〜1/10）",
    "予約には会員登録と韓国の携帯電話番号での本人確認が必要（報道）",
@@ -8319,8 +8319,12 @@
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16280064",
    "src": "https://www.topstarnews.net/news/articleView.html?idxno=16280064"
   },
-  "note": "日本で11/27から開かれる「ちいかわクリニック」の韓国会場。購入者にクリップメモパッド、15万ウォン以上でプラスチック救急箱（なくなり次第終了）。原文：치이카와 클리닉 팝업스토어。公式の告知が読めないため報道で確認。",
+  "note": "日本で11/27から開かれる「ちいかわクリニック」の韓国会場。購入者にクリップメモパッド、15万ウォン以上でプラスチック救急箱（なくなり次第終了）。原文：치이카와 클리닉 팝업스토어。1/1はザ・現代ソウルの休業日のため休み。2次予約は12/7 14時から（入場は12/11〜1/10）。公式の告知が読めないため報道で確認。",
   "log": [
+   {
+    "d": "2026-12-05",
+    "t": "1/1休み・2次予約12/7 14時からを確かめました"
+   },
    {
     "d": "2026-11-21",
     "t": "ソウルの会場と予約の日程が報じられました"
@@ -8328,7 +8332,7 @@
   ],
   "autoAdded": true,
   "addedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-05",
   "dl": [
    {
     "k": "予約",
@@ -8741,7 +8745,7 @@
   "q": "",
   "src": "https://www.tokyoeki-1bangai.co.jp/feature/detail/?cd=000048",
   "srcType": "partner",
-  "verifiedAt": "2026-11-29",
+  "verifiedAt": "2026-12-05",
   "how": [
    "スマホで参加するデジタルスタンプラリー。キャンペーンページで初回だけアンケートに答えて「はじめる」をタップ",
    "館内3か所のスタンプスポットで二次元コードを読み取る",
@@ -9633,7 +9637,7 @@
   "qNone": "発売前で、楽天への出品は未確認（12/2確認）",
   "src": "https://heart-ltd.jp/product/113156/",
   "srcType": "partner",
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-05",
   "how": [
    "12/7発売予定。発売日は地域・店舗によって異なる場合がある（メーカー発表）"
   ],
@@ -9814,7 +9818,7 @@
   "q": "",
   "src": "https://www.hokkaido-airports.com/ja/corporate/pressrelease/assets/docs/261113_Release_HAP.pdf",
   "srcType": "partner",
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-05",
   "org": {
    "name": "株式会社Juice（共催：北海道エアポート株式会社）",
    "url": "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/new_chitose/",
@@ -10293,5 +10297,178 @@
   "autoAdded": true,
   "addedAt": "2026-12-04",
   "updatedAt": "2026-12-04"
+ },
+ {
+  "id": "20261218-market-fukunokami-strap",
+  "region": "jp",
+  "t": "福の神なくりまんじゅう・おかめのマスコット、優しくなったうさぎとお守り、ラバーストラップキーホルダー（ちいかわマーケット 12/18発売）",
+  "cat": "goods",
+  "s": "2026-12-18",
+  "sp": "day",
+  "e": null,
+  "time": "11:00〜",
+  "eNote": "数量制限（1会計につき各1個まで）",
+  "place": "ちいかわマーケット（公式通販）",
+  "area": "",
+  "price": "ラバーストラップキーホルダー 各770円、うさぎとお守りセット 2,750円、マスコットセット（福の神なくりまんじゅう・おかめ）3,080円",
+  "q": "",
+  "qNone": "ちいかわマーケットの新商品で、楽天への出品は未確認（12/5確認）",
+  "src": "https://chiikawamarket.jp/collections/20261218",
+  "srcType": "official",
+  "srcs": [
+   "https://chiikawamarket.jp/products/4571609413806",
+   "https://nijimen.kusuguru.co.jp/topics/676632"
+  ],
+  "verifiedAt": "2026-12-05",
+  "how": [
+   "12/18(金)11時から、ちいかわマーケット（公式通販）で発売",
+   "1会計につき各1個まで（商品ページのタグ）"
+  ],
+  "note": "ラバーストラップキーホルダーはちいかわ・ハチワレ・うさぎ・モモンガ・くりまんじゅう・ラッコ・シーサー・古本屋の8種。",
+  "autoAdded": true,
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "log": [
+   {
+    "d": "2026-12-05",
+    "t": "ちいかわマーケットに12/18発売の商品ページが出ました"
+   }
+  ],
+  "xpostNote": "2026-12-05 検索（chiikawa_market 12月18日 ちいプラ 自転車 先行予約 マスコット）。ちいかわマーケット公式の告知（status/2128800611768660231、IDから2026-12-04 19:36 JST）は記事で引用されていたが、本文を検索結果で読めず未登録"
+ },
+ {
+  "id": "20261218-chiipla-bike-preorder",
+  "region": "jp",
+  "t": "ちいプラ ちいかわと自転車・ハチワレと自転車 先行予約（12/25発売）（予約）",
+  "cat": "goods",
+  "s": "2026-12-18",
+  "sp": "day",
+  "e": "2026-12-25",
+  "time": "11:00〜",
+  "eNote": "数量制限（1会計につき各1個まで）・12/25以降に順次お届け",
+  "place": "ちいかわマーケット（公式通販）",
+  "area": "",
+  "price": "ちいかわと自転車 1,650円、ハチワレと自転車（二輪自転車付き）1,980円",
+  "q": "",
+  "qNone": "ちいかわマーケットの先行予約で、楽天で同じ販売分と言い切れない",
+  "rs": "2026-12-18T11:00",
+  "re": null,
+  "rsv": [
+   {
+    "n": "ちいかわと自転車",
+    "u": "https://chiikawamarket.jp/products/4571609412267",
+    "so": false
+   },
+   {
+    "n": "ハチワレと自転車",
+    "u": "https://chiikawamarket.jp/products/4571609412274",
+    "so": false
+   }
+  ],
+  "src": "https://chiikawamarket.jp/products/4571609412267",
+  "srcType": "official",
+  "srcs": [
+   "https://chiikawamarket.jp/products/4571609412274",
+   "https://chiikawamarket.jp/collections/20261218",
+   "https://nijimen.kusuguru.co.jp/topics/676632"
+  ],
+  "verifiedAt": "2026-12-05",
+  "how": [
+   "12/18(金)11時から、ちいかわマーケットで先行予約。12/25(金)発売・12/25以降に順次お届け"
+  ],
+  "note": "10月の受注で完売した「ちいプラ」第1弾のちいかわ・ハチワレが、12/18から先行予約、12/25発売（商品名の表記）。うさぎと自転車は2027年1月下旬から順次発送の予約商品として別ページ。",
+  "autoAdded": true,
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "log": [
+   {
+    "d": "2026-12-05",
+    "t": "12/18 11時から先行予約・12/25発売と商品ページに出ました"
+   }
+  ]
+ },
+ {
+  "id": "20261216-pus-aeon-kisarazu",
+  "region": "jp",
+  "t": "ちいかわPOP UP STORE＠イオンモール木更津",
+  "cat": "event",
+  "s": "2026-12-16",
+  "sp": "day",
+  "e": "2026-12-27",
+  "time": "10:00〜19:00（最終日は18:00閉場）",
+  "eNote": "12/16〜12/20は入場整理券・特典はなくなり次第終了",
+  "place": "イオンモール木更津 1F サウスアトリウム（千葉県木更津市）",
+  "area": "木更津",
+  "price": "",
+  "src": "https://x.com/chiikawa_popup/status/2128061041452241257",
+  "srcType": "official",
+  "srcs": [
+   "https://chiikawa-info.jp/p26/pus_aksr/",
+   "https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-store-aeonmall-kisarazu-2026/"
+  ],
+  "verifiedAt": "2026-12-05",
+  "how": [
+   "12/16〜12/20は入場整理券での入場（配布方法は公式Xで案内。混雑状況によりフリー入場に切り替えの場合あり）",
+   "ちいかわ関連商品1会計ごとにオリジナルステッカー1枚、2,200円以上でPOP UP STORE専用ショッパー（なくなり次第終了）"
+  ],
+  "note": "ちいかわPOP UP STORE公式の告知（IDから2026-12-02投稿）で開催決定。",
+  "autoAdded": true,
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "xpostNote": "2026-12-05 検索（chiikawa_popup イオンモール木更津）。公式の告知ポストのURLは記事で確認できたが、本文を検索結果で直接読めず xpost は未登録"
+ },
+ {
+  "id": "20261216-pus-takasaki-takashimaya",
+  "region": "jp",
+  "t": "ちいかわPOP UP STORE＠高崎髙島屋",
+  "cat": "event",
+  "s": "2026-12-16",
+  "sp": "day",
+  "e": "2027-01-04",
+  "time": "",
+  "eNote": "",
+  "place": "高崎髙島屋 6階 催会場（群馬県高崎市）",
+  "area": "高崎",
+  "price": "",
+  "src": "https://x.com/chiikawa_popup/status/2128061590385877447",
+  "srcType": "official",
+  "srcs": [
+   "https://chiikawa-info.jp/p26/pus_tsts/"
+  ],
+  "verifiedAt": "2026-12-05",
+  "note": "ちいかわPOP UP STORE公式が12/2に群馬での開催決定を告知。整理券などの詳細は公式Xで案内予定。",
+  "autoAdded": true,
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "xpostNote": "2026-12-05 検索（ちいかわPOP UP STORE公式 群馬 高崎髙島屋）。公式アカウントの抜粋で群馬開催決定（12/2）は見えたが、投稿の本文を直接読めず xpost は未登録"
+ },
+ {
+  "id": "20261218-pus-sogo-omiya",
+  "region": "jp",
+  "t": "ちいかわPOP UP STORE＠そごう大宮店",
+  "cat": "event",
+  "s": "2026-12-18",
+  "sp": "day",
+  "e": "2027-01-12",
+  "time": "10:00〜19:00（1/1休業、1/2は9:30〜18:30、最終日は17:00閉場）",
+  "eNote": "12/18〜12/20は入場整理券・特典はなくなり次第終了",
+  "place": "そごう大宮店 7階 催事場（埼玉県さいたま市大宮区）",
+  "area": "大宮",
+  "price": "",
+  "src": "https://chiikawa-info.jp/p26/pus_sgom/",
+  "srcType": "official",
+  "srcs": [
+   "https://nijimen.kusuguru.co.jp/topics/676689"
+  ],
+  "verifiedAt": "2026-12-05",
+  "how": [
+   "12/18〜12/20は入場整理券での入場（混雑状況によりフリー入場に切り替えの場合あり）",
+   "ちいかわ関連商品1会計ごとに限定ステッカー1枚、2,200円以上でPOP UP STORE専用ショッパー（なくなり次第終了）"
+  ],
+  "note": "12/18発売の新商品（マスコット、ラバーストラップキーホルダーなど）や、12/25発売のちいプラ（ちいかわ・ハチワレと自転車）も取り扱い予定。",
+  "autoAdded": true,
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "xpostNote": "2026-12-05 検索（chiikawa_popup そごう大宮店 7階 2026年12月18日）。公式アカウントの抜粋に会場と会期が出たが、投稿のURLが確かめられず未登録"
  }
 ]

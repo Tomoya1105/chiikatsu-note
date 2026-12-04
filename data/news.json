@@ -67,6 +67,39 @@
   "addedAt": "2026-12-04"
  },
  {
+  "id": "20261204-tiktok-trend-award",
+  "date": "2026-12-04",
+  "tag": "anime",
+  "title": "映画ちいかわ、TikTokトレンド大賞でエンタメ部門賞",
+  "sum": "「TikTokトレンド大賞2026」で、映画ちいかわ 人魚の島のひみつがエンタメ部門賞（作品）に。感想や考察の投稿がTikTokで広がったことが評価されました。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000001386.000030435.html",
+  "itemId": "",
+  "addedAt": "2026-12-05"
+ },
+ {
+  "id": "20261204-pus-sogo-omiya",
+  "date": "2026-12-04",
+  "tag": "event",
+  "title": "そごう大宮店で12/18からちいかわPOP UP",
+  "sum": "そごう大宮店7階で12/18〜1/12にちいかわPOP UP STORE。最初の3日間は入場整理券制で、買うと限定ステッカーがもらえます。",
+  "source": "にじめん",
+  "src": "https://nijimen.kusuguru.co.jp/topics/676689",
+  "itemId": "20261218-pus-sogo-omiya",
+  "addedAt": "2026-12-05"
+ },
+ {
+  "id": "20261204-market-1218-goods",
+  "date": "2026-12-04",
+  "tag": "goods",
+  "title": "福の神なくりまんじゅうのマスコットが12/18発売",
+  "sum": "ちいかわマーケットで12/18 11時から、おかめとセットのくりまんじゅうのマスコットや8種のラバーストラップを発売。ちいプラの自転車2種も先行予約されます。",
+  "source": "にじめん",
+  "src": "https://nijimen.kusuguru.co.jp/topics/676632",
+  "itemId": "20261218-market-fukunokami-strap",
+  "addedAt": "2026-12-05"
+ },
+ {
   "id": "20261203-yurayura-solar",
   "date": "2026-12-03",
   "tag": "goods",
@@ -98,6 +131,17 @@
   "src": "https://game.watch.impress.co.jp/docs/news/2161244.html",
   "itemId": "20261130-seven-chiikawa-fair",
   "addedAt": "2026-12-03"
+ },
+ {
+  "id": "20261203-pus-kisarazu",
+  "date": "2026-12-03",
+  "tag": "event",
+  "title": "イオンモール木更津で12/16からPOP UP",
+  "sum": "千葉のイオンモール木更津1Fで12/16〜12/27にちいかわPOP UP STORE。12/16〜20は整理券での入場で、群馬の高崎髙島屋でも同じ日から開かれます。",
+  "source": "コラボカフェ",
+  "src": "https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-store-aeonmall-kisarazu-2026/",
+  "itemId": "20261216-pus-aeon-kisarazu",
+  "addedAt": "2026-12-05"
  },
  {
   "id": "20261202-fns-usagi-rap",
