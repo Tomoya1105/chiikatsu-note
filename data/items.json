@@ -429,7 +429,7 @@
   "time": "",
   "updatedAt": "2026-11-25",
   "srcType": "partner",
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-05",
   "qNone": "セブン‐イレブンの店頭・ネット予約のみ",
   "xpostNote": "2026-10-25 公式ポストを検索したが、一覧にある公式アカウントで本文とURLが確かめられるものは見つからず",
   "dl": [
@@ -1594,7 +1594,7 @@
   "time": "",
   "updatedAt": "2026-09-27",
   "srcType": "partner",
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-05",
   "srcs": [
    "https://animeanime.jp/article/2026/09/26/103251.html"
   ]
@@ -1854,7 +1854,7 @@
   "place": "ちいかわらんど、ちいかわPOP UP STORE、スーパー、ドラッグストアなど",
   "src": "https://prtimes.jp/main/html/rd/p/000001092.000010538.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-05",
   "xpost": "https://x.com/chiikawa_kouhou/status/2113072853088358705",
   "xpostNote": "投稿日2026-10-22 10:00（IDから計算）。本文に「アニメちいかわ きのこのポタージュ・ほうれんそうのポタージュ」「10月22日（木）より」「オリジナルシール1枚入り」（2026-10-24 検索結果で確認）",
   "srcs": [
@@ -6776,7 +6776,7 @@
   "srcs": [
    "https://animeanime.jp/article/2026/11/09/104614.html"
   ],
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-05",
   "autoAdded": true,
   "addedAt": "2026-11-09",
   "updatedAt": "2026-11-09",
@@ -8867,18 +8867,24 @@
   "srcs": [
    "https://chiikawamarket.jp/products/4571609413585-01",
    "https://prtimes.jp/main/html/rd/p/000000083.000168561.html",
-   "https://chiikawamarket.jp/products/4570189213653"
+   "https://chiikawamarket.jp/products/4570189213653",
+   "https://x.com/chiikawa_kouhou/status/2128051797361037573",
+   "https://chiikawamarket.jp/products/4571609412878"
   ],
   "verifiedAt": "2026-12-04",
   "how": [
    "ちいかわマーケットで12/11(金)11時から販売。予約・数量限定の商品は1会計につき各1個まで",
    "予約商品は2027年4月中旬以降の順次発送で、通常商品と同時に買えない（発送が遅れてもキャンセル不可）"
   ],
-  "note": "第2弾は84商品（12/11発売ページの件数）。歯なみんなのマスコット（9種・1,540円）、レントゲンだもん！光る3Dマグネット（1,650円）、ないぞういろいろチャームマーカー、リール付きキーケース、レンチキュラートートバッグ（5,500円）、ボンボンドロップシール（ナースなみんな・からだのいろいろ／各550円）、血行促進リラクシングウェア（上下セット・M/L・8,800円）など。一部は予約・数量限定。",
+  "note": "第2弾は84商品（12/11発売ページの件数）。歯なみんなのマスコット（9種・1,540円）、レントゲンだもん！光る3Dマグネット（1,650円）、ないぞういろいろチャームマーカー、リール付きキーケース、レンチキュラートートバッグ（5,500円）、ボンボンドロップシール（ナースなみんな・からだのいろいろ／各550円）、血行促進リラクシングウェア（上下セット・M/L・8,800円）など。一部は予約・数量限定。 ほかに、みんなでみがこう 歯なみんなのマルチスタンド（ちいかわ・ハチワレ・うさぎ／各1,430円）、ペン＆歯ブラシポーチ（1,650円）、紙コップみたいなメラミンカップも12/11から（ちいかわクリニック各会場・ちいかわらんどでも順次発売）。",
   "autoAdded": true,
   "addedAt": "2026-11-26",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-05",
   "log": [
+   {
+    "d": "2026-12-05",
+    "t": "マルチスタンド・ペン＆歯ブラシポーチ・メラミンカップの12/11発売（ちいかわグッズ公式の告知）を書き足しました"
+   },
    {
     "d": "2026-11-29",
     "t": "第2弾にボンボンドロップシール（2種・各550円）があることを確かめました"
@@ -9303,9 +9309,9 @@
   "eNote": "",
   "price": "",
   "q": "",
-  "src": "https://x.com/chiikawa_popup",
+  "src": "https://chiikawa-info.jp/p26/pus_mfmg/index.html",
   "srcType": "official",
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-05",
   "id": "20261211-pus-marui-mizonokuchi",
   "region": "jp",
   "t": "ちいかわPOP UP STORE＠マルイファミリー溝口",
@@ -9313,11 +9319,20 @@
   "e": "2027-01-10",
   "place": "マルイファミリー溝口 4F 溝ノ口テラス（神奈川県川崎市高津区）",
   "area": "溝の口",
-  "note": "ちいかわPOP UP STORE公式Xの告知で確認（会場ページでの確認は次回）。",
+  "note": "ちいかわインフォのPOP UP STOREのページ（会場・会期）で確認。",
   "xpostNote": "2026-11-29 検索（ちいかわPOP UP STORE公式 開催が決定 2026年12月）。公式アカウントのページの抜粋に会場と会期が出たが、投稿のURLが確かめられず未登録／2026-12-01 再検索（chiikawa_popup 佐野新都市 下田 溝口 12月11日。アカウントのページの抜粋のみで投稿のURLは確かめられず）",
   "autoAdded": true,
   "addedAt": "2026-11-29",
-  "updatedAt": "2026-11-29"
+  "updatedAt": "2026-12-05",
+  "srcs": [
+   "https://x.com/chiikawa_popup"
+  ],
+  "log": [
+   {
+    "d": "2026-12-05",
+    "t": "ちいかわインフォに会場のページ（12/11〜1/10・4F 溝ノ口テラス）が出ていることを確かめました"
+   }
+  ]
  },
  {
   "cat": "event",
@@ -9879,7 +9894,7 @@
   "qNone": "発売前で楽天の出品は未確認（12/2確認）",
   "src": "https://www.bandai.co.jp/candy/products/2026/4570117933547000.html",
   "srcType": "partner",
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-05",
   "how": [
    "全国の量販店の菓子売場などで12/21(月)発売（店頭での取り扱い開始日は店舗によって異なる）"
   ],
@@ -10470,5 +10485,74 @@
   "addedAt": "2026-12-05",
   "updatedAt": "2026-12-05",
   "xpostNote": "2026-12-05 検索（chiikawa_popup そごう大宮店 7階 2026年12月18日）。公式アカウントの抜粋に会場と会期が出たが、投稿のURLが確かめられず未登録"
+ },
+ {
+  "region": "jp",
+  "cat": "event",
+  "sp": "day",
+  "time": "",
+  "eNote": "",
+  "price": "",
+  "q": "",
+  "srcType": "official",
+  "autoAdded": true,
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "verifiedAt": "2026-12-05",
+  "id": "20261218-pus-aeon-shinrifu",
+  "t": "ちいかわPOP UP STORE＠イオンモール新利府",
+  "s": "2026-12-18",
+  "e": "2027-01-05",
+  "place": "イオンモール新利府（宮城県宮城郡利府町）",
+  "area": "利府",
+  "src": "https://chiikawa-info.jp/p26/pus_amsr/index.html",
+  "note": "ちいかわインフォのPOP UP STOREのページ（会場名・会期）で確認。売場の階・整理券などの詳細は未確認。",
+  "xpostNote": "2026-12-05 検索（chiikawa_popup 新利府）。一覧にある公式アカウントの今回の投稿は見つからず"
+ },
+ {
+  "region": "jp",
+  "cat": "event",
+  "sp": "day",
+  "time": "",
+  "eNote": "",
+  "price": "",
+  "q": "",
+  "srcType": "official",
+  "autoAdded": true,
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "verifiedAt": "2026-12-05",
+  "id": "20261204-pus-mito-excel",
+  "t": "ちいかわPOP UP STORE＠水戸エクセル",
+  "s": "2026-12-04",
+  "e": "2026-12-20",
+  "place": "水戸エクセル 本館3階 特設会場（茨城県水戸市）",
+  "area": "水戸",
+  "src": "https://x.com/chiikawa_popup",
+  "note": "ちいかわPOP UP STORE公式Xの告知（会場・会期）で確認。",
+  "xpostNote": "2026-12-05 検索（水戸エクセル ちいかわ 2026年12月）。公式アカウントのページの抜粋に会場と会期が出たが、投稿のURLが確かめられず未登録"
+ },
+ {
+  "region": "jp",
+  "cat": "event",
+  "sp": "day",
+  "time": "",
+  "eNote": "",
+  "price": "",
+  "q": "",
+  "srcType": "official",
+  "autoAdded": true,
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "verifiedAt": "2026-12-05",
+  "id": "20261218-pus-kintetsu-nara",
+  "t": "ちいかわPOP UP STORE＠近鉄百貨店奈良店",
+  "s": "2026-12-18",
+  "e": "2027-01-04",
+  "place": "近鉄百貨店奈良店 3階 催事場（奈良県奈良市）",
+  "area": "奈良",
+  "src": "https://x.com/chiikawa_popup",
+  "note": "ちいかわPOP UP STORE公式Xの告知（会場・会期）で確認。会場ページでの確認は次回。",
+  "xpostNote": "2026-12-05 検索（chiikawa_popup 水戸エクセル 近鉄百貨店奈良店）。公式アカウントのページの抜粋に会場と会期が出たが、投稿のURLが確かめられず未登録"
  }
 ]
