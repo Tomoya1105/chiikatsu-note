@@ -8547,7 +8547,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000339.000086964.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-06",
   "org": {
    "name": "株式会社エルティーアール（ちいかわベーカリー運営）",
    "url": "https://chiikawabakery.jp/",
@@ -8615,7 +8615,7 @@
    "https://heart-ltd.jp/product/112095/",
    "https://heart-ltd.jp/product/112091/"
   ],
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-06",
   "note": "チョコラッピング缶（2,268円・9個入）、ポーチギフト、チョコデコ缶、プチスイートギフト、プチギフト（全6種）の5商品。発売日は地域・店舗で異なる場合あり。",
   "autoAdded": true,
   "addedAt": "2026-11-24",
@@ -9129,7 +9129,7 @@
   "q": "",
   "src": "https://chiikawabakery.jp/topics/20261127",
   "srcType": "official",
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-06",
   "how": [
    "オープン当初はデジタル整理券で案内（整理券の情報はちいかわベーカリーTOKYO公式Xで発表）",
    "顔のパンは「ちいかわベーカリー mini セット」（3個入・1,770円）だけで販売し、単品はなし",
@@ -9380,7 +9380,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000085.000168561.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-06",
   "org": {
    "name": "株式会社グレイ・パーカー・サービス",
    "url": "https://x.com/grayparkasevice",
@@ -9973,7 +9973,7 @@
    "https://chiikawamarket.jp/products/4571609412854",
    "https://chiikawamarket.jp/products/4571609412854-01"
   ],
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-06",
   "how": [
    "12/11(金)からちいかわクリニックの各会場・ちいかわらんど・ちいかわマーケットなどで順次発売（全4種ランダム）",
    "ちいかわマーケットでは12/11(金)11時から。予約・数量限定の分は2027年4月中旬以降の順次発送で、通常商品と同時に買えない"
@@ -10007,7 +10007,7 @@
   "q": "",
   "src": "https://hanyu.aeonmall.jp/event/0645f4d8-4295-4bdd-a9dc-b7860a30ec59",
   "srcType": "partner",
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-06",
   "how": [
    "参加には当日配布の「撮影会参加券」が必要。1組1枚（1組5名まで）、9:30ごろから1階 北Cシネマ側入口で配布",
    "列が途切れたら配布場所はちいかわ POP UP STORE に移る。混雑によって配布が早まることもある",
@@ -10591,5 +10591,66 @@
   "autoAdded": true,
   "addedAt": "2026-12-06",
   "updatedAt": "2026-12-06"
+ },
+ {
+  "id": "20261203-seven-goods-tumbler-pouch",
+  "region": "jp",
+  "t": "セブン‐イレブン ちいかわ ステンレスタンブラー・中華まん袋風ポーチ",
+  "cat": "goods",
+  "s": "2026-12-03",
+  "sp": "day",
+  "e": null,
+  "time": "",
+  "eNote": "なくなり次第終了",
+  "place": "全国のセブン‐イレブン（一部店舗を除く）・セブンネットショッピング",
+  "area": "",
+  "price": "ステンレスタンブラー（カフェカップver.／ペールトーンver.）各2,420円、中華まん袋風ポーチ 1,650円",
+  "q": "",
+  "qNone": "セブン‐イレブン・セブンネットショッピングの限定グッズ",
+  "src": "https://www.sej.co.jp/cmp/ck2612/collabo/",
+  "srcType": "partner",
+  "srcs": [
+   "https://prtimes.jp/main/html/rd/p/000001373.000155396.html"
+  ],
+  "verifiedAt": "2026-12-06",
+  "how": [
+   "12/3(木)から全国のセブン‐イレブン（一部店舗を除く）で順次発売。セブンネットショッピングでも販売",
+   "LINEミニアプリのシリアル応募キャンペーンの対象外"
+  ],
+  "note": "セブン‐イレブンの冬のちいかわコラボのグッズ。タンブラーは550mlで、コーヒーカップをそのまま入れられる口径。",
+  "autoAdded": true,
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06"
+ },
+ {
+  "id": "20261218-seven-goods-cafecup-ecobag",
+  "region": "jp",
+  "t": "セブン‐イレブン ちいかわ カフェカップポーチ・中華まん風収納ケース付きオリジナルエコバッグ",
+  "cat": "goods",
+  "s": "2026-12-18",
+  "sp": "day",
+  "e": null,
+  "time": "",
+  "eNote": "なくなり次第終了",
+  "place": "全国のセブン‐イレブン（一部店舗を除く）・セブンネットショッピング",
+  "area": "",
+  "price": "カフェカップポーチ 2,640円、中華まん風収納ケース付きオリジナルエコバッグ 1,540円",
+  "q": "",
+  "qNone": "セブン‐イレブン・セブンネットショッピングの限定グッズ",
+  "src": "https://www.sej.co.jp/cmp/ck2612/collabo/",
+  "srcType": "partner",
+  "srcs": [
+   "https://prtimes.jp/main/html/rd/p/000001373.000155396.html"
+  ],
+  "verifiedAt": "2026-12-06",
+  "how": [
+   "12/18(金)から全国のセブン‐イレブン（一部店舗を除く）で順次発売。セブンネットショッピングでも販売予定",
+   "LINEミニアプリのシリアル応募キャンペーンの対象外"
+  ],
+  "note": "セブン‐イレブンの冬のちいかわコラボのグッズ第2弾。",
+  "autoAdded": true,
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "xpostNote": "2026-12-06 検索（ちいかわ カフェカップポーチ 中華まん エコバッグ セブン 12/18）。公式アカウントの該当投稿は見つからず"
  }
 ]
