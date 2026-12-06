@@ -3991,17 +3991,24 @@
   "q": "ちいかわ ウエハース エールカードコレクション",
   "src": "https://www.bandai.co.jp/candy/products/2026/4570117930188000.html",
   "srcType": "partner",
-  "verifiedAt": "2026-12-04",
-  "note": "メタリックに輝くキラキラカード全25種（うちシークレット1種）入りのウエハース。店頭での発売日はお店によって異なる場合があります。",
+  "verifiedAt": "2026-12-06",
+  "note": "メタリックに輝くキラキラカード全25種（うちシークレット1種）入りのウエハース。店頭での発売日はお店によって異なる場合があります。 ファミリーマートでは12/7午後から順次発売（予約・取り置き不可、店舗により取り扱いなし）。",
   "autoAdded": true,
   "addedAt": "2026-10-15",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-06",
   "xpostNote": "2026-11-30 再検索（chiikawa_kouhou ウエハース エールカードコレクション）。ファン・販売店の投稿のみで、一覧にある公式アカウントの投稿は見つからず／2026-11-20 検索（chiikawa_kouhou ウエハース エールカードコレクション）したが、一覧にある公式アカウントの投稿は見つからず／2026-11-26 検索（chiikawa_kouhou ウエハース エールカード）。一覧にある公式アカウントの今回の投稿は見つからず／2026-11-28 再検索（chiikawa_kouhou ウエハース エールカードコレクション）。一覧にある公式アカウントの投稿は見つからず（ファン・通販の投稿のみ）／2026-11-29 再検索（chiikawa_kouhou ウエハース エールカードコレクション）、一覧にある公式アカウントの投稿は見つからず",
   "log": [
+   {
+    "d": "2026-12-06",
+    "t": "ファミリーマートでは12/7午後から順次発売と分かりました"
+   },
    {
     "d": "2026-12-01",
     "t": "発売日が12/7(月)に決まりました"
    }
+  ],
+  "srcs": [
+   "https://gourmet.watch.impress.co.jp/docs/news/2160911.html"
   ]
  },
  {
@@ -6459,7 +6466,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_aake/index.html"
   ],
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-06",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-07",
@@ -6712,7 +6719,7 @@
   "srcs": [
    "https://animeanime.jp/article/2026/11/09/104614.html"
   ],
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-06",
   "autoAdded": true,
   "addedAt": "2026-11-09",
   "updatedAt": "2026-11-09",
@@ -6993,7 +7000,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_ikek/index.html"
   ],
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-06",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-11",
@@ -7353,7 +7360,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_ekky/index.html"
   ],
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-06",
   "note": "JR京都駅の西口改札前の特設会場で開かれるちいかわPOP UP STORE。",
   "autoAdded": true,
   "addedAt": "2026-11-13",
@@ -8953,7 +8960,7 @@
   "qNone": "期間限定ショップでの販売",
   "src": "https://prtimes.jp/main/html/rd/p/000002212.000025606.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-06",
   "org": {
    "name": "株式会社グレープストーン",
    "url": "https://www.tokyobanana.jp/",
@@ -9406,7 +9413,7 @@
   "qNone": "期間限定ショップでの販売",
   "src": "https://www.tokyobanana.jp/products/banana_chiikawa.html",
   "srcType": "partner",
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-06",
   "org": {
    "name": "株式会社グレープストーン",
    "url": "https://www.tokyobanana.jp/",
