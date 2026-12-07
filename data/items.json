@@ -2664,7 +2664,7 @@
    "https://times.abema.tv/articles/-/10286120",
    "https://news.yahoo.co.jp/articles/5c70123b84eb14800e3dbd78e6c8c955a908dc9d"
   ],
-  "verifiedAt": "2026-12-04",
+  "verifiedAt": "2026-12-07",
   "dl": [
    {
     "k": "抽選",
@@ -5277,7 +5277,7 @@
   "srcs": [
    "https://prtimes.jp/main/html/rd/p/000004138.000003639.html"
   ],
-  "verifiedAt": "2026-12-04",
+  "verifiedAt": "2026-12-07",
   "org": {
    "name": "株式会社パルコ",
    "url": "https://cafe.parco.jp/",
@@ -5778,7 +5778,7 @@
   "srcs": [
    "https://prtimes.jp/main/html/rd/p/000000335.000086964.html"
   ],
-  "verifiedAt": "2026-12-04",
+  "verifiedAt": "2026-12-07",
   "how": [
    "サンタ姿のちいかわ・ハチワレ・うさぎパンは11/13(金)〜12/27(日)、表参道とOSAKAの両店で販売",
    "3個買うと限定デザインのBOXに入れてもらえる（キャラクターは自由に選べる）",
@@ -6418,7 +6418,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_ahmi/index.html"
   ],
-  "verifiedAt": "2026-12-04",
+  "verifiedAt": "2026-12-07",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-07",
@@ -6444,7 +6444,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_amot/index.html"
   ],
-  "verifiedAt": "2026-12-04",
+  "verifiedAt": "2026-12-07",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-07",
@@ -7170,7 +7170,7 @@
    "https://x.com/chiikawa_land/status/2123342094295289875",
    "https://x.com/kiddyevent/status/2125874296228888727"
   ],
-  "verifiedAt": "2026-12-04",
+  "verifiedAt": "2026-12-07",
   "org": {
    "name": "株式会社キデイランド",
    "url": "https://www.kiddyland.co.jp/",
@@ -7522,8 +7522,8 @@
   "region": "jp",
   "t": "ちいかわ カード型スマホスタンド（検定証・免許証デザイン／グルマンディーズ）",
   "cat": "goods",
-  "s": "2027-01-15",
-  "sp": "mid",
+  "s": "2027-01-25",
+  "sp": "late",
   "e": null,
   "time": "",
   "eNote": "",
@@ -7536,12 +7536,18 @@
   "srcType": "partner",
   "verifiedAt": "2026-12-07",
   "how": [
-   "グルマンディーズ公式通販で予約受付中（2027年1月中旬発売予定・発売後に順次発送）"
+   "グルマンディーズ公式通販で予約受付中（2027年1月下旬発売予定・発売後に順次発送）"
   ],
   "note": "作中の検定証・免許証がモチーフのカード型スマホスタンド全5種（草むしり検定書のちいかわ・ハチワレ・うさぎ、酒免許証のくりまんじゅう、スーパーアルバイターのシーサー）。",
   "autoAdded": true,
   "addedAt": "2026-11-15",
-  "updatedAt": "2026-11-15"
+  "updatedAt": "2026-12-07",
+  "log": [
+   {
+    "d": "2026-12-07",
+    "t": "発売予定が1月中旬から1月下旬に変わりました"
+   }
+  ]
  },
  {
   "id": "20261118-shimamura-shimitori",
@@ -9441,8 +9447,8 @@
   "region": "jp",
   "t": "ちいかわ シーサー超BIGぬいぐるみ（プライズ）",
   "cat": "goods",
-  "s": "2026-12-01",
-  "sp": "month",
+  "s": "2026-12-15",
+  "sp": "mid",
   "e": null,
   "time": "",
   "eNote": "",
@@ -9451,19 +9457,26 @@
   "price": "",
   "q": "",
   "qNone": "プライズ（ゲームセンターの景品）",
-  "src": "https://x.com/parade_prize/status/2127236448919445993",
+  "src": "https://www.parade-inc.net/products/p261205",
   "srcType": "partner",
   "srcs": [
-   "https://www.inside-games.jp/article/2026/11/30/191794.html"
+   "https://x.com/parade_prize/status/2127236448919445993",
+   "https://inside-games.jp/article/2026/12/07/192207.html"
   ],
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-07",
   "how": [
-   "ゲームセンターなどのクレーンゲームの景品（プライズ）。12月から登場予定で、くわしくは後日パレードから発表"
+   "ゲームセンターなどのクレーンゲームの景品（プライズ）。12月中旬から全国のアミューズメント施設で順次登場"
   ],
-  "note": "全長約45cmのシーサーの超BIGぬいぐるみ。パレード プライズ公式Xの「12月プライズ新情報」（11/30）で予告。",
+  "note": "全長約45cmのシーサーの超BIGぬいぐるみ（全1種）。パレードの商品ページで12月中旬からの展開と発表。",
   "autoAdded": true,
   "addedAt": "2026-11-30",
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-07",
+  "log": [
+   {
+    "d": "2026-12-07",
+    "t": "登場時期が12月中旬からに決まりました"
+   }
+  ]
  },
  {
   "id": "20261201-parade-collect-book",
@@ -10661,5 +10674,216 @@
   "addedAt": "2026-12-06",
   "updatedAt": "2026-12-06",
   "xpostNote": "2026-12-06 検索（ちいかわ カフェカップポーチ 中華まん エコバッグ セブン 12/18）。公式アカウントの該当投稿は見つからず"
+ },
+ {
+  "region": "jp",
+  "sp": "day",
+  "eNote": "",
+  "price": "330円〜4,510円（マスコット 各2,200円）",
+  "q": "",
+  "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html",
+  "srcType": "press",
+  "srcs": [
+   "https://chiikawa-pocket-goods-store.com/",
+   "https://jp.chiikawa-pocket.com/ja/"
+  ],
+  "verifiedAt": "2026-12-07",
+  "org": {
+   "name": "株式会社アプリボット",
+   "url": "https://jp.chiikawa-pocket.com/ja/",
+   "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html"
+  },
+  "autoAdded": true,
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "id": "20261219-chiipoke-goods5",
+  "t": "ちいかわぽけっと 公式グッズ第5弾（白雪姫・サーカス・ピクニック）",
+  "cat": "goods",
+  "s": "2026-12-19",
+  "e": null,
+  "time": "11:00〜",
+  "place": "ちいかわぽけっとグッズストア（公式通販）・ちいかわぽけっと POP UP STORE",
+  "area": "",
+  "qNone": "アプリ公式通販とPOP UPの商品で、楽天で同じ商品を特定できない",
+  "how": [
+   "オンラインは「ちいかわぽけっとグッズストア」で12/19(土)11:00から発売",
+   "全国5か所の「ちいかわぽけっと POP UP STORE」でも販売（12/19の西武池袋本店から順に開催）"
+  ],
+  "note": "白雪姫モチーフのマスコット（全7種）やりんごのマグカップ・ティーポット、サーカスモチーフのトレーディングアクリルスタンド、ピクニックのフレークシール・シール帳など。"
+ },
+ {
+  "region": "jp",
+  "sp": "day",
+  "eNote": "",
+  "price": "",
+  "q": "",
+  "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html",
+  "srcType": "press",
+  "srcs": [
+   "https://chiikawa-pocket-goods-store.com/",
+   "https://jp.chiikawa-pocket.com/ja/"
+  ],
+  "verifiedAt": "2026-12-07",
+  "org": {
+   "name": "株式会社アプリボット",
+   "url": "https://jp.chiikawa-pocket.com/ja/",
+   "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html"
+  },
+  "autoAdded": true,
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "id": "20261219-chiipoke-seibu-ikebukuro",
+  "t": "ちいかわぽけっと POP UP STORE＠西武池袋本店",
+  "cat": "event",
+  "s": "2026-12-19",
+  "e": "2027-01-17",
+  "time": "10:00〜20:00",
+  "place": "西武池袋本店 1階 特設会場（東京都豊島区）",
+  "area": "池袋",
+  "how": [
+   "アプリ『ちいかわぽけっと』の公式グッズ第5弾（白雪姫・サーカスなど）を販売",
+   "入場整理券などの詳細は、ちいかわインフォのイベントページで案内"
+  ],
+  "note": "スマホアプリ『ちいかわぽけっと』のポップアップ（全国5か所で順に開催）。"
+ },
+ {
+  "region": "jp",
+  "sp": "day",
+  "eNote": "",
+  "price": "",
+  "q": "",
+  "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html",
+  "srcType": "press",
+  "srcs": [
+   "https://chiikawa-pocket-goods-store.com/",
+   "https://jp.chiikawa-pocket.com/ja/"
+  ],
+  "verifiedAt": "2026-12-07",
+  "org": {
+   "name": "株式会社アプリボット",
+   "url": "https://jp.chiikawa-pocket.com/ja/",
+   "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html"
+  },
+  "autoAdded": true,
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "id": "20261225-chiipoke-sendai-parco",
+  "t": "ちいかわぽけっと POP UP STORE＠仙台PARCO",
+  "cat": "event",
+  "s": "2026-12-25",
+  "e": "2027-01-11",
+  "time": "10:00〜20:00",
+  "place": "仙台PARCO 5F PARCO FACTORY SENDAI（宮城県仙台市青葉区）",
+  "area": "仙台",
+  "how": [
+   "アプリ『ちいかわぽけっと』の公式グッズ第5弾（白雪姫・サーカスなど）を販売",
+   "入場整理券などの詳細は、ちいかわインフォのイベントページで案内"
+  ],
+  "note": "スマホアプリ『ちいかわぽけっと』のポップアップ（全国5か所で順に開催）。"
+ },
+ {
+  "region": "jp",
+  "sp": "day",
+  "eNote": "",
+  "price": "",
+  "q": "",
+  "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html",
+  "srcType": "press",
+  "srcs": [
+   "https://chiikawa-pocket-goods-store.com/",
+   "https://jp.chiikawa-pocket.com/ja/"
+  ],
+  "verifiedAt": "2026-12-07",
+  "org": {
+   "name": "株式会社アプリボット",
+   "url": "https://jp.chiikawa-pocket.com/ja/",
+   "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html"
+  },
+  "autoAdded": true,
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "id": "20261226-chiipoke-tennoji-mio",
+  "t": "ちいかわぽけっと POP UP STORE＠天王寺ミオ",
+  "cat": "event",
+  "s": "2026-12-26",
+  "e": "2027-01-12",
+  "time": "10:30〜20:30",
+  "place": "天王寺ミオ 本館6F ミオラボ（大阪市天王寺区）",
+  "area": "天王寺",
+  "how": [
+   "アプリ『ちいかわぽけっと』の公式グッズ第5弾（白雪姫・サーカスなど）を販売",
+   "入場整理券などの詳細は、ちいかわインフォのイベントページで案内"
+  ],
+  "note": "スマホアプリ『ちいかわぽけっと』のポップアップ（全国5か所で順に開催）。"
+ },
+ {
+  "region": "jp",
+  "sp": "day",
+  "eNote": "",
+  "price": "",
+  "q": "",
+  "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html",
+  "srcType": "press",
+  "srcs": [
+   "https://chiikawa-pocket-goods-store.com/",
+   "https://jp.chiikawa-pocket.com/ja/"
+  ],
+  "verifiedAt": "2026-12-07",
+  "org": {
+   "name": "株式会社アプリボット",
+   "url": "https://jp.chiikawa-pocket.com/ja/",
+   "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html"
+  },
+  "autoAdded": true,
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "id": "20270116-chiipoke-nagoya-parco",
+  "t": "ちいかわぽけっと POP UP STORE＠名古屋PARCO",
+  "cat": "event",
+  "s": "2027-01-16",
+  "e": "2027-01-31",
+  "time": "10:00〜20:00",
+  "place": "名古屋PARCO 西館8F イベントスペース（名古屋市中区）",
+  "area": "栄",
+  "how": [
+   "アプリ『ちいかわぽけっと』の公式グッズ第5弾（白雪姫・サーカスなど）を販売",
+   "入場整理券などの詳細は、ちいかわインフォのイベントページで案内"
+  ],
+  "note": "スマホアプリ『ちいかわぽけっと』のポップアップ（全国5か所で順に開催）。"
+ },
+ {
+  "region": "jp",
+  "sp": "day",
+  "eNote": "",
+  "price": "",
+  "q": "",
+  "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html",
+  "srcType": "press",
+  "srcs": [
+   "https://chiikawa-pocket-goods-store.com/",
+   "https://jp.chiikawa-pocket.com/ja/"
+  ],
+  "verifiedAt": "2026-12-07",
+  "org": {
+   "name": "株式会社アプリボット",
+   "url": "https://jp.chiikawa-pocket.com/ja/",
+   "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html"
+  },
+  "autoAdded": true,
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "id": "20270129-chiipoke-hakata-marui",
+  "t": "ちいかわぽけっと POP UP STORE＠博多マルイ",
+  "cat": "event",
+  "s": "2027-01-29",
+  "e": "2027-02-14",
+  "time": "10:00〜19:00",
+  "place": "博多マルイ 7F イベントスペース（福岡市博多区）",
+  "area": "博多",
+  "how": [
+   "アプリ『ちいかわぽけっと』の公式グッズ第5弾（白雪姫・サーカスなど）を販売",
+   "入場整理券などの詳細は、ちいかわインフォのイベントページで案内"
+  ],
+  "note": "スマホアプリ『ちいかわぽけっと』のポップアップ（全国5か所で順に開催）。"
  }
 ]
