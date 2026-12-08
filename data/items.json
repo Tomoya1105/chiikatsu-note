@@ -1549,7 +1549,7 @@
   "time": "",
   "updatedAt": "2026-11-24",
   "srcType": "partner",
-  "verifiedAt": "2026-12-05",
+  "verifiedAt": "2026-12-08",
   "qNone": "くじ（店頭くじ）",
   "area": "",
   "region": "jp",
@@ -2623,23 +2623,32 @@
   "region": "jp",
   "t": "一番くじ ちいかわ ～みんなで遊園地～",
   "cat": "kuji",
-  "s": "2027-04-01",
-  "sp": "month",
+  "s": "2027-04-17",
+  "sp": "day",
   "e": null,
   "time": "",
   "eNote": "なくなり次第終了",
-  "place": "全国のコンビニ・書店・ホビーショップなどの一番くじ取扱店",
+  "place": "セブン‐イレブン・ファミリーマート・ローソン・ミニストップ・デイリーヤマザキ・イトーヨーカドー・ゆめタウン・ちいかわらんど・一番くじONLINE など",
   "area": "",
-  "price": "1回795円",
+  "price": "1回795円（税込）",
   "q": "",
   "qNone": "くじ（店頭販売）",
   "src": "https://1kuji.com/products/chiikawa5",
   "srcType": "partner",
-  "verifiedAt": "2026-12-07",
-  "note": "賞品のラインナップは後日発表。店舗によって発売時期が異なる場合あり。",
+  "verifiedAt": "2026-12-08",
+  "note": "遊園地がテーマ。賞品のラインナップは後日発表。店舗によって発売時期が異なる場合あり（4/17から順次発売）。",
   "autoAdded": true,
   "addedAt": "2026-10-09",
-  "updatedAt": "2026-10-09"
+  "updatedAt": "2026-12-08",
+  "srcs": [
+   "https://inside-games.jp/article/2026/12/08/192311.html"
+  ],
+  "log": [
+   {
+    "d": "2026-12-08",
+    "t": "発売日が2027/4/17(土)から順次に決まりました"
+   }
+  ]
  },
  {
   "id": "20261124-xmas-market",
@@ -6757,7 +6766,7 @@
   "srcs": [
    "https://animeanime.jp/article/2026/11/09/104614.html"
   ],
-  "verifiedAt": "2026-12-05",
+  "verifiedAt": "2026-12-08",
   "autoAdded": true,
   "addedAt": "2026-11-09",
   "updatedAt": "2026-11-09",
@@ -9312,9 +9321,10 @@
   "src": "https://chiikawa-info.jp/pus.html",
   "srcType": "official",
   "srcs": [
+   "https://chiikawa-info.jp/p26/pus_amsd/index.html",
    "https://x.com/chiikawa_popup"
   ],
-  "verifiedAt": "2026-12-05",
+  "verifiedAt": "2026-12-08",
   "id": "20261211-pus-aeon-shimoda",
   "t": "ちいかわPOP UP STORE＠イオンモール下田",
   "place": "イオンモール下田 1F 中央北口前通路（青森県上北郡おいらせ町）",
@@ -9334,7 +9344,7 @@
   "q": "",
   "src": "https://chiikawa-info.jp/p26/pus_mfmg/index.html",
   "srcType": "official",
-  "verifiedAt": "2026-12-05",
+  "verifiedAt": "2026-12-08",
   "id": "20261211-pus-marui-mizonokuchi",
   "region": "jp",
   "t": "ちいかわPOP UP STORE＠マルイファミリー溝口",
@@ -9873,7 +9883,7 @@
   "q": "",
   "src": "https://www.hokkaido-airports.com/ja/corporate/pressrelease/assets/docs/261113_Release_HAP.pdf",
   "srcType": "partner",
-  "verifiedAt": "2026-12-05",
+  "verifiedAt": "2026-12-08",
   "org": {
    "name": "株式会社Juice（共催：北海道エアポート株式会社）",
    "url": "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/new_chitose/",
@@ -9907,7 +9917,7 @@
   "qNone": "セブン‐イレブンで販売の菓子",
   "src": "https://www.sej.co.jp/products/a/item/320886/",
   "srcType": "partner",
-  "verifiedAt": "2026-12-05",
+  "verifiedAt": "2026-12-08",
   "how": [
    "12/14(月)から全国のセブン‐イレブンで順次発売（取り扱いのない店舗あり）"
   ],
@@ -10575,7 +10585,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-05",
   "updatedAt": "2026-12-05",
-  "verifiedAt": "2026-12-05",
+  "verifiedAt": "2026-12-08",
   "id": "20261204-pus-mito-excel",
   "t": "ちいかわPOP UP STORE＠水戸エクセル",
   "s": "2026-12-04",
@@ -10584,7 +10594,10 @@
   "area": "水戸",
   "src": "https://x.com/chiikawa_popup",
   "note": "ちいかわPOP UP STORE公式Xの告知（会場・会期）で確認。",
-  "xpostNote": "2026-12-05 検索（水戸エクセル ちいかわ 2026年12月）。公式アカウントのページの抜粋に会場と会期が出たが、投稿のURLが確かめられず未登録"
+  "xpostNote": "2026-12-05 検索（水戸エクセル ちいかわ 2026年12月）。公式アカウントのページの抜粋に会場と会期が出たが、投稿のURLが確かめられず未登録",
+  "srcs": [
+   "https://chiikawa-info.jp/p26/pus_mtes/index.html"
+  ]
  },
  {
   "region": "jp",
@@ -11254,6 +11267,38 @@
     "t": "抽選販売（12/10 18:00締切）を追加しました"
    }
   ],
+  "autoAdded": true,
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08"
+ },
+ {
+  "id": "20261208-shobido-ballet-shoes",
+  "region": "jp",
+  "t": "ちいかわ バレエシューズ（粧美堂）",
+  "cat": "goods",
+  "s": "2026-12-08",
+  "sp": "day",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "粧美堂ONLINE STOREほか全国のショップ",
+  "area": "",
+  "price": "各1,650円",
+  "q": "",
+  "qNone": "発売直後で楽天への出品は未確認（12/8確認）",
+  "src": "https://prtimes.jp/main/html/rd/p/000000472.000057928.html",
+  "srcType": "press",
+  "verifiedAt": "2026-12-08",
+  "how": [
+   "粧美堂の公式オンラインストアと全国のショップで販売",
+   "サイズは13cm・14cm・15cm・16cm"
+  ],
+  "org": {
+   "name": "粧美堂株式会社",
+   "url": "https://www.shobido-corp.co.jp/",
+   "src": "https://prtimes.jp/main/html/rd/p/000000472.000057928.html"
+  },
+  "note": "粧美堂から発売された「ちいかわ」のバレエシューズ。",
   "autoAdded": true,
   "addedAt": "2026-12-08",
   "updatedAt": "2026-12-08"
