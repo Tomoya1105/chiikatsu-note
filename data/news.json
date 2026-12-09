@@ -1,5 +1,60 @@
 [
  {
+  "id": "20261209-park-greeting-8chara",
+  "date": "2026-12-09",
+  "tag": "event",
+  "title": "ちいかわパーク、12/26から8キャラのグリーティング",
+  "sum": "池袋のちいかわパークで、くりまんじゅうやラッコ、古本屋など8キャラが入れ替わりで登場する期間限定グリーティングが12/26〜1/13に行われます。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000000148.000074811.html",
+  "itemId": "20261226-park-greeting-8chara",
+  "addedAt": "2026-12-09"
+ },
+ {
+  "id": "20261209-kintetsu-nara-popup",
+  "date": "2026-12-09",
+  "tag": "event",
+  "title": "近鉄百貨店奈良店で4回目のPOP UP STORE",
+  "sum": "12/18〜1/4に近鉄百貨店奈良店3階でちいかわPOP UP STOREを開催。お買い上げでステッカーがもらえ、カプセルトイやフォトスポットもあります。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000000207.000155220.html",
+  "itemId": "20261218-pus-kintetsu-nara",
+  "addedAt": "2026-12-09"
+ },
+ {
+  "id": "20261209-talking-custom-colors",
+  "date": "2026-12-09",
+  "tag": "goods",
+  "title": "キャラと色と文字を選べるキーホルダー登場",
+  "sum": "トーキングの「ちいかわ CUSTOM COLORS キーホルダー」が12/9から販売。4キャラから選び、ハートの色と文字も自分で決められて1,980円です。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/09/192330.html",
+  "itemId": "20261209-talking-custom-colors-key",
+  "addedAt": "2026-12-09"
+ },
+ {
+  "id": "20261209-sagara-petit-pouch",
+  "date": "2026-12-09",
+  "tag": "goods",
+  "title": "もこもこ刺繍のサガラプチポーチ、12月中旬に",
+  "sum": "マリモクラフトの手のひらサイズのポーチが全9種で登場。ちいかわマーケットやちいかわらんどなどで12月中旬から順次発売、各2,200円です。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/09/192350.html",
+  "itemId": "20261215-marimo-sagara-pouch",
+  "addedAt": "2026-12-09"
+ },
+ {
+  "id": "20261209-shimamura-sweets",
+  "date": "2026-12-09",
+  "tag": "goods",
+  "title": "しまむらパークにちいかわのお菓子ギフト",
+  "sum": "シャンブルのちいかわお菓子4種が12/9正午からオンラインで販売。転写チョコ入りのギフトやリボン付きポーチ、チョコ缶など486円〜2,268円。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/09/192323.html",
+  "itemId": "20261209-shimamura-sweets-gift",
+  "addedAt": "2026-12-09"
+ },
+ {
   "id": "20261208-ichiban-yuenchi-date",
   "date": "2026-12-08",
   "tag": "goods",
