@@ -8876,7 +8876,7 @@
   "sp": "day",
   "e": null,
   "time": "11:00〜",
-  "eNote": "数量限定・1会計につき各1個まで・予約商品は2027年4月中旬以降に順次発送",
+  "eNote": "数量限定・1会計につき各1個まで・予約商品は2027年3月下旬以降に順次発送",
   "place": "ちいかわマーケット（公式通販）",
   "area": "",
   "price": "550円〜8,800円",
@@ -8886,40 +8886,44 @@
   "re": null,
   "rsv": [
    {
-    "n": "光る3Dマグネット（ちいかわ）",
-    "u": "https://chiikawamarket.jp/products/4571609413561-01",
+    "n": "歯なみんなのマスコット（ちいかわ）",
+    "u": "https://chiikawamarket.jp/products/4571609408598-01",
     "so": false
    },
    {
-    "n": "光る3Dマグネット（ハチワレ）",
-    "u": "https://chiikawamarket.jp/products/4571609413578-01",
+    "n": "歯なみんなのマスコット（ハチワレ）",
+    "u": "https://chiikawamarket.jp/products/4571609408604-01",
     "so": false
    },
    {
-    "n": "光る3Dマグネット（うさぎ）",
-    "u": "https://chiikawamarket.jp/products/4571609413585-01",
+    "n": "歯なみんなのマスコット（うさぎ）",
+    "u": "https://chiikawamarket.jp/products/4571609408611-01",
     "so": false
    }
   ],
   "src": "https://chiikawamarket.jp/collections/20261211",
   "srcType": "official",
   "srcs": [
-   "https://chiikawamarket.jp/products/4571609413585-01",
    "https://prtimes.jp/main/html/rd/p/000000083.000168561.html",
    "https://chiikawamarket.jp/products/4570189213653",
    "https://x.com/chiikawa_kouhou/status/2128051797361037573",
-   "https://chiikawamarket.jp/products/4571609412878"
+   "https://chiikawamarket.jp/products/4571609412878",
+   "https://chiikawamarket.jp/products/4571609408598-01"
   ],
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-11",
   "how": [
    "ちいかわマーケットで12/11(金)11時から販売。予約・数量限定の商品は1会計につき各1個まで",
-   "予約商品は2027年4月中旬以降の順次発送で、通常商品と同時に買えない（発送が遅れてもキャンセル不可）"
+   "予約商品は2027年3月下旬以降の順次発送で、通常商品と同時に買えない（発送が遅れてもキャンセル不可）"
   ],
   "note": "第2弾は84商品（12/11発売ページの件数）。歯なみんなのマスコット（9種・1,540円）、レントゲンだもん！光る3Dマグネット（1,650円）、ないぞういろいろチャームマーカー、リール付きキーケース、レンチキュラートートバッグ（5,500円）、ボンボンドロップシール（ナースなみんな・からだのいろいろ／各550円）、血行促進リラクシングウェア（上下セット・M/L・8,800円）など。一部は予約・数量限定。 ほかに、みんなでみがこう 歯なみんなのマルチスタンド（ちいかわ・ハチワレ・うさぎ／各1,430円）、ペン＆歯ブラシポーチ（1,650円）、紙コップみたいなメラミンカップも12/11から（ちいかわクリニック各会場・ちいかわらんどでも順次発売）。",
   "autoAdded": true,
   "addedAt": "2026-11-26",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-11",
   "log": [
+   {
+    "d": "2026-12-11",
+    "t": "予約商品の発送予定が2027年3月下旬以降になりました（商品ページ）"
+   },
    {
     "d": "2026-12-05",
     "t": "マルチスタンド・ペン＆歯ブラシポーチ・メラミンカップの12/11発売（ちいかわグッズ公式の告知）を書き足しました"
@@ -10398,7 +10402,7 @@
    "https://chiikawamarket.jp/products/4571609413806",
    "https://nijimen.kusuguru.co.jp/topics/676632"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-11",
   "how": [
    "12/18(金)11時から、ちいかわマーケット（公式通販）で発売",
    "1会計につき各1個まで（商品ページのタグ）",
@@ -10458,7 +10462,7 @@
    "https://chiikawamarket.jp/collections/20261218",
    "https://nijimen.kusuguru.co.jp/topics/676632"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-11",
   "how": [
    "12/18(金)11時から、ちいかわマーケットで先行予約。12/25(金)発売・12/25以降に順次お届け"
   ],
@@ -10750,7 +10754,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-11",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -10787,7 +10791,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-11",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -10823,7 +10827,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-11",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -10858,7 +10862,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-11",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
