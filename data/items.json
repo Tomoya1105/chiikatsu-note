@@ -2675,7 +2675,7 @@
    "https://times.abema.tv/articles/-/10286120",
    "https://news.yahoo.co.jp/articles/5c70123b84eb14800e3dbd78e6c8c955a908dc9d"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-10",
   "dl": [
    {
     "k": "抽選",
@@ -5288,7 +5288,7 @@
   "srcs": [
    "https://prtimes.jp/main/html/rd/p/000004138.000003639.html"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-10",
   "org": {
    "name": "株式会社パルコ",
    "url": "https://cafe.parco.jp/",
@@ -5789,7 +5789,7 @@
   "srcs": [
    "https://prtimes.jp/main/html/rd/p/000000335.000086964.html"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-10",
   "how": [
    "サンタ姿のちいかわ・ハチワレ・うさぎパンは11/13(金)〜12/27(日)、表参道とOSAKAの両店で販売",
    "3個買うと限定デザインのBOXに入れてもらえる（キャラクターは自由に選べる）",
@@ -6177,7 +6177,7 @@
    "https://escape.id/chiikawa/",
    "https://escape.id/chiikawa-org/p-chiikawa-kit/"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-10",
   "how": [
    "ESCAPE.IDで11/4から郵送販売、11/9(月)から順次発送",
    "ローソンメトロス11店舗（赤坂見附・池袋南西口・渋谷・新宿東口など）で11/9から店頭販売",
@@ -7181,7 +7181,7 @@
    "https://x.com/chiikawa_land/status/2123342094295289875",
    "https://x.com/kiddyevent/status/2125874296228888727"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-10",
   "org": {
    "name": "株式会社キデイランド",
    "url": "https://www.kiddyland.co.jp/",
@@ -7495,7 +7495,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_anrt/index.html"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-10",
   "note": "",
   "autoAdded": true,
   "addedAt": "2026-11-14",
@@ -11555,5 +11555,101 @@
   "autoAdded": true,
   "addedAt": "2026-12-09",
   "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "20261218-parade-clinic-kinchaku",
+  "region": "jp",
+  "t": "カプセルトイ ちいかわクリニック 巾着ポーチ（全5種）",
+  "cat": "goods",
+  "s": "2026-12-18",
+  "sp": "day",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "ちいかわクリニックのPOP UP会場・全国のカプセルトイ売り場",
+  "area": "",
+  "price": "500円",
+  "q": "",
+  "qNone": "カプセルトイ（店頭販売）",
+  "src": "https://www.parade-inc.net/products/c261205",
+  "srcType": "partner",
+  "srcs": [
+   "https://www.inside-games.jp/article/2026/12/10/192415.html"
+  ],
+  "verifiedAt": "2026-12-10",
+  "how": [
+   "ちいかわクリニックのPOP UP会場と全国のカプセルトイ売り場で、12/18(金)から順次（1回500円）"
+  ],
+  "note": "「ちいかわクリニック」デザインの巾着ポーチ全5種（パレードのカプセルトイ）。",
+  "xpostNote": "2026-12-10 パレード カプセル公式（一覧にないアカウント）の告知のみ確認。一覧にある公式アカウントの投稿は未確認のため未登録",
+  "log": [
+   {
+    "d": "2026-12-10",
+    "t": "12/18から順次発売と発表されました"
+   }
+  ],
+  "autoAdded": true,
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10"
+ },
+ {
+  "id": "20261201-parade-beads-light",
+  "region": "jp",
+  "t": "ちいかわ ビーズライト1（プライズ）",
+  "cat": "goods",
+  "s": "2026-12-01",
+  "sp": "month",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "全国のアミューズメント施設（パレードのプライズ）",
+  "area": "",
+  "price": "",
+  "q": "",
+  "qNone": "プライズ（ゲームセンターの景品）",
+  "src": "https://www.inside-games.jp/article/2026/12/10/192418.html",
+  "srcType": "news",
+  "srcs": [
+   "https://x.com/parade_prize/status/2130860050856243221"
+  ],
+  "verifiedAt": "2026-12-10",
+  "how": [
+   "ゲームセンターなどのクレーンゲームの景品（プライズ）。12月から登場予定で、詳しい日程は後日発表（報道）"
+  ],
+  "note": "おすわりしたちいかわ・ハチワレが光るビーズライト。パレード プライズ公式Xで予告（詳細は後日公開）。",
+  "autoAdded": true,
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10"
+ },
+ {
+  "id": "20261214-babystar-takoyaki",
+  "region": "jp",
+  "t": "ちいかわ ベビースターラーメン たこ焼き味（おやつカンパニー）",
+  "cat": "food",
+  "s": "2026-12-14",
+  "sp": "day",
+  "e": null,
+  "time": "",
+  "eNote": "期間限定",
+  "place": "全国のコンビニエンスストア（スーパーなどは2027年1月25日から）",
+  "area": "",
+  "price": "オープン価格（参考 税込87円前後）",
+  "q": "",
+  "qNone": "コンビニ先行の菓子で、楽天で同じ商品と言い切れる出品が見つからない（12/10確認）",
+  "src": "https://prtimes.jp/main/html/rd/p/000000777.000021119.html",
+  "srcType": "press",
+  "verifiedAt": "2026-12-10",
+  "org": {
+   "name": "株式会社おやつカンパニー",
+   "url": "https://prtimes.jp/main/html/rd/p/000000777.000021119.html",
+   "src": "https://prtimes.jp/main/html/rd/p/000000777.000021119.html"
+  },
+  "how": [
+   "12/14(月)から全国のコンビニで先行発売、スーパーなどでは2027年1月25日から（取り扱いは店舗により異なる）"
+  ],
+  "note": "作中に出てくる“たこ焼き”をイメージしたベビースター（38g）。パッケージはオレンジとピンクの2種類。",
+  "autoAdded": true,
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10"
  }
 ]

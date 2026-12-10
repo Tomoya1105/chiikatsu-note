@@ -1,5 +1,38 @@
 [
  {
+  "id": "20261210-movie-rotterdam",
+  "date": "2026-12-10",
+  "tag": "anime",
+  "title": "映画ちいかわ、ロッテルダム国際映画祭へ",
+  "sum": "『映画ちいかわ 人魚の島のひみつ』がオランダのロッテルダム国際映画祭に出品されることに。海外の映画祭への出品は初めてです。",
+  "source": "オリコンニュース",
+  "src": "https://www.oricon.co.jp/news/2498681/full/",
+  "itemId": "",
+  "addedAt": "2026-12-10"
+ },
+ {
+  "id": "20261210-babystar-takoyaki",
+  "date": "2026-12-10",
+  "tag": "goods",
+  "title": "作中の“たこ焼き”がベビースターに",
+  "sum": "おやつカンパニーから、ちいかわの作中に出てくるたこ焼きをイメージしたベビースターが登場。12/14から全国のコンビニで先行発売です。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000000777.000021119.html",
+  "itemId": "20261214-babystar-takoyaki",
+  "addedAt": "2026-12-10"
+ },
+ {
+  "id": "20261210-clinic-kinchaku",
+  "date": "2026-12-10",
+  "tag": "goods",
+  "title": "ちいかわクリニックの巾着がガチャに",
+  "sum": "パレードのカプセルトイ「ちいかわクリニック 巾着ポーチ」全5種が12/18から順次登場。1回500円で、POP UP会場などで展開されます。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/10/192415.html",
+  "itemId": "20261218-parade-clinic-kinchaku",
+  "addedAt": "2026-12-10"
+ },
+ {
   "id": "20261209-google-search-movie-1st",
   "date": "2026-12-09",
   "tag": "anime",
