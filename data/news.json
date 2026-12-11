@@ -1,5 +1,38 @@
 [
  {
+  "id": "20261211-bakery-shanghai",
+  "date": "2026-12-11",
+  "tag": "overseas",
+  "title": "ちいかわベーカリーが上海に、12/24オープン",
+  "sum": "ちいかわベーカリーの中国初となる上海旗艦店が、新天地エリアに12月24日オープン。営業は10時〜22時で、パンとグッズを販売する。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000000343.000086964.html",
+  "itemId": "20261224-cn-bakery-shanghai",
+  "addedAt": "2026-12-11"
+ },
+ {
+  "id": "20261211-shobido-milky-fur",
+  "date": "2026-12-11",
+  "tag": "goods",
+  "title": "粧美堂からふわふわのミルキーファーシリーズ",
+  "sum": "羽モチーフのファー素材のポーチとミニトートが12月11日に発売。ちいかわ・ハチワレ・うさぎ・モモンガの4種で、2,530円から。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000000470.000057928.html",
+  "itemId": "20261211-shobido-milky-fur",
+  "addedAt": "2026-12-11"
+ },
+ {
+  "id": "20261211-kr-mcd-happymeal",
+  "date": "2026-12-11",
+  "tag": "overseas",
+  "title": "韓国マクドナルドにちいかわハッピーミール",
+  "sum": "韓国で初めてのちいかわハッピーミールが12月10日に始まり、早朝から行列で多くの店が初日に売り切れ。別の4種の第2弾は17日から。",
+  "source": "朝鮮日報日本語版（Yahoo!ニュース）",
+  "src": "https://news.yahoo.co.jp/articles/1a2610089e11884407d0e1501b570d0e569d0807",
+  "itemId": "20261210-kr-mcd-happymeal",
+  "addedAt": "2026-12-11"
+ },
+ {
   "id": "20261211-sushi-kyoto-takashimaya",
   "date": "2026-12-11",
   "tag": "event",
