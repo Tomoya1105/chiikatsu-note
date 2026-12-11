@@ -429,7 +429,7 @@
   "time": "",
   "updatedAt": "2026-11-25",
   "srcType": "partner",
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-11",
   "qNone": "セブン‐イレブンの店頭・ネット予約のみ",
   "xpostNote": "2026-10-25 公式ポストを検索したが、一覧にある公式アカウントで本文とURLが確かめられるものは見つからず",
   "dl": [
@@ -1856,7 +1856,7 @@
   "place": "ちいかわらんど、ちいかわPOP UP STORE、スーパー、ドラッグストアなど",
   "src": "https://prtimes.jp/main/html/rd/p/000001092.000010538.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-11",
   "xpost": "https://x.com/chiikawa_kouhou/status/2113072853088358705",
   "xpostNote": "投稿日2026-10-22 10:00（IDから計算）。本文に「アニメちいかわ きのこのポタージュ・ほうれんそうのポタージュ」「10月22日（木）より」「オリジナルシール1枚入り」（2026-10-24 検索結果で確認）",
   "srcs": [
@@ -5389,7 +5389,7 @@
   "srcs": [
    "https://www.inside-games.jp/article/2026/10/29/190011.html"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-11",
   "note": "キラキラの鍵型チャーム全13種（開けるまでわからない）とオレンジ味のグミ（バンダイ キャンディ）。公式の発売時期は「2027年2月」。プレミアムバンダイでは12個入りBOX（4,752円）の予約も10/29から受付。",
   "autoAdded": true,
   "addedAt": "2026-10-29",
@@ -7537,7 +7537,7 @@
   "sp": "late",
   "e": null,
   "time": "",
-  "eNote": "",
+  "eNote": "一部完売（公式通販の酒免許証（くりまんじゅう））",
   "place": "グルマンディーズ公式通販",
   "area": "",
   "price": "880円",
@@ -7545,15 +7545,19 @@
   "qNone": "発売前の予約商品で、楽天で同じ商品と言い切れない",
   "src": "https://www.gourmandise.jp/view/item/000000011112",
   "srcType": "partner",
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-11",
   "how": [
    "グルマンディーズ公式通販で予約受付中（2027年1月下旬発売予定・発売後に順次発送）"
   ],
   "note": "作中の検定証・免許証がモチーフのカード型スマホスタンド全5種（草むしり検定書のちいかわ・ハチワレ・うさぎ、酒免許証のくりまんじゅう、スーパーアルバイターのシーサー）。",
   "autoAdded": true,
   "addedAt": "2026-11-15",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-11",
   "log": [
+   {
+    "d": "2026-12-11",
+    "t": "公式通販で酒免許証（くりまんじゅう）が完売になりました"
+   },
    {
     "d": "2026-12-07",
     "t": "発売予定が1月中旬から1月下旬に変わりました"
@@ -10897,7 +10901,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-11",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -10932,7 +10936,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-11",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -11468,14 +11472,20 @@
   "src": "https://x.com/marimo_craft/status/2130482564859367845",
   "srcType": "partner",
   "srcs": [
-   "https://www.inside-games.jp/article/2026/12/09/192350.html"
+   "https://www.inside-games.jp/article/2026/12/09/192350.html",
+   "https://www.inside-games.jp/article/2026/12/11/192462.html"
   ],
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-11",
   "how": [
-   "12月中旬から、ちいかわマーケット・ちいかわらんど・全国の一部ファンシーショップで順次発売"
+   "12月中旬から、ちいかわマーケット・ちいかわらんど・全国の一部ファンシーショップで順次発売",
+   "ちいかわマーケットでは12/11(金)11時から販売"
   ],
   "note": "もこもこのサガラ刺繍の手のひらサイズのポーチ（パールのチャーム付き）。ちいかわ・ハチワレ・うさぎ・モモンガ・くりまんじゅう・ラッコ・シーサー・古本屋・あのこの全9種。",
   "log": [
+   {
+    "d": "2026-12-11",
+    "t": "ちいかわマーケットで12/11に発売されました"
+   },
    {
     "d": "2026-12-09",
     "t": "12月中旬の発売を追加しました"
@@ -11484,7 +11494,7 @@
   "xpostNote": "2026-12-09 マリモクラフト公式の投稿（12/9）は一覧にないアカウントのため xpost には入れない",
   "autoAdded": true,
   "addedAt": "2026-12-09",
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-11"
  },
  {
   "id": "20261211-clinic-kuji",
@@ -11655,5 +11665,144 @@
   "autoAdded": true,
   "addedAt": "2026-12-10",
   "updatedAt": "2026-12-10"
+ },
+ {
+  "id": "20261223-sushi-kawagoe-maruhiro",
+  "region": "jp",
+  "t": "むちゃうま!!ちいかわ寿司 POP UP STORE＠まるひろ川越店",
+  "cat": "event",
+  "s": "2026-12-23",
+  "sp": "day",
+  "e": "2027-01-11",
+  "time": "10:00〜19:00（12/30・31は9:00〜18:00、1/2・3は10:00〜18:00、最終日は17:00まで。1/1は休み）",
+  "eNote": "",
+  "place": "まるひろ川越店 5階 催場（埼玉県川越市）",
+  "area": "川越",
+  "price": "",
+  "src": "https://nijimen.kusuguru.co.jp/topics/681669",
+  "srcType": "news",
+  "srcs": [
+   "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/kawagoe/"
+  ],
+  "verifiedAt": "2026-12-11",
+  "how": [
+   "会期中は入場整理券を配布（混雑状況によりフリー入場に切り替えあり。詳細はちいかわPOP UP STORE公式X）",
+   "ちいかわ寿司グッズ2,200円（税込）ごとに「お皿みたいなトレーディングカード」（全8種ランダム）を1枚。なくなり次第終了",
+   "カプセルトイは1人10回まで"
+  ],
+  "note": "ちいかわインフォのページは読み込めず、にじめんの記事（12/10、ちいかわインフォの告知を引用）で確認。",
+  "log": [
+   {
+    "d": "2026-12-11",
+    "t": "12/23からの開催を追加しました"
+   }
+  ],
+  "autoAdded": true,
+  "addedAt": "2026-12-11",
+  "updatedAt": "2026-12-11"
+ },
+ {
+  "id": "20261223-pus-kyoto-takashimaya-sc",
+  "region": "jp",
+  "t": "ちいかわPOP UP STORE＠京都髙島屋S.C.",
+  "cat": "event",
+  "s": "2026-12-23",
+  "sp": "day",
+  "e": "2027-01-06",
+  "time": "10:30〜20:00（12/31は18:00まで、最終日は17:00まで。1/1・1/2は休み）",
+  "eNote": "",
+  "place": "京都髙島屋S.C.（百貨店）7階 催会場（京都府京都市下京区）",
+  "area": "京都",
+  "price": "",
+  "src": "https://nijimen.kusuguru.co.jp/topics/682425",
+  "srcType": "news",
+  "srcs": [
+   "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/kyoto_tk/",
+   "https://chiikawa-info.jp/p26/pus_ktsc/"
+  ],
+  "verifiedAt": "2026-12-11",
+  "how": [
+   "入場整理券を配布（混雑状況によりフリー入場に切り替えあり。詳細はちいかわPOP UP STORE公式X）"
+  ],
+  "note": "にじめんの記事（12/11）は「むちゃうま!!ちいかわ寿司 POP UP STORE」の京都会場として紹介。会場と会期は2つの記事で一致（ちいかわインフォは読み込めず未確認）。",
+  "log": [
+   {
+    "d": "2026-12-11",
+    "t": "12/23からの開催を追加しました"
+   }
+  ],
+  "autoAdded": true,
+  "addedAt": "2026-12-11",
+  "updatedAt": "2026-12-11"
+ },
+ {
+  "id": "20270325-gourmandise-powattomo-2",
+  "region": "jp",
+  "t": "ちいかわ ぽわっとも（光るアクセサリーピン）モモンガ・くりまんじゅう・ラッコ・シーサー・古本屋",
+  "cat": "goods",
+  "s": "2027-03-25",
+  "sp": "late",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "グルマンディーズ公式通販（予約受付中）・ちいかわらんど・ちいかわマーケットなど",
+  "area": "",
+  "price": "各1,848円",
+  "q": "",
+  "qNone": "発売前（2027年3月下旬予定）で楽天への出品は未確認（12/11確認）",
+  "src": "https://www.gourmandise.jp/view/item/000000011178",
+  "srcType": "partner",
+  "srcs": [
+   "https://www.inside-games.jp/article/2026/12/11/192488.html"
+  ],
+  "verifiedAt": "2026-12-11",
+  "how": [
+   "グルマンディーズの公式通販で予約受付中（3月下旬発売予定、発売後に順次発送）"
+  ],
+  "note": "USB Type-Cの機器に挿すと光るアクセサリーピンに新しい5キャラが登場（CK-110D〜H）。",
+  "log": [
+   {
+    "d": "2026-12-11",
+    "t": "2027年3月下旬発売予定の新キャラ5種を追加しました"
+   }
+  ],
+  "autoAdded": true,
+  "addedAt": "2026-12-11",
+  "updatedAt": "2026-12-11"
+ },
+ {
+  "id": "20261211-market-stampen-flocky",
+  "region": "jp",
+  "t": "スタンペンG・フロッキーケーブルホルダー・ぷにぷにステッカー・大人のシール収納BOXなど（ちいかわマーケット 12/11発売）",
+  "cat": "goods",
+  "s": "2026-12-11",
+  "sp": "day",
+  "e": null,
+  "time": "11:00〜",
+  "eNote": "",
+  "place": "ちいかわマーケット（公式通販）",
+  "area": "",
+  "price": "605円〜2,860円",
+  "q": "",
+  "qNone": "公式通販の新商品をまとめた件で、楽天で同じ商品と言い切れない",
+  "src": "https://www.inside-games.jp/article/2026/12/11/192462.html",
+  "srcType": "news",
+  "srcs": [
+   "https://x.com/chiikawa_market/status/2131169666404057115"
+  ],
+  "verifiedAt": "2026-12-11",
+  "how": [
+   "ちいかわマーケット（公式通販）で12/11(金)11時から販売"
+  ],
+  "note": "スタンペンG ノック式 Webオーダーパック（4種・各2,860円）、フロッキーケーブルホルダー（3種・各935円）、フロッキーぷにぷにステッカー（4種・各605円）、アニメ『ちいかわ』大人のシール収納BOX（4種・各1,100円）。同じ日にサガラプチポーチ・mitamemo缶バッジ3・ピアノBOOK・ウエハースも発売。",
+  "log": [
+   {
+    "d": "2026-12-11",
+    "t": "12/11のちいかわマーケット発売分を追加しました"
+   }
+  ],
+  "autoAdded": true,
+  "addedAt": "2026-12-11",
+  "updatedAt": "2026-12-11"
  }
 ]

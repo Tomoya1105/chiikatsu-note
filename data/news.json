@@ -1,5 +1,49 @@
 [
  {
+  "id": "20261211-sushi-kyoto-takashimaya",
+  "date": "2026-12-11",
+  "tag": "event",
+  "title": "京都髙島屋S.C.でちいかわのPOP UP、12/23から",
+  "sum": "京都髙島屋S.C.の7階催会場で12/23から1/6までちいかわのPOP UP STOREが開かれる。にじめんはちいかわ寿司の京都会場として紹介。入場整理券の配布あり。",
+  "source": "にじめん",
+  "src": "https://nijimen.kusuguru.co.jp/topics/682425",
+  "itemId": "20261223-pus-kyoto-takashimaya-sc",
+  "addedAt": "2026-12-11"
+ },
+ {
+  "id": "20261211-powattomo-5chara",
+  "date": "2026-12-11",
+  "tag": "goods",
+  "title": "光るピン「ぽわっとも」にモモンガなど5キャラ",
+  "sum": "スマホなどに挿すと光るアクセサリーピンに、モモンガ・くりまんじゅう・ラッコ・シーサー・古本屋が加わる。各1,848円で2027年3月下旬発売予定、グルマンディーズの通販で予約中。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/11/192488.html",
+  "itemId": "20270325-gourmandise-powattomo-2",
+  "addedAt": "2026-12-11"
+ },
+ {
+  "id": "20261210-sushi-kawagoe",
+  "date": "2026-12-10",
+  "tag": "event",
+  "title": "ちいかわ寿司のPOP UP、まるひろ川越店に12/23から",
+  "sum": "「むちゃうま!!ちいかわ寿司」のPOP UP STOREが、まるひろ川越店5階で12/23から1/11まで開かれる。会期中は入場整理券を配り、2,200円ごとにカード特典がある。",
+  "source": "にじめん",
+  "src": "https://nijimen.kusuguru.co.jp/topics/681669",
+  "itemId": "20261223-sushi-kawagoe-maruhiro",
+  "addedAt": "2026-12-11"
+ },
+ {
+  "id": "20261210-movie-1938oku",
+  "date": "2026-12-10",
+  "tag": "anime",
+  "title": "映画ちいかわ、興収193.8億円・1328万人に",
+  "sum": "12/9までの集計で興行収入193.8億円、観客1328万人に。紅白歌合戦での特別ステージも決まり、今週末から復刻の入場者特典も始まる。",
+  "source": "映画.com",
+  "src": "https://news.yahoo.co.jp/articles/bf09e64cab31d08d62530bbc2d258b1bd0a8780c",
+  "itemId": "",
+  "addedAt": "2026-12-11"
+ },
+ {
   "id": "20261210-furyu-kawaii-award",
   "date": "2026-12-10",
   "tag": "topic",
