@@ -1549,7 +1549,7 @@
   "time": "",
   "updatedAt": "2026-11-24",
   "srcType": "partner",
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-12",
   "qNone": "くじ（店頭くじ）",
   "area": "",
   "region": "jp",
@@ -6766,7 +6766,7 @@
   "srcs": [
    "https://animeanime.jp/article/2026/11/09/104614.html"
   ],
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-12",
   "autoAdded": true,
   "addedAt": "2026-11-09",
   "updatedAt": "2026-11-09",
@@ -10779,7 +10779,7 @@
  {
   "region": "jp",
   "sp": "day",
-  "eNote": "",
+  "eNote": "購入制限あり（多くの商品はお1人様1点まで）",
   "price": "330円〜4,510円（マスコット 各2,200円）",
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html",
@@ -10788,7 +10788,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-11",
+  "verifiedAt": "2026-12-12",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -10796,7 +10796,7 @@
   },
   "autoAdded": true,
   "addedAt": "2026-12-07",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-12",
   "id": "20261219-chiipoke-goods5",
   "t": "ちいかわぽけっと 公式グッズ第5弾（白雪姫・サーカス・ピクニック）",
   "cat": "goods",
@@ -11268,7 +11268,7 @@
   "sp": "day",
   "e": null,
   "time": "12:00〜",
-  "eNote": "",
+  "eNote": "受注販売 12/19(土) 23:00まで",
   "place": "しまむらパーク（バースデイ オンラインストア）",
   "area": "",
   "price": "1,320円〜3,300円",
@@ -11277,15 +11277,22 @@
   "src": "https://www.inside-games.jp/article/2026/12/08/192269.html",
   "srcType": "news",
   "srcs": [
+   "https://www.inside-games.jp/article/2026/12/11/192532.html",
    "https://nijimen.kusuguru.co.jp/topics/679420",
-   "https://x.com/birthday_gr/status/2129893701178589647"
+   "https://x.com/birthday_gr/status/2129893701178589647",
+   "https://x.com/birthday_gr/status/2130913523417170208"
   ],
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-12",
   "how": [
-   "12/9(水)12:00から、しまむらパーク（バースデイ オンラインストア）で発売（報道・バースデイ公式Xの告知）"
+   "12/9(水)12:00から、しまむらパーク（バースデイ オンラインストア）で発売（報道・バースデイ公式Xの告知）",
+   "12/12(土)12:00〜12/19(土)23:00に、しまむらパーク（オンラインストア）で受注販売（報道）"
   ],
   "note": "ダイカットクッション（ちいかわ・ハチワレ・うさぎ・モモンガ／各3,300円）、リラックスピロー（同4種／各3,300円）、45×45cmのクッションカバー（くりまんじゅう・シーサーを含む6種／各1,320円）。",
   "log": [
+   {
+    "d": "2026-12-12",
+    "t": "12/12 12時〜12/19 23時の受注販売を追加しました"
+   },
    {
     "d": "2026-12-08",
     "t": "12/9 12:00からのオンライン発売を追加しました"
@@ -11293,7 +11300,15 @@
   ],
   "autoAdded": true,
   "addedAt": "2026-12-08",
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-12",
+  "dl": [
+   {
+    "k": "受注",
+    "n": "しまむらパーク（バースデイ）の受注販売の締切",
+    "until": "2026-12-19T23:00",
+    "u": "https://www.inside-games.jp/article/2026/12/11/192532.html"
+   }
+  ]
  },
  {
   "id": "20261207-coorie-bonbon-lottery",
