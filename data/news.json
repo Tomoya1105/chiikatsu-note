@@ -1,5 +1,16 @@
 [
  {
+  "id": "20261212-happybag-2027-naka",
+  "date": "2026-12-12",
+  "tag": "goods",
+  "title": "ハッピーバッグ2027の中身を開けてみた記事",
+  "sum": "税込11,000円のちいかわ福袋2027。干支の羊がテーマのトートやぬいぐるみ、アクスタ、ポストカードブックなど10点ほどが入っていた。予約分は完売。",
+  "source": "ロケットニュース24",
+  "src": "https://rocketnews24.com/2026/12/12/2877952/",
+  "itemId": "",
+  "addedAt": "2026-12-12"
+ },
+ {
   "id": "20261212-nagano-kochikame50",
   "date": "2026-12-12",
   "tag": "topic",
@@ -75,6 +86,17 @@
   "src": "https://www.inside-games.jp/article/2026/12/11/192488.html",
   "itemId": "20270325-gourmandise-powattomo-2",
   "addedAt": "2026-12-11"
+ },
+ {
+  "id": "20261210-land-1218-lottery",
+  "date": "2026-12-10",
+  "tag": "goods",
+  "title": "ちいかわらんど、12/18発売分は入店抽選に",
+  "sum": "福の神なくりまんじゅう・おかめのマスコットなど12/18発売の新商品を対象に、ちいかわらんど16店が入店予約制。LINE抽選の締切は12/13(日)23:59、結果は12/14。",
+  "source": "ちいかわらんど公式X",
+  "src": "https://x.com/chiikawa_land/status/2130960525882503186",
+  "itemId": "20261218-market-fukunokami-strap",
+  "addedAt": "2026-12-12"
  },
  {
   "id": "20261210-sushi-kawagoe",
