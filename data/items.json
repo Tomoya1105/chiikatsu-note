@@ -1594,7 +1594,7 @@
   "time": "",
   "updatedAt": "2026-12-07",
   "srcType": "partner",
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-13",
   "srcs": [
    "https://animeanime.jp/article/2026/09/26/103251.html"
   ],
@@ -6798,7 +6798,7 @@
   "srcs": [
    "https://animeanime.jp/article/2026/11/09/104614.html"
   ],
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-13",
   "autoAdded": true,
   "addedAt": "2026-11-09",
   "updatedAt": "2026-11-09",
@@ -7904,7 +7904,7 @@
    "https://supertaste.tvbs.com.tw/travel/362420",
    "https://news.tvbs.com.tw/life/4054853"
   ],
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-13",
   "how": [
    "1会計NT$800以上で限定ステッカー（全8種）をランダムで1枚（1会計1枚まで・なくなり次第終了）",
    "初日から3日間（12/18〜12/20）は予約制で入場の見込み。申込の時間や方法は主催者（0% Taipei）が後日発表（報道）",
@@ -9453,7 +9453,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000085.000168561.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-13",
   "org": {
    "name": "株式会社グレイ・パーカー・サービス",
    "url": "https://x.com/grayparkasevice",
@@ -10684,7 +10684,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-05",
   "updatedAt": "2026-12-09",
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-13",
   "id": "20261218-pus-kintetsu-nara",
   "t": "ちいかわPOP UP STORE＠近鉄百貨店奈良店",
   "s": "2026-12-18",
@@ -12022,6 +12022,33 @@
     "t": "イオンモール下田の公式ページをもとに掲載しました"
    }
   ],
+  "autoAdded": true,
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13"
+ },
+ {
+  "id": "20261218-chamuuu-omotesando",
+  "region": "jp",
+  "t": "Cha-muuu POP-UP EVENT＠ZeroBase表参道（ちいかわのカスタムバッグチャーム）",
+  "cat": "event",
+  "s": "2026-12-18",
+  "sp": "day",
+  "e": "2026-12-27",
+  "time": "平日11:00〜19:00・土日11:00〜20:00（最終日は19:00まで）",
+  "eNote": "",
+  "place": "ZeroBase表参道（東京都港区北青山3-5-22）",
+  "area": "表参道",
+  "price": "",
+  "q": "",
+  "src": "https://prtimes.jp/main/html/rd/p/000000001.000193449.html",
+  "srcType": "press",
+  "verifiedAt": "2026-12-13",
+  "how": [
+   "入場は自由・無料の予定（混雑時は入場方法が変わる場合あり）",
+   "ちいかわなどのキャラクターのパーツを選んで組み合わせ、自分だけのバッグチャームをつくれる",
+   "公式通販（cha-muuu.com）は12月オープン予定"
+  ],
+  "note": "カスタマイズ型チャームブランド「Cha-muuu（チャームー）」の初のPOP UP。価格帯はブランド全体で500〜7,000円（税込）。",
   "autoAdded": true,
   "addedAt": "2026-12-13",
   "updatedAt": "2026-12-13"
