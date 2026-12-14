@@ -1,5 +1,27 @@
 [
  {
+  "id": "20261214-seven-chiikawa-barrel",
+  "date": "2026-12-14",
+  "tag": "goods",
+  "title": "セブンのクリスマスチキンにちいかわバーレル",
+  "sum": "対象のチキンを税込2,500円以上買うと、数量限定のちいかわデザインのバーレルに入れてもらえる。受け取りは12/19〜25。",
+  "source": "いこーよ",
+  "src": "https://report.iko-yo.net/articles/36410",
+  "itemId": "20261219-seven-chiikawa-barrel",
+  "addedAt": "2026-12-14"
+ },
+ {
+  "id": "20261214-chamuuu-ec",
+  "date": "2026-12-14",
+  "tag": "goods",
+  "title": "チャームブランドCha-muuuにちいかわのキーホルダー",
+  "sum": "カスタムできるチャームのブランドから、ちいかわの立体ぬいぐるみキーホルダー（全3種・各4,500円）が12/18に公式通販で発売。表参道でPOP UPも。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000000002.000193449.html",
+  "itemId": "20261218-chamuuu-omotesando",
+  "addedAt": "2026-12-14"
+ },
+ {
   "id": "20261214-parade-valentine-gamaguchi",
   "date": "2026-12-14",
   "tag": "goods",
@@ -7,7 +29,7 @@
   "sum": "ハートやリボンを付けたちいかわたちのがまぐちポーチ（全9種）が、パレードのプライズとして2027年1〜2月ごろから順に登場予定。",
   "source": "インサイド",
   "src": "https://inside-games.jp/article/2026/12/14/192624.html",
-  "itemId": "",
+  "itemId": "20270101-parade-valentine-gamaguchi",
   "addedAt": "2026-12-14"
  },
  {
