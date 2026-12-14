@@ -2675,7 +2675,7 @@
    "https://times.abema.tv/articles/-/10286120",
    "https://news.yahoo.co.jp/articles/5c70123b84eb14800e3dbd78e6c8c955a908dc9d"
   ],
-  "verifiedAt": "2026-12-10",
+  "verifiedAt": "2026-12-14",
   "dl": [
    {
     "k": "抽選",
@@ -7181,7 +7181,7 @@
    "https://x.com/chiikawa_land/status/2123342094295289875",
    "https://x.com/kiddyevent/status/2125874296228888727"
   ],
-  "verifiedAt": "2026-12-10",
+  "verifiedAt": "2026-12-14",
   "org": {
    "name": "株式会社キデイランド",
    "url": "https://www.kiddyland.co.jp/",
@@ -8347,7 +8347,7 @@
   "q": "",
   "src": "https://www.topstarnews.net/news/articleView.html?idxno=16280064",
   "srcType": "news",
-  "verifiedAt": "2026-12-10",
+  "verifiedAt": "2026-12-14",
   "how": [
    "100%事前予約制（ポップコーンDプレイ）。1次予約は11/23 14:00から（入場 11/27〜12/10）、2次予約は12/7 14:00から（入場 12/11〜1/10）",
    "予約には会員登録と韓国の携帯電話番号での本人確認が必要（報道）",
@@ -8719,7 +8719,7 @@
   "srcs": [
    "https://www.sej.co.jp/cmp/ck2612/"
   ],
-  "verifiedAt": "2026-12-10",
+  "verifiedAt": "2026-12-14",
   "how": [
    "セブン‐イレブンの店頭で予約（申込期間 12/3(木)10:01〜12/18(金)）。詳しくは店頭のチラシで",
    "ちいかわ・ハチワレ・うさぎの3種から選べる。各5,000個限定で、予定数に達したら終了",
@@ -9199,7 +9199,7 @@
   "q": "",
   "src": "https://chiikawabakery.jp/topics/20261127",
   "srcType": "official",
-  "verifiedAt": "2026-12-10",
+  "verifiedAt": "2026-12-14",
   "how": [
    "オープン当初はデジタル整理券で案内（整理券の情報はちいかわベーカリーTOKYO公式Xで発表）",
    "顔のパンは「ちいかわベーカリー mini セット」（3個入・1,770円）だけで販売し、単品はなし",
@@ -10160,7 +10160,7 @@
   "q": "",
   "src": "https://anihk.com/en/news/chiikawa-clinic-hong-kong-klook-first-reservation",
   "srcType": "news",
-  "verifiedAt": "2026-12-10",
+  "verifiedAt": "2026-12-14",
   "how": [
    "入場はKlookでの時間指定の事前予約制（1予約2人まで）",
    "予約の第1回は香港時間11/24 10:00〜（入場11/27〜12/3）、第2回は12/1 10:00〜（入場12/4〜12/10）",
@@ -10614,7 +10614,7 @@
   "srcs": [
    "https://nijimen.kusuguru.co.jp/topics/676689"
   ],
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-14",
   "how": [
    "12/18〜12/20は入場整理券での入場（混雑状況によりフリー入場に切り替えの場合あり）",
    "ちいかわ関連商品1会計ごとに限定ステッカー1枚、2,200円以上でPOP UP STORE専用ショッパー（なくなり次第終了）"
@@ -12056,5 +12056,31 @@
   "autoAdded": true,
   "addedAt": "2026-12-13",
   "updatedAt": "2026-12-13"
+ },
+ {
+  "id": "20261214-kuriyama-hina-arare",
+  "region": "jp",
+  "t": "栗山米菓 アニメちいかわ ひなまつりシリーズ（チョコひなあられ・瀬戸しおアソート）",
+  "cat": "food",
+  "s": "2026-12-14",
+  "sp": "day",
+  "e": null,
+  "time": "",
+  "eNote": "期間限定",
+  "place": "全国のスーパー・ドラッグストア、公式オンラインショップなど",
+  "area": "",
+  "price": "",
+  "q": "",
+  "qNone": "スーパー・ドラッグストアの店頭で売る季節限定のお菓子",
+  "src": "https://prtimes.jp/main/html/rd/p/000000165.000063435.html",
+  "srcType": "press",
+  "verifiedAt": "2026-12-14",
+  "how": [
+   "全国のスーパー・ドラッグストアや栗山米菓の公式オンラインショップなどで期間限定販売"
+  ],
+  "note": "栗山米菓のひなまつり向けシリーズに「アニメちいかわチョコひなあられ」と「アニメちいかわ瀬戸しおアソート」が登場。",
+  "autoAdded": true,
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14"
  }
 ]
