@@ -1,5 +1,27 @@
 [
  {
+  "id": "20261218-xmas-market-snow",
+  "date": "2026-12-18",
+  "tag": "event",
+  "title": "クリスマスマーケット、雪予報で12/20・21は前日に判断",
+  "sum": "関東の雪の予報を受け、幕張のちいかわクリスマスマーケットは12/20分を12/19の21時、12/21分を12/20の21時に開催するかを発表。中止なら払い戻しも案内する。",
+  "source": "ちいかわクリスマスマーケット公式",
+  "src": "https://contents-abema.com/chiikawa-christmas-market/news/",
+  "itemId": "20261124-xmas-market",
+  "addedAt": "2026-12-19"
+ },
+ {
+  "id": "20261218-macaron-mirror-charm",
+  "date": "2026-12-18",
+  "tag": "goods",
+  "title": "開くと鏡が出てくるマカロン型チャームがガシャポンに",
+  "sum": "ちいかわ・ハチワレ・うさぎ・モモンガがマカロンになったミラーチャーム全4種。1回400円で、12月第4週から全国のガシャポン売場に登場する。",
+  "source": "インサイド",
+  "src": "https://inside-games.jp/article/2026/12/18/192950.html",
+  "itemId": "20261225-gashapon-macaron-mirror",
+  "addedAt": "2026-12-19"
+ },
+ {
   "id": "20261218-kohaku-setlist-chiikawa",
   "date": "2026-12-18",
   "tag": "anime",
