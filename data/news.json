@@ -1,5 +1,60 @@
 [
  {
+  "id": "20261218-bakery-cafeture-charm",
+  "date": "2026-12-18",
+  "tag": "goods",
+  "title": "ベーカリーのパンがチャームつきお菓子に",
+  "sum": "ちいかわベーカリーのパンを再現したマスコット全10種がビスケットつきで登場。2027年2月発売予定で、1個385円。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/18/192909.html",
+  "itemId": "20270201-bakery-cafeture-charm",
+  "addedAt": "2026-12-18"
+ },
+ {
+  "id": "20261218-market-1218-lineup",
+  "date": "2026-12-18",
+  "tag": "goods",
+  "title": "マーケットの12/18新作、雑貨やアパレルがずらり",
+  "sum": "お守りセットや福の神マスコットのほか、ウエットティシュケース、シールバインダー、刺繍Tシャツなどが12/18に発売された。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/18/192903.html",
+  "itemId": "20261218-market-1218-lineup",
+  "addedAt": "2026-12-18"
+ },
+ {
+  "id": "20261218-kr-mcd-happymeal-2",
+  "date": "2026-12-18",
+  "tag": "overseas",
+  "title": "韓国マクドナルドのちいかわ第2弾にも長い行列",
+  "sum": "12/17に始まったハッピーミール第2弾に、ソウルの店舗では発売前から約150人が並んだと報じられた。",
+  "source": "中央日報日本語版",
+  "src": "https://news.yahoo.co.jp/articles/c0d215a9303dc2833dc9706e1854d12b56490e03",
+  "itemId": "20261210-kr-mcd-happymeal",
+  "addedAt": "2026-12-18"
+ },
+ {
+  "id": "20261218-chiikawa-shiron-book",
+  "date": "2026-12-18",
+  "tag": "book",
+  "title": "6人がちいかわの魅力を語る評論集が12/22発売",
+  "sum": "漫画家やミュージシャンなど6人が『ちいかわ』の人気の理由を読み解く本『ちいかわ私論』が出る。公式の本ではない評論書。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000001817.000026633.html",
+  "itemId": "",
+  "addedAt": "2026-12-18"
+ },
+ {
+  "id": "20261218-chiipoke-sapporo-snow",
+  "date": "2026-12-17",
+  "tag": "event",
+  "title": "さっぽろ雪まつりに、ちいぽけの雪像が登場",
+  "sum": "2027年2月の雪まつり大通会場にちいかわたちの雪像。札幌PARCOでは限定グッズの販売と、缶バッジなどの配布もある。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000000050.000156996.html",
+  "itemId": "20270204-chiipoke-sapporo-snow",
+  "addedAt": "2026-12-18"
+ },
+ {
   "id": "20261214-seven-chiikawa-barrel",
   "date": "2026-12-14",
   "tag": "goods",
