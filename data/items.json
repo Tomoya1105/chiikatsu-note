@@ -3760,7 +3760,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000144.000074811.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-19",
   "how": [
    "入場は公式サイトのチケットが必要。当日入場できない場合があるので事前に確認。",
    "限定グッズ（スウェット・ファーハット・マフラー）は11/24(火)発売。",
@@ -7762,7 +7762,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000004262.000064643.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-19",
   "how": [
    "11/21(土)〜12/20(日)の毎週土曜・日曜に開設。各週末の2日間でアニメ第1話〜第382話を3周くり返し放送",
    "放送後1週間は無料配信あり（12/27(日)まで）",
@@ -7904,7 +7904,7 @@
    "https://supertaste.tvbs.com.tw/travel/362420",
    "https://news.tvbs.com.tw/life/4054853"
   ],
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-19",
   "how": [
    "1会計NT$800以上で限定ステッカー（全8種）をランダムで1枚（1会計1枚まで・なくなり次第終了）",
    "初日から3日間（12/18〜12/20）は予約制で入場の見込み。申込の時間や方法は主催者（0% Taipei）が後日発表（報道）",
@@ -8087,7 +8087,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000047.000156996.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-19",
   "how": [
    "ちいかわクリスマスマーケットの入場チケットがなくても立ち寄れる",
    "アプリ『ちいかわぽけっと』のホーム画面を見せると「ちいぽけクリスマスリースカード」（全1種）を1人1枚（なくなり次第終了）"
@@ -8583,7 +8583,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000339.000086964.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-19",
   "org": {
    "name": "株式会社エルティーアール（ちいかわベーカリー運営）",
    "url": "https://chiikawabakery.jp/",
@@ -9030,7 +9030,7 @@
   "qNone": "期間限定ショップでの販売",
   "src": "https://prtimes.jp/main/html/rd/p/000002212.000025606.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-19",
   "org": {
    "name": "株式会社グレープストーン",
    "url": "https://www.tokyobanana.jp/",
@@ -12485,6 +12485,35 @@
   ],
   "verifiedAt": "2026-12-19",
   "note": "ランドセルのフラップにつけて、着替えや文房具も入れられるカバー。内側にお名前を書けるネームつき。サイズ約H560×W295×D45mm。",
+  "autoAdded": true,
+  "addedAt": "2026-12-19",
+  "updatedAt": "2026-12-19"
+ },
+ {
+  "id": "20261201-parade-gochiso-mascot",
+  "region": "jp",
+  "t": "ちいかわ 焼肉・お寿司・カニ マスコット（パレードのプライズ）",
+  "cat": "goods",
+  "s": "2026-12-01",
+  "sp": "month",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "全国のアミューズメント施設（パレードのプライズ）",
+  "area": "",
+  "price": "",
+  "q": "",
+  "qNone": "プライズ（ゲームセンターの景品）",
+  "src": "https://x.com/parade_prize/status/2133819557429322174",
+  "srcType": "partner",
+  "srcs": [
+   "https://inside-games.jp/article/2026/12/18/192953.html"
+  ],
+  "verifiedAt": "2026-12-19",
+  "how": [
+   "ゲームセンターなどのクレーンゲームの景品（プライズ）。2026年12月に登場予定（くわしい時期は後日発表）"
+  ],
+  "note": "トングと焼肉を持ったちいかわ、カニを持ったハチワレ、寿司職人姿のうさぎのマスコット（全3種）。",
   "autoAdded": true,
   "addedAt": "2026-12-19",
   "updatedAt": "2026-12-19"

@@ -1,5 +1,27 @@
 [
  {
+  "id": "20261219-seven-ehomaki",
+  "date": "2026-12-19",
+  "tag": "goods",
+  "title": "セブンの節分恵方巻にちいかわデザインが登場",
+  "sum": "セブン‐イレブンで、ちいかわデザインのサラダ恵方巻と海老カツタルタル恵方巻の予約が12/21から始まる。数量限定。",
+  "source": "キャララボ",
+  "src": "https://charalab.com/147085",
+  "itemId": "20261221-seven-ehomaki",
+  "addedAt": "2026-12-19"
+ },
+ {
+  "id": "20261218-parade-gochiso-mascot",
+  "date": "2026-12-18",
+  "tag": "goods",
+  "title": "焼肉やカニを持ったちいかわたちがプライズに",
+  "sum": "パレードのプライズで、焼肉のちいかわ、カニのハチワレ、寿司職人のうさぎのマスコットが12月に登場予定。詳しい時期は後日発表。",
+  "source": "インサイド",
+  "src": "https://inside-games.jp/article/2026/12/18/192953.html",
+  "itemId": "20261201-parade-gochiso-mascot",
+  "addedAt": "2026-12-19"
+ },
+ {
   "id": "20261218-xmas-market-snow",
   "date": "2026-12-18",
   "tag": "event",
