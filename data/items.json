@@ -278,7 +278,7 @@
   "time": "",
   "updatedAt": "2026-10-03",
   "srcType": "official",
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-20",
   "xpost": "https://x.com/chiikawa_popup/status/2084569969304760322",
   "xpostNote": "投稿日2026-08-04。本文に「0%NAHA」「2026年8月13日(木)～」（終了日はその後延長）"
  },
@@ -1856,7 +1856,7 @@
   "place": "ちいかわらんど、ちいかわPOP UP STORE、スーパー、ドラッグストアなど",
   "src": "https://prtimes.jp/main/html/rd/p/000001092.000010538.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-20",
   "xpost": "https://x.com/chiikawa_kouhou/status/2113072853088358705",
   "xpostNote": "投稿日2026-10-22 10:00（IDから計算）。本文に「アニメちいかわ きのこのポタージュ・ほうれんそうのポタージュ」「10月22日（木）より」「オリジナルシール1枚入り」（2026-10-24 検索結果で確認）",
   "srcs": [
@@ -5789,7 +5789,7 @@
   "srcs": [
    "https://prtimes.jp/main/html/rd/p/000000335.000086964.html"
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-20",
   "how": [
    "サンタ姿のちいかわ・ハチワレ・うさぎパンは11/13(金)〜12/27(日)、表参道とOSAKAの両店で販売",
    "3個買うと限定デザインのBOXに入れてもらえる（キャラクターは自由に選べる）",
@@ -6177,7 +6177,7 @@
    "https://escape.id/chiikawa/",
    "https://escape.id/chiikawa-org/p-chiikawa-kit/"
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-20",
   "how": [
    "ESCAPE.IDで11/4から郵送販売、11/9(月)から順次発送",
    "ローソンメトロス11店舗（赤坂見附・池袋南西口・渋谷・新宿東口など）で11/9から店頭販売",
@@ -7181,7 +7181,7 @@
    "https://x.com/chiikawa_land/status/2123342094295289875",
    "https://x.com/kiddyevent/status/2125874296228888727"
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-20",
   "org": {
    "name": "株式会社キデイランド",
    "url": "https://www.kiddyland.co.jp/",
@@ -8312,7 +8312,7 @@
   "qNone": "店頭限定の食べもの",
   "src": "https://prtimes.jp/main/html/rd/p/000000026.000157539.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-20",
   "how": [
    "幕張新都心店：モモンガ 11/27〜、くりまんじゅう 12/7〜、ラッコ 12/14〜、いずれも1/11まで",
    "横浜・名古屋：週がわり（モモンガ 11/27〜12/6・12/21〜27、くりまんじゅう 12/7〜13・12/28〜1/3、ラッコ 12/14〜20・1/4〜11）",
@@ -8757,7 +8757,7 @@
   "srcs": [
    "https://www.kadokawa.co.jp/product/322609000541/"
   ],
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-20",
   "org": {
    "name": "株式会社KADOKAWA",
    "url": "https://www.kadokawa.co.jp/product/322609000541/",
@@ -12634,6 +12634,40 @@
   "xpost": "https://x.com/chiikawa_kouhou/status/2132385099668996141",
   "xpostNote": "2026-12-20確認：ちいかわグッズ公式の投稿（IDから投稿日2026-12-14）。本文に「新作ソックス」「12月18日(金)より順次」「ドン・キホーテ他、全国の量販店、ちいかわらんど、トーキングEC」とあり、商品・発売日・販売先が一致",
   "note": "価格・柄の種類は公式の投稿に書かれていないため未記入。",
+  "autoAdded": true,
+  "addedAt": "2026-12-20",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "20261221-mogumogu-kamakura-online",
+  "region": "jp",
+  "t": "ちいかわもぐもぐ本舗 鎌倉店限定グッズ（オンラインストアでも発売）",
+  "cat": "goods",
+  "s": "2026-12-21",
+  "sp": "day",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "ちいかわもぐもぐ本舗オンラインストア（公式通販）",
+  "area": "",
+  "price": "大仏なぬいぐるみ 各2,640円、紫陽花アフロなマスコット 各2,420円、トレーディング 鳩とみんなのおみやげキーホルダー 単品660円など",
+  "q": "",
+  "qNone": "公式通販（ちいかわもぐもぐ本舗オンラインストア）と鎌倉店の限定商品",
+  "src": "https://chiikawamogumogu.shop/collections/new2026-12-21",
+  "srcType": "official",
+  "srcs": [
+   "https://www.chiikawamogumogu.jp/stores/kamakura/",
+   "https://x.com/chiikawamgmg/status/2132279674130608395"
+  ],
+  "verifiedAt": "2026-12-20",
+  "xpost": "https://x.com/chiikawamgmg/status/2132279674130608395",
+  "xpostNote": "投稿日2026-12-14 10:01 JST（IDから計算）。ちいかわもぐもぐ本舗公式の本文に「鎌倉店 グッズラインナップ公開」「12月21日(月)オープン」「詳細は店舗ページ、オンラインストアから」とあり、この件の鎌倉店限定グッズと一致（2026-12-20 検索結果で確認）",
+  "how": [
+   "ちいかわもぐもぐ本舗オンラインストアの「2026年12月21日発売商品」のページで販売（販売開始時刻は公式ページに書かれていません）",
+   "注文が年内に出荷できる数を超えた場合は、年明け以降の発送になります（公式通販の案内）",
+   "鎌倉店のオープン記念ノベルティは店舗のみで、オンラインストアは対象外"
+  ],
+  "note": "大仏なぬいぐるみ（ちいかわ・ハチワレ・うさぎ・くりまんじゅう）、紫陽花アフロなマスコット、エコバッグ、ガーゼハンドタオル、クリアファイルなど鎌倉店限定のグッズ。",
   "autoAdded": true,
   "addedAt": "2026-12-20",
   "updatedAt": "2026-12-20"
