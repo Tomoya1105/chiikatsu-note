@@ -3761,7 +3761,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000144.000074811.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-19",
+  "verifiedAt": "2026-12-22",
   "how": [
    "入場は公式サイトのチケットが必要。当日入場できない場合があるので事前に確認。",
    "限定グッズ（スウェット・ファーハット・マフラー）は11/24(火)発売。",
@@ -7905,7 +7905,7 @@
    "https://supertaste.tvbs.com.tw/travel/362420",
    "https://news.tvbs.com.tw/life/4054853"
   ],
-  "verifiedAt": "2026-12-19",
+  "verifiedAt": "2026-12-22",
   "how": [
    "1会計NT$800以上で限定ステッカー（全8種）をランダムで1枚（1会計1枚まで・なくなり次第終了）",
    "初日から3日間（12/18〜12/20）は予約制で入場の見込み。申込の時間や方法は主催者（0% Taipei）が後日発表（報道）",
@@ -8088,7 +8088,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000047.000156996.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-19",
+  "verifiedAt": "2026-12-22",
   "how": [
    "ちいかわクリスマスマーケットの入場チケットがなくても立ち寄れる",
    "アプリ『ちいかわぽけっと』のホーム画面を見せると「ちいぽけクリスマスリースカード」（全1種）を1人1枚（なくなり次第終了）"
@@ -8584,7 +8584,7 @@
   "q": "",
   "src": "https://prtimes.jp/main/html/rd/p/000000339.000086964.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-19",
+  "verifiedAt": "2026-12-22",
   "org": {
    "name": "株式会社エルティーアール（ちいかわベーカリー運営）",
    "url": "https://chiikawabakery.jp/",
@@ -10722,7 +10722,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-05",
   "updatedAt": "2026-12-19",
-  "verifiedAt": "2026-12-19",
+  "verifiedAt": "2026-12-22",
   "id": "20261218-pus-kintetsu-nara",
   "t": "ちいかわPOP UP STORE＠近鉄百貨店奈良店",
   "s": "2026-12-18",
@@ -12315,17 +12315,26 @@
   "src": "https://www.bandai.co.jp/candy/products/2027/4570117927775000.html",
   "srcType": "partner",
   "srcs": [
-   "https://www.inside-games.jp/article/2026/12/18/192909.html"
+   "https://www.inside-games.jp/article/2026/12/18/192909.html",
+   "https://x.com/chiikawabakery/status/2134861423239188835",
+   "https://www.inside-games.jp/article/2026/12/21/193087.html"
   ],
-  "verifiedAt": "2026-12-21",
+  "verifiedAt": "2026-12-22",
   "how": [
    "2027年2月発売予定。全国の量販店の菓子売場などで販売（ビスケットつき）",
-   "プレミアムバンダイでは10個入りの予約販売あり（報道によると12/18 13時から）"
+   "プレミアムバンダイでは10個入りの予約販売あり（報道によると12/18 13時から）",
+   "ちいかわベーカリーの店頭では2027/2/15(月)から先行販売（ちいかわベーカリー公式Xの告知を伝える報道による）"
   ],
   "note": "ちいかわベーカリーのパンをモチーフにした、ボールチェーンつきのマスコット（全10種）。",
   "autoAdded": true,
   "addedAt": "2026-12-18",
-  "updatedAt": "2026-12-18"
+  "updatedAt": "2026-12-22",
+  "log": [
+   {
+    "d": "2026-12-22",
+    "t": "ちいかわベーカリー店頭で2/15から先行販売と告知されました"
+   }
+  ]
  },
  {
   "id": "20270204-chiipoke-sapporo-snow",
@@ -12827,5 +12836,40 @@
   "time": "",
   "updatedAt": "2026-12-21",
   "verifiedAt": "2026-12-21"
+ },
+ {
+  "id": "20261225-parade-face-mascot-resale",
+  "region": "jp",
+  "t": "カプセルトイ 映画ちいかわ 人魚の島のひみつ もっちるフェイスマスコット（再販）",
+  "cat": "goods",
+  "s": "2026-12-25",
+  "sp": "late",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "全国のカプセルトイ売場",
+  "area": "",
+  "price": "1回500円",
+  "q": "",
+  "qNone": "カプセルトイ（店頭）",
+  "src": "https://www.parade-inc.net/products/c260701",
+  "srcType": "partner",
+  "srcs": [
+   "https://www.inside-games.jp/article/2026/12/21/193105.html"
+  ],
+  "verifiedAt": "2026-12-22",
+  "how": [
+   "カプセルトイ（1回500円・全5種）。2026年12月下旬から順次発売（パレード公式の再販予定）"
+  ],
+  "log": [
+   {
+    "d": "2026-12-22",
+    "t": "12月下旬からの再販が発表されました"
+   }
+  ],
+  "note": "もちもち触感のフェイスマスコット。ちいかわ・ハチワレ・うさぎ・セイレーン・島二郎の全5種（約W90mm）。2026年7月の初販からの再販。",
+  "autoAdded": true,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
  }
 ]

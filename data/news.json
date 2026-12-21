@@ -1,5 +1,38 @@
 [
  {
+  "id": "20261221-bakery-charm-presale",
+  "date": "2026-12-21",
+  "tag": "goods",
+  "title": "パンのミニチャーム、ベーカリー店頭で2/15先行販売",
+  "sum": "ちいかわベーカリーのパンを再現したバンダイのチャーム（ビスケットつき・全10種・385円）が、2/15からベーカリー店頭で先に買えるように。全国の菓子売場は2月発売予定です。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/21/193087.html",
+  "itemId": "20270201-bakery-cafeture-charm",
+  "addedAt": "2026-12-22"
+ },
+ {
+  "id": "20261221-sushi-keyholder-resale",
+  "date": "2026-12-21",
+  "tag": "goods",
+  "title": "ちいかわ寿司のキーホルダーガチャ、12/25から再販",
+  "sum": "中トロのちいかわなど全6種のお寿司フィギュアキーホルダー（1回400円）が、ガチャガチャの森などで12/25から順次再販。地域によって1〜2日遅れる見込みです。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/21/193098.html",
+  "itemId": "",
+  "addedAt": "2026-12-22"
+ },
+ {
+  "id": "20261221-face-mascot-resale",
+  "date": "2026-12-21",
+  "tag": "goods",
+  "title": "映画のもちもちフェイスマスコット、12月下旬に再販",
+  "sum": "パレードの「もっちるフェイスマスコット」（全5種・1回500円）が12月下旬から順次再販。ちいかわたちのほか、セイレーンや島二郎も入っています。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/21/193105.html",
+  "itemId": "20261225-parade-face-mascot-resale",
+  "addedAt": "2026-12-22"
+ },
+ {
   "id": "20261221-movie-1977oku",
   "date": "2026-12-21",
   "tag": "anime",
