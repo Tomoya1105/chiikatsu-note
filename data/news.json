@@ -1,5 +1,27 @@
 [
  {
+  "id": "20261221-movie-1977oku",
+  "date": "2026-12-21",
+  "tag": "anime",
+  "title": "映画ちいかわ、興収197.7億円で歴代11位に",
+  "sum": "公開150日で興行収入197.7億円・観客1355万人となり、「ハウルの動く城」の196億円を上回って国内の歴代11位に入りました。",
+  "source": "オリコンニュース（福井新聞ONLINE）",
+  "src": "https://www.fukuishimbun.co.jp/articles/-/2777865",
+  "itemId": "",
+  "addedAt": "2026-12-21"
+ },
+ {
+  "id": "20261221-inujirushi-baby-gift",
+  "date": "2026-12-21",
+  "tag": "goods",
+  "title": "犬印本舗からちいかわのベビーギフト4種",
+  "sum": "オーガニックコットンのスタイやロンパースなどを箱に詰めたギフトセット4種が12/21から順次発売。ちいかわらんどでは12/23から扱います。",
+  "source": "INSIDE",
+  "src": "https://www.inside-games.jp/article/2026/12/21/193084.html",
+  "itemId": "20261221-inujirushi-baby-giftbox",
+  "addedAt": "2026-12-21"
+ },
+ {
   "id": "20261221-babycastella-kyoto-january",
   "date": "2026-12-21",
   "tag": "event",

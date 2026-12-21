@@ -5390,7 +5390,7 @@
   "srcs": [
    "https://www.inside-games.jp/article/2026/10/29/190011.html"
   ],
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-21",
   "note": "キラキラの鍵型チャーム全13種（開けるまでわからない）とオレンジ味のグミ（バンダイ キャンディ）。公式の発売時期は「2027年2月」。プレミアムバンダイでは12個入りBOX（4,752円）の予約も10/29から受付。",
   "autoAdded": true,
   "addedAt": "2026-10-29",
@@ -7546,7 +7546,7 @@
   "qNone": "発売前の予約商品で、楽天で同じ商品と言い切れない",
   "src": "https://www.gourmandise.jp/view/item/000000011112",
   "srcType": "partner",
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-21",
   "how": [
    "グルマンディーズ公式通販で予約受付中（2027年1月下旬発売予定・発売後に順次発送）"
   ],
@@ -10993,7 +10993,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-21",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -11028,7 +11028,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-21",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -11888,7 +11888,7 @@
   "srcs": [
    "https://www.inside-games.jp/article/2026/12/11/192488.html"
   ],
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-21",
   "how": [
    "グルマンディーズの公式通販で予約受付中（3月下旬発売予定、発売後に順次発送）"
   ],
@@ -12317,7 +12317,7 @@
   "srcs": [
    "https://www.inside-games.jp/article/2026/12/18/192909.html"
   ],
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-21",
   "how": [
    "2027年2月発売予定。全国の量販店の菓子売場などで販売（ビスケットつき）",
    "プレミアムバンダイでは10個入りの予約販売あり（報道によると12/18 13時から）"
@@ -12345,7 +12345,7 @@
   "srcs": [
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-21",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -12796,5 +12796,36 @@
   "autoAdded": true,
   "addedAt": "2026-12-21",
   "updatedAt": "2026-12-21"
+ },
+ {
+  "id": "20261221-inujirushi-baby-giftbox",
+  "addedAt": "2026-12-21",
+  "area": "",
+  "autoAdded": true,
+  "cat": "goods",
+  "e": null,
+  "eNote": "",
+  "how": [
+   "犬印本舗の公式オンラインストアとTalking ECで販売中（12/21確認）",
+   "ちいかわらんどでは12/23から取り扱い（報道による）"
+  ],
+  "note": "オーガニックコットンのスタイ・ブルマ・ロンパースなどをセットにした、ちいかわデザインのベビーギフト（全4種）。",
+  "place": "犬印本舗 公式オンラインストア・Talking EC・ベビー＆マタニティ専門店など（ちいかわらんどは12/23から）",
+  "price": "ブルマスーツ ギフトセット 5,390円、小物 ギフトセット 4,290円、ベビーギフト 3点セット 7,480円、出産準備 4点セット 8,800円",
+  "q": "",
+  "qNone": "発売当日で楽天への出品は未確認（12/21確認）",
+  "region": "jp",
+  "s": "2026-12-21",
+  "sp": "day",
+  "src": "https://shop.talking.design/collections/ck-baby-giftbox2026",
+  "srcType": "partner",
+  "srcs": [
+   "https://www.inujirushi-shop.jp/ic/anime_chiikawa_baby",
+   "https://www.inside-games.jp/article/2026/12/21/193084.html"
+  ],
+  "t": "犬印本舗 アニメちいかわ オーガニック ベビーギフトセット（全4種）",
+  "time": "",
+  "updatedAt": "2026-12-21",
+  "verifiedAt": "2026-12-21"
  }
 ]
