@@ -278,7 +278,7 @@
   "time": "",
   "updatedAt": "2026-10-03",
   "srcType": "official",
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-22",
   "xpost": "https://x.com/chiikawa_popup/status/2084569969304760322",
   "xpostNote": "投稿日2026-08-04。本文に「0%NAHA」「2026年8月13日(木)～」（終了日はその後延長）"
  },
@@ -1857,7 +1857,7 @@
   "place": "ちいかわらんど、ちいかわPOP UP STORE、スーパー、ドラッグストアなど",
   "src": "https://prtimes.jp/main/html/rd/p/000001092.000010538.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-22",
   "xpost": "https://x.com/chiikawa_kouhou/status/2113072853088358705",
   "xpostNote": "投稿日2026-10-22 10:00（IDから計算）。本文に「アニメちいかわ きのこのポタージュ・ほうれんそうのポタージュ」「10月22日（木）より」「オリジナルシール1枚入り」（2026-10-24 検索結果で確認）",
   "srcs": [
@@ -2676,7 +2676,7 @@
    "https://times.abema.tv/articles/-/10286120",
    "https://news.yahoo.co.jp/articles/5c70123b84eb14800e3dbd78e6c8c955a908dc9d"
   ],
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-22",
   "dl": [
    {
     "k": "抽選",
@@ -5790,7 +5790,7 @@
   "srcs": [
    "https://prtimes.jp/main/html/rd/p/000000335.000086964.html"
   ],
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-22",
   "how": [
    "サンタ姿のちいかわ・ハチワレ・うさぎパンは11/13(金)〜12/27(日)、表参道とOSAKAの両店で販売",
    "3個買うと限定デザインのBOXに入れてもらえる（キャラクターは自由に選べる）",
@@ -6178,7 +6178,7 @@
    "https://escape.id/chiikawa/",
    "https://escape.id/chiikawa-org/p-chiikawa-kit/"
   ],
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-22",
   "how": [
    "ESCAPE.IDで11/4から郵送販売、11/9(月)から順次発送",
    "ローソンメトロス11店舗（赤坂見附・池袋南西口・渋谷・新宿東口など）で11/9から店頭販売",
@@ -6799,14 +6799,14 @@
   "srcs": [
    "https://animeanime.jp/article/2026/11/09/104614.html"
   ],
-  "verifiedAt": "2026-12-19",
+  "verifiedAt": "2026-12-22",
   "autoAdded": true,
   "addedAt": "2026-11-09",
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-12-22",
   "id": "20261219-tokuten12",
   "t": "映画ちいかわ 入場者特典 第12弾「ヒミツにしようなんて許さライト」",
   "s": "2026-12-19",
-  "e": null,
+  "e": "2026-12-31",
   "eNote": "なくなり次第終了",
   "how": [
    "鑑賞1回につき1人1つ、入場時に配布（入場前・退場後の配布はなし）",
@@ -6814,7 +6814,13 @@
   ],
   "note": "単三電池の形のミニライト。点灯するとイラストが映し出されます。",
   "xpost": "https://x.com/chiikawa_movie/status/2119656228808991045",
-  "xpostNote": "投稿日2026-11-09（IDから計算）。本文に「第12弾は 「ヒミツにしようなんて許さライト」」（第8〜12弾の一挙解禁の告知）"
+  "xpostNote": "投稿日2026-11-09（IDから計算）。本文に「第12弾は 「ヒミツにしようなんて許さライト」」（第8〜12弾の一挙解禁の告知）",
+  "log": [
+   {
+    "d": "2026-12-22",
+    "t": "配布期間が12/31(木)までと決まりました（1/1から第13弾）"
+   }
+  ]
  },
  {
   "id": "20261113-nenga-hagaki",
@@ -7182,7 +7188,7 @@
    "https://x.com/chiikawa_land/status/2123342094295289875",
    "https://x.com/kiddyevent/status/2125874296228888727"
   ],
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-22",
   "org": {
    "name": "株式会社キデイランド",
    "url": "https://www.kiddyland.co.jp/",
@@ -8313,7 +8319,7 @@
   "qNone": "店頭限定の食べもの",
   "src": "https://prtimes.jp/main/html/rd/p/000000026.000157539.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-22",
   "how": [
    "幕張新都心店：モモンガ 11/27〜、くりまんじゅう 12/7〜、ラッコ 12/14〜、いずれも1/11まで",
    "横浜・名古屋：週がわり（モモンガ 11/27〜12/6・12/21〜27、くりまんじゅう 12/7〜13・12/28〜1/3、ラッコ 12/14〜20・1/4〜11）",
@@ -13042,6 +13048,220 @@
    "付録のシールとキットで、めじるしキーホルダーを7個作れます"
   ],
   "note": "シールのデザインにアニメちいかわのほか、すみっコぐらし・もちもちぱんだ・オバケーヌなどが登場。",
+  "autoAdded": true,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "20270101-tokuten13",
+  "region": "jp",
+  "t": "映画ちいかわ 入場者特典 第13弾「コマフィルム」",
+  "cat": "event",
+  "s": "2027-01-01",
+  "sp": "day",
+  "e": "2027-01-22",
+  "time": "",
+  "eNote": "なくなり次第終了",
+  "place": "『映画ちいかわ 人魚の島のひみつ』上映館",
+  "area": "",
+  "price": "",
+  "q": "",
+  "src": "https://chiikawa.toho-movie.jp/specialitem.html",
+  "srcType": "official",
+  "srcs": [
+   "https://www.toonippo.co.jp/articles/-/2429790"
+  ],
+  "verifiedAt": "2026-12-22",
+  "how": [
+   "鑑賞1回につき1人1つ、シアター入場時に配布（入場前・退場後の配布はなし）",
+   "劇場ごとに数量限定で、なくなり次第終了",
+   "通常版・SCREENX版・ULTRA 4DX版・Dolby Cinema版・IMAX版・4DX版で共通の特典"
+  ],
+  "note": "ちいかわ・ハチワレ・うさぎ・セイレーンの台紙とコマフィルムのセット。絵柄は約3万種類以上からランダム。",
+  "autoAdded": true,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "20270123-tokuten14",
+  "region": "jp",
+  "t": "映画ちいかわ 入場者特典 第14弾「レイヤーアクリルスタンド」（ランダム2種）",
+  "cat": "event",
+  "s": "2027-01-23",
+  "sp": "day",
+  "e": "2027-02-05",
+  "time": "",
+  "eNote": "なくなり次第終了",
+  "place": "『映画ちいかわ 人魚の島のひみつ』上映館",
+  "area": "",
+  "price": "",
+  "q": "",
+  "src": "https://chiikawa.toho-movie.jp/specialitem.html",
+  "srcType": "official",
+  "srcs": [
+   "https://www.toonippo.co.jp/articles/-/2429790"
+  ],
+  "verifiedAt": "2026-12-22",
+  "how": [
+   "鑑賞1回につき1人1つ、シアター入場時に配布（入場前・退場後の配布はなし）",
+   "劇場ごとに数量限定で、なくなり次第終了",
+   "通常版・SCREENX版・ULTRA 4DX版・Dolby Cinema版・IMAX版・4DX版で共通の特典"
+  ],
+  "note": "「“リズム感のある者たち”ver.」（うさぎ・モモンガ・くりまんじゅう）と「“うさぎラップ＋人魚たち”」の2種からランダム。",
+  "autoAdded": true,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "20270206-tokuten15",
+  "region": "jp",
+  "t": "映画ちいかわ 入場者特典 第15弾「チャームミニフィギュア（なんか懐いてる『鳥』）」",
+  "cat": "event",
+  "s": "2027-02-06",
+  "sp": "day",
+  "e": "2027-02-12",
+  "time": "",
+  "eNote": "なくなり次第終了",
+  "place": "『映画ちいかわ 人魚の島のひみつ』上映館",
+  "area": "",
+  "price": "",
+  "q": "",
+  "src": "https://chiikawa.toho-movie.jp/specialitem.html",
+  "srcType": "official",
+  "srcs": [
+   "https://www.toonippo.co.jp/articles/-/2429790"
+  ],
+  "verifiedAt": "2026-12-22",
+  "how": [
+   "鑑賞1回につき1人1つ、シアター入場時に配布（入場前・退場後の配布はなし）",
+   "劇場ごとに数量限定で、なくなり次第終了",
+   "通常版・SCREENX版・ULTRA 4DX版・Dolby Cinema版・IMAX版・4DX版で共通の特典"
+  ],
+  "note": "映画に出てくる「なんか懐いてる『鳥』」のチャーム（ランダムではなく1種）。",
+  "autoAdded": true,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "20270213-tokuten16",
+  "region": "jp",
+  "t": "映画ちいかわ 入場者特典 第16弾「チャームミニフィギュア」（ランダム3種）",
+  "cat": "event",
+  "s": "2027-02-13",
+  "sp": "day",
+  "e": "2027-02-26",
+  "time": "",
+  "eNote": "なくなり次第終了",
+  "place": "『映画ちいかわ 人魚の島のひみつ』上映館",
+  "area": "",
+  "price": "",
+  "q": "",
+  "src": "https://chiikawa.toho-movie.jp/specialitem.html",
+  "srcType": "official",
+  "srcs": [
+   "https://www.toonippo.co.jp/articles/-/2429790"
+  ],
+  "verifiedAt": "2026-12-22",
+  "how": [
+   "鑑賞1回につき1人1つ、シアター入場時に配布（入場前・退場後の配布はなし）",
+   "劇場ごとに数量限定で、なくなり次第終了",
+   "通常版・SCREENX版・ULTRA 4DX版・Dolby Cinema版・IMAX版・4DX版で共通の特典"
+  ],
+  "note": "絵柄はまだ公開されていません。",
+  "autoAdded": true,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "20270227-tokuten17",
+  "region": "jp",
+  "t": "映画ちいかわ 入場者特典 第17弾「チャームミニフィギュア」（ランダム3種・フィナーレ特典）",
+  "cat": "event",
+  "s": "2027-02-27",
+  "sp": "day",
+  "e": null,
+  "time": "",
+  "eNote": "なくなり次第終了",
+  "place": "『映画ちいかわ 人魚の島のひみつ』上映館",
+  "area": "",
+  "price": "",
+  "q": "",
+  "src": "https://chiikawa.toho-movie.jp/specialitem.html",
+  "srcType": "official",
+  "srcs": [
+   "https://www.toonippo.co.jp/articles/-/2429790"
+  ],
+  "verifiedAt": "2026-12-22",
+  "how": [
+   "鑑賞1回につき1人1つ、シアター入場時に配布（入場前・退場後の配布はなし）",
+   "劇場ごとに数量限定で、なくなり次第終了",
+   "通常版・SCREENX版・ULTRA 4DX版・Dolby Cinema版・IMAX版・4DX版で共通の特典"
+  ],
+  "note": "入場者特典のフィナーレ。絵柄はまだ公開されていません。終了日は公式に書かれていません。",
+  "autoAdded": true,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "20270108-market-0108-lineup",
+  "region": "jp",
+  "t": "ふわふわヘアバンド・「おモチ」なオデマスコット・トレーディングおかおポーチ・ちいかわベーカリー ボンボンドロップシール（ちいかわマーケット 1/8発売）",
+  "cat": "goods",
+  "s": "2027-01-08",
+  "sp": "day",
+  "e": null,
+  "time": "11:00〜",
+  "eNote": "数量制限（ヘアバンドは1会計につき各1個まで、おかおポーチは単品8個／BOX1個まで）",
+  "place": "ちいかわマーケット（公式通販）",
+  "area": "",
+  "price": "ふわふわヘアバンド 各1,760円、「おモチ」なオデマスコット 1,210円、トレーディングおかおポーチ 990円（単品）、ボンボンドロップシール 550円",
+  "q": "",
+  "qNone": "ちいかわマーケットの新商品の詰め合わせで、商品を1つに決められない",
+  "src": "https://chiikawamarket.jp/collections/20270108",
+  "srcType": "official",
+  "srcs": [
+   "https://chiikawamarket.jp/products/4571609410218",
+   "https://chiikawamarket.jp/products/4571609403708",
+   "https://www.inside-games.jp/article/2026/12/22/193164.html"
+  ],
+  "verifiedAt": "2026-12-22",
+  "how": [
+   "1/8(金)11時から、ちいかわマーケット（公式通販）で販売開始予定",
+   "ふわふわヘアバンド（ちいかわ・ハチワレ・うさぎ・モモンガ）は1会計につき各1個まで",
+   "トレーディングおかおポーチ（ともだちたくさん！編・全8種）は絵柄ランダム。単品8個またはBOX1個まで、単品とBOXの同時購入はできません",
+   "ボンボンドロップシールはちいかわベーカリー（東京・OSAKA・mini、各POP UP SHOP）でも販売"
+  ],
+  "note": "ボンボンドロップシールは、ベーカリーの制服を着たちいかわや、パンの具になったハチワレ・うさぎなどのデザイン。",
+  "autoAdded": true,
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "20261223-talking-odm-usagi-hbd",
+  "region": "jp",
+  "t": "ちいかわ HAPPY BIRTHDAYうさぎ（Talking ODM 受注生産）",
+  "cat": "goods",
+  "s": "2026-12-23",
+  "sp": "day",
+  "e": "2027-01-24",
+  "time": "12:00〜",
+  "eNote": "受注生産",
+  "place": "Talking ODM（オンラインショップ）",
+  "area": "",
+  "price": "",
+  "q": "",
+  "qNone": "Talking ODMのオンラインショップのみの受注生産",
+  "src": "https://odm-shop.talking.design/blogs/news/ck-usagi-hbd-2026",
+  "srcType": "partner",
+  "srcs": [
+   "https://www.inside-games.jp/article/2026/12/22/193163.html"
+  ],
+  "verifiedAt": "2026-12-22",
+  "how": [
+   "Talking ODMのオンラインショップで注文する完全受注生産。入金の翌日から5〜10営業日ほどで発送（発売直後は遅れることがあります）"
+  ],
+  "note": "1/22のうさぎの誕生日にあわせたデザイン。ブランケット・パーカー・Tシャツ・トートバッグ・マグカップなどのほか、ビッグアクリルスタンドが新登場。",
+  "xpostNote": "2026-12-22 一覧にある公式アカウントの投稿は未確認（トーキング公式は一覧にないアカウント）",
   "autoAdded": true,
   "addedAt": "2026-12-22",
   "updatedAt": "2026-12-22"

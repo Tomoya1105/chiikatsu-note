@@ -1,5 +1,60 @@
 [
  {
+  "id": "20261222-movie-tokuten-2027",
+  "date": "2026-12-22",
+  "tag": "anime",
+  "title": "映画ちいかわ、来年の入場者特典が第17弾まで決定",
+  "sum": "1/1からの第13弾は3万種類以上の絵柄があるコマフィルム。第14弾はレイヤーアクリルスタンド、第15〜17弾はチャームミニフィギュアで、2/27からがフィナーレです。",
+  "source": "Web東奥",
+  "src": "https://www.toonippo.co.jp/articles/-/2429790",
+  "itemId": "20270101-tokuten13",
+  "addedAt": "2026-12-22"
+ },
+ {
+  "id": "20261222-movie-screenx-dolby",
+  "date": "2026-12-22",
+  "tag": "anime",
+  "title": "映画ちいかわ、1/1からSCREENXやDolby Cinemaでも上映",
+  "sum": "3面スクリーンのSCREENX、動く座席と組み合わせたULTRA 4DX、Dolby Cinemaの3つの形式での上映が2027年1月1日から始まります。上映館は公式サイトで案内されます。",
+  "source": "AV Watch",
+  "src": "https://av.watch.impress.co.jp/docs/news/2167054.html",
+  "itemId": "",
+  "addedAt": "2026-12-22"
+ },
+ {
+  "id": "20261222-talking-odm-usagi-hbd",
+  "date": "2026-12-22",
+  "tag": "goods",
+  "title": "うさぎの誕生日デザイン、Talking ODMに12/23登場",
+  "sum": "1/22のうさぎの誕生日に向けて、Talking ODMで誕生日デザインの受注生産グッズが12/23正午から1/24まで。パーカーやマグのほか、ビッグアクリルスタンドが新たに加わります。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/22/193163.html",
+  "itemId": "20261223-talking-odm-usagi-hbd",
+  "addedAt": "2026-12-22"
+ },
+ {
+  "id": "20261222-bakery-bonbon-drop",
+  "date": "2026-12-22",
+  "tag": "goods",
+  "title": "ベーカリー柄のボンボンドロップシール、1/8発売",
+  "sum": "制服姿のちいかわやパンになったハチワレ・うさぎが描かれたシール（550円）。ちいかわベーカリー各店と、ちいかわマーケットで1/8(金)11時から販売されます。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/22/193164.html",
+  "itemId": "20270108-market-0108-lineup",
+  "addedAt": "2026-12-22"
+ },
+ {
+  "id": "20261222-parade-osuwari-resale",
+  "date": "2026-12-22",
+  "tag": "goods",
+  "title": "おすわりぬいぐるみのカプセルトイ2種が再販へ",
+  "sum": "パレードの「ちいかわ おすわりぬいぐるみ1・2」（1回500円、全8キャラ）が再販されることになりました。発売時期はこれから発表されます。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/22/193169.html",
+  "itemId": "",
+  "addedAt": "2026-12-22"
+ },
+ {
   "id": "20261222-fugetsudo-mini-gaufre2",
   "date": "2026-12-22",
   "tag": "goods",
