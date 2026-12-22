@@ -1,5 +1,60 @@
 [
  {
+  "id": "20261222-fugetsudo-mini-gaufre2",
+  "date": "2026-12-22",
+  "tag": "goods",
+  "title": "ちいかわミニゴーフルが新デザイン缶で1/22登場",
+  "sum": "神戸風月堂のミニゴーフルに、ちいかわ・ハチワレ・うさぎがぷっくり浮かぶ新しい缶（各648円）。全国の店舗と公式通販で1/22発売、ちいかわらんどでは先行販売中です。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000000063.000050411.html",
+  "itemId": "20270122-fugetsudo-mini-gaufre2",
+  "addedAt": "2026-12-22"
+ },
+ {
+  "id": "20261222-bakery-sapporo-popup",
+  "date": "2026-12-22",
+  "tag": "event",
+  "title": "ちいかわベーカリー、大丸札幌に初の北海道POP UP",
+  "sum": "1/22〜2/28、大丸札幌店3Fにちいかわベーカリーが期間限定で出店。北海道限定の食パンやプリンカステラが並び、当面はデジタル整理券で案内されます。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000000346.000086964.html",
+  "itemId": "20270122-bakery-sapporo-popup",
+  "addedAt": "2026-12-22"
+ },
+ {
+  "id": "20261222-market-5en-usagi",
+  "date": "2026-12-22",
+  "tag": "goods",
+  "title": "マーケットのお正月ノベルティは「5円なうさぎ」",
+  "sum": "ちいかわマーケットで1/5 11時から、1会計8,800円以上で五円玉になったうさぎのマスコットを先着でプレゼント。予約商品やeギフトは対象外です。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/22/193128.html",
+  "itemId": "20270105-market-5en-usagi",
+  "addedAt": "2026-12-22"
+ },
+ {
+  "id": "20261222-movie-line-stamp3",
+  "date": "2026-12-22",
+  "tag": "anime",
+  "title": "映画ちいかわのLINEスタンプ第3弾が登場",
+  "sum": "「映画ちいかわ 人魚の島のひみつ」のLINEスタンプ第3弾がLINE STOREで発売。新年のあいさつに使える絵柄も入って350円です。",
+  "source": "インサイド",
+  "src": "https://inside-games.jp/article/2026/12/22/193151.html",
+  "itemId": "",
+  "addedAt": "2026-12-22"
+ },
+ {
+  "id": "20261221-gakken-mejirushi-club",
+  "date": "2026-12-21",
+  "tag": "book",
+  "title": "ちいかわのシールでめじるしキーホルダーを作るムック",
+  "sum": "学研のムック『てづくりめじるしクラブ』が2/24発売（1,870円）。付録のシールとキットで、ちいかわなどのキーホルダーを7個作れます。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000009737.000002535.html",
+  "itemId": "20270224-gakken-mejirushi-club",
+  "addedAt": "2026-12-22"
+ },
+ {
   "id": "20261221-bakery-charm-presale",
   "date": "2026-12-21",
   "tag": "goods",
