@@ -2636,7 +2636,7 @@
   "qNone": "くじ（店頭販売）",
   "src": "https://1kuji.com/products/chiikawa5",
   "srcType": "partner",
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-23",
   "note": "遊園地がテーマ。賞品のラインナップは後日発表。店舗によって発売時期が異なる場合あり（4/17から順次発売）。",
   "autoAdded": true,
   "addedAt": "2026-10-09",
@@ -8764,7 +8764,7 @@
   "srcs": [
    "https://www.kadokawa.co.jp/product/322609000541/"
   ],
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-23",
   "org": {
    "name": "株式会社KADOKAWA",
    "url": "https://www.kadokawa.co.jp/product/322609000541/",
@@ -11199,7 +11199,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-08",
   "updatedAt": "2026-12-13",
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-23",
   "src": "https://yz-store.com/pages/9090-chiikawa",
   "srcType": "partner",
   "sp": "day",
@@ -11246,7 +11246,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-08",
   "updatedAt": "2026-12-13",
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-23",
   "src": "https://yz-store.com/pages/9090-chiikawa",
   "srcType": "partner",
   "sp": "day",
@@ -12540,8 +12540,8 @@
   "region": "jp",
   "t": "ちいかわ 焼肉・お寿司・カニ マスコット（パレードのプライズ）",
   "cat": "goods",
-  "s": "2026-12-01",
-  "sp": "month",
+  "s": "2026-12-25",
+  "sp": "late",
   "e": null,
   "time": "",
   "eNote": "",
@@ -12553,16 +12553,23 @@
   "src": "https://x.com/parade_prize/status/2133819557429322174",
   "srcType": "partner",
   "srcs": [
-   "https://inside-games.jp/article/2026/12/18/192953.html"
+   "https://inside-games.jp/article/2026/12/18/192953.html",
+   "https://www.parade-inc.net/products/p261206"
   ],
-  "verifiedAt": "2026-12-19",
+  "verifiedAt": "2026-12-23",
   "how": [
-   "ゲームセンターなどのクレーンゲームの景品（プライズ）。2026年12月に登場予定（くわしい時期は後日発表）"
+   "ゲームセンターなどのクレーンゲームの景品（プライズ）。2026年12月下旬から順次登場予定"
   ],
   "note": "トングと焼肉を持ったちいかわ、カニを持ったハチワレ、寿司職人姿のうさぎのマスコット（全3種）。",
   "autoAdded": true,
   "addedAt": "2026-12-19",
-  "updatedAt": "2026-12-19"
+  "updatedAt": "2026-12-23",
+  "log": [
+   {
+    "d": "2026-12-23",
+    "t": "登場時期が12月下旬に決まりました"
+   }
+  ]
  },
  {
   "id": "20261221-whip-deco-mirror",
@@ -13326,6 +13333,103 @@
    "一般販売は12月下旬から、ちいかわマーケット・全国の雑貨店・家電量販店などで順次"
   ],
   "note": "高さ約30cmの大きなシリコン製ルームライト。きゃらニクスブランドのちいかわ・ハチワレ・うさぎの3種。",
+  "autoAdded": true,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+ },
+ {
+  "id": "20270114-park-valentine",
+  "region": "jp",
+  "t": "ちいかわパーク バレンタインシーズン（バレンタイン衣装のグリーティング・限定グッズ）",
+  "cat": "event",
+  "s": "2027-01-14",
+  "sp": "day",
+  "e": "2027-02-14",
+  "time": "10:00〜20:00（最終入場18:20）※2/1からは10:00〜19:00（最終入場17:20）",
+  "eNote": "限定グッズは数量限定・なくなり次第終了",
+  "place": "ちいかわパーク（池袋サンシャインシティ アネックス B1F・1F）（東京都豊島区）",
+  "area": "池袋",
+  "price": "入場チケット 大人3,500円・子ども（4〜11歳）1,800円・中高大学生など2,800円",
+  "q": "",
+  "src": "https://prtimes.jp/main/html/rd/p/000000150.000074811.html",
+  "srcType": "press",
+  "srcs": [
+   "https://chiikawapark-tokyo.jp/"
+  ],
+  "verifiedAt": "2026-12-23",
+  "org": {
+   "name": "株式会社Juice",
+   "url": "https://chiikawapark-tokyo.jp/",
+   "src": "https://prtimes.jp/main/html/rd/p/000000150.000074811.html"
+  },
+  "how": [
+   "入場は公式サイトのチケットが必要。当日入場できない場合があるので事前に確認",
+   "期間中、バレンタイン衣装のちいかわたちがグリーティングに登場（キャラクターや時間は日によって変わる）",
+   "バレンタインハートチョコクランチ（1,200円）・異素材キーホルダー3個セット（2,100円）はパーク内だけで販売",
+   "限定グッズは数量限定でなくなり次第終了。発表時点で再販の予定なし",
+   "#ちいかわパーク か #Chiikawapark を付けて写真・動画を投稿するとステッカー（全3種ランダム・なくなり次第終了）"
+  ],
+  "note": "ちいかわパークストアや公式通販では限定グッズを売らない。",
+  "log": [
+   {
+    "d": "2026-12-23",
+    "t": "1/14〜2/14のバレンタインシーズンが発表されました"
+   }
+  ],
+  "xpostNote": "2026-12-23 検索（chiikawa_parkjp バレンタイン 1月14日）。今回の公式ポストは見つからず",
+  "autoAdded": true,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+ },
+ {
+  "id": "20261225-parade-okao-big-silicone-pouch",
+  "region": "jp",
+  "t": "ちいかわ おかおBIGシリコンポーチ（パレードのプライズ・全8種）",
+  "cat": "goods",
+  "s": "2026-12-25",
+  "sp": "late",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "全国のアミューズメント施設（パレードのプライズ）",
+  "area": "",
+  "price": "",
+  "q": "",
+  "qNone": "プライズ（ゲームセンターの景品）",
+  "src": "https://www.parade-inc.net/products/p261207",
+  "srcType": "partner",
+  "verifiedAt": "2026-12-23",
+  "how": [
+   "ゲームセンターなどのクレーンゲームの景品（プライズ）。2026年12月下旬から順次登場予定"
+  ],
+  "note": "横幅約10cmの少し大きめのおかおシリコンポーチ（全8種）。キャラクターカラーのラバータグつき。",
+  "xpostNote": "2026-12-23 検索（parade_prize おかおBIGシリコンポーチ）。パレードは公式の一覧にないため xpost は入れない",
+  "autoAdded": true,
+  "addedAt": "2026-12-23",
+  "updatedAt": "2026-12-23"
+ },
+ {
+  "id": "20261225-parade-charm-mascot",
+  "region": "jp",
+  "t": "ちいかわ チャームつきマスコット（パレードのプライズ・全8種）",
+  "cat": "goods",
+  "s": "2026-12-25",
+  "sp": "late",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "全国のアミューズメント施設（パレードのプライズ）",
+  "area": "",
+  "price": "",
+  "q": "",
+  "qNone": "プライズ（ゲームセンターの景品）",
+  "src": "https://www.parade-inc.net/products/p261209",
+  "srcType": "partner",
+  "verifiedAt": "2026-12-23",
+  "how": [
+   "ゲームセンターなどのクレーンゲームの景品（プライズ）。2026年12月下旬から順次登場予定"
+  ],
+  "note": "高さ約8cmのマスコット（全8種）。リボンにキャラクターの名前入り。",
   "autoAdded": true,
   "addedAt": "2026-12-23",
   "updatedAt": "2026-12-23"
