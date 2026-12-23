@@ -9349,9 +9349,10 @@
   "srcType": "official",
   "srcs": [
    "https://x.com/chiikawa_popup",
-   "https://chiikawa-info.jp/p26/pus_asmn/index.html"
+   "https://chiikawa-info.jp/p26/pus_asmn/index.html",
+   "https://x.com/chiikawa_popup/status/2133017710175072753"
   ],
-  "verifiedAt": "2026-12-21",
+  "verifiedAt": "2026-12-24",
   "id": "20261211-pus-aeon-sano",
   "t": "ちいかわPOP UP STORE＠イオンモール佐野新都市",
   "place": "イオンモール佐野新都市 1F グランサックス前（栃木県佐野市）",
@@ -9376,9 +9377,10 @@
   "srcType": "official",
   "srcs": [
    "https://chiikawa-info.jp/p26/pus_amsd/index.html",
-   "https://x.com/chiikawa_popup"
+   "https://x.com/chiikawa_popup",
+   "https://x.com/chiikawa_popup/status/2133017710175072753"
   ],
-  "verifiedAt": "2026-12-21",
+  "verifiedAt": "2026-12-24",
   "id": "20261211-pus-aeon-shimoda",
   "t": "ちいかわPOP UP STORE＠イオンモール下田",
   "place": "イオンモール下田 1F 中央北口前通路（青森県上北郡おいらせ町）",
@@ -10352,7 +10354,7 @@
   "qNone": "コンビニの予約商品で楽天では買えない",
   "src": "https://www.sej.co.jp/cmp/ck2612/collabo/",
   "srcType": "partner",
-  "verifiedAt": "2026-12-21",
+  "verifiedAt": "2026-12-24",
   "rs": "2026-12-21T10:01",
   "rsv": [
    {
@@ -10550,7 +10552,7 @@
    "https://chiikawamarket.jp/collections/20261218",
    "https://nijimen.kusuguru.co.jp/topics/676632"
   ],
-  "verifiedAt": "2026-12-21",
+  "verifiedAt": "2026-12-24",
   "how": [
    "12/18(金)11時から、ちいかわマーケットで先行予約。12/25(金)発売・12/25以降に順次お届け"
   ],
@@ -10891,7 +10893,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-21",
+  "verifiedAt": "2026-12-24",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -11516,10 +11518,11 @@
     "t": "期間限定グリーティング（12/26〜1/13）が発表されました"
    }
   ],
-  "xpostNote": "2026-12-10 検索（ちいかわパーク グリーティング 12月26日 くりまんじゅう ラッコ シーサー 古本屋）。今回の公式ポストは見つからず／2026-12-14 再検索。一覧にある公式アカウントの今回の投稿は見つからず",
+  "xpostNote": "2026-12-10 検索（ちいかわパーク グリーティング 12月26日 くりまんじゅう ラッコ シーサー 古本屋）。今回の公式ポストは見つからず／2026-12-14 再検索。一覧にある公式アカウントの今回の投稿は見つからず／2026-12-24 採用：投稿日2026-12-09 12:03 JST（IDから計算）。ちいかわパーク公式の本文に「2026年12月26日(土)スタート」「くりまんじゅう、ラッコ、シーサー、古本屋が登場」「2027年1月13日(水)までの期間限定」とあり、この件の会場・期間と一致（検索結果で確認）",
   "autoAdded": true,
   "addedAt": "2026-12-09",
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-24",
+  "xpost": "https://x.com/chiikawa_parkjp/status/2130498642922614786"
  },
  {
   "id": "20261209-talking-custom-colors-key",
@@ -12151,7 +12154,7 @@
   "sp": "day",
   "e": "2026-12-25",
   "time": "",
-  "eNote": "数量限定（店舗により在庫切れあり）",
+  "eNote": "数量限定（店舗により在庫切れあり）・チキンの予約受付は終了",
   "place": "全国のセブン‐イレブン（店頭予約）",
   "area": "",
   "price": "対象のチキンを1回で税込2,500円以上（値引き前）購入で",
@@ -12163,16 +12166,22 @@
    "https://x.com/711SEJ/status/2130960720645026208",
    "https://report.iko-yo.net/articles/36410"
   ],
-  "verifiedAt": "2026-12-21",
+  "verifiedAt": "2026-12-24",
   "how": [
    "対象のチキンを一度に税込2,500円以上（値引き前・軽減税率なら税抜2,272円以上）買うと、ちいかわバーレルに入れて渡してもらえる",
-   "チキンの受け取りは12/19(土)〜12/25(金)。予約は店頭で、受け取り日の2日前まで",
+   "チキンの受け取りは12/19(土)〜12/25(金)。予約受付は終了（12/24確認・公式ページの表示）",
    "バーレルは数量限定で、在庫は店舗によって異なる"
   ],
   "note": "セブン‐イレブンのクリスマスチキンに、ちいかわデザインのバーレル（数量限定）が登場。",
   "autoAdded": true,
   "addedAt": "2026-12-14",
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-24",
+  "log": [
+   {
+    "d": "2026-12-24",
+    "t": "チキンの予約受付が終了しました"
+   }
+  ]
  },
  {
   "id": "20270101-parade-valentine-gamaguchi",

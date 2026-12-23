@@ -1,5 +1,16 @@
 [
  {
+  "id": "20261224-nikkei-asia-business",
+  "date": "2026-12-24",
+  "tag": "overseas",
+  "title": "ちいかわ人気、アジアの大企業も巻き込む",
+  "sum": "日経が、中国ではアリババ系企業と組んだ飲食店、韓国ではサムスン系テーマパークへの登場など、ちいかわがアジアで大手企業を動かし商機を広げていると報じた。",
+  "source": "日本経済新聞",
+  "src": "https://www.nikkei.com/article/DGXZQOGM163BI0W6A211C2000000/",
+  "itemId": "20261224-cn-bakery-shanghai",
+  "addedAt": "2026-12-24"
+ },
+ {
   "id": "20261223-park-valentine",
   "date": "2026-12-23",
   "tag": "event",
