@@ -1,5 +1,49 @@
 [
  {
+  "id": "20261224-xmas-market-chiikawaman-stop",
+  "date": "2026-12-24",
+  "tag": "event",
+  "title": "クリスマスマーケットの「ちいかわまん」が販売停止に",
+  "sum": "幕張のちいかわクリスマスマーケットで、ちいかわまんに異物（プラスチック片）が入っていたとの報告が1件あり、運営が販売を止めました。健康被害の申し出はないとのことです。",
+  "source": "GAME Watch",
+  "src": "https://game.watch.impress.co.jp/docs/news/2167607.html",
+  "itemId": "20261124-xmas-market",
+  "addedAt": "2026-12-24"
+ },
+ {
+  "id": "20261224-xmas-market-general-order",
+  "date": "2026-12-24",
+  "tag": "goods",
+  "title": "クリスマスマーケットのグッズ、12/26から誰でも受注",
+  "sum": "会場グッズ70種以上の受注販売が、ちいかわぽけっとグッズストアで12/26 11時〜1/10に。チケットがなくても注文でき、お届けは2027年6月ごろからです。",
+  "source": "インサイド",
+  "src": "https://inside-games.jp/article/2026/12/24/193257.html",
+  "itemId": "20261226-xmas-market-general-order",
+  "addedAt": "2026-12-24"
+ },
+ {
+  "id": "20261224-pus-kitasenju-marui",
+  "date": "2026-12-24",
+  "tag": "event",
+  "title": "北千住マルイで1/7からちいかわPOP UP STORE",
+  "sum": "北千住マルイ7Fの1010PARKで1/7〜1/20に開催。1/7〜1/11は入場整理券を配り、ちいプラやふわふわヘアバンドなどの新商品も並びます。",
+  "source": "にじめん",
+  "src": "https://nijimen.kusuguru.co.jp/articles/693102",
+  "itemId": "20270107-pus-kitasenju-marui",
+  "addedAt": "2026-12-24"
+ },
+ {
+  "id": "20261224-parade-tail-shushu",
+  "date": "2026-12-24",
+  "tag": "goods",
+  "title": "しっぽがシュシュに、マスコット付きのカプセルトイ",
+  "sum": "パレードから、ちいかわ・ハチワレ・うさぎ・モモンガ・あの子のしっぽをイメージしたシュシュ（全5種・1回500円）が12月下旬から順次登場します。",
+  "source": "インサイド",
+  "src": "https://inside-games.jp/article/2026/12/24/193270.html",
+  "itemId": "20261225-parade-tail-shushu",
+  "addedAt": "2026-12-24"
+ },
+ {
   "id": "20261224-nikkei-asia-business",
   "date": "2026-12-24",
   "tag": "overseas",
