@@ -1,5 +1,71 @@
 [
  {
+  "id": "20261225-anime-restart-0105",
+  "date": "2026-12-25",
+  "tag": "anime",
+  "title": "アニメちいかわ、1/5から新作の放送が再開",
+  "sum": "約3か月の再放送を経て、めざましテレビ内のアニメが1/5(火)から新しいエピソードに。初回は新年らしい甘酒・酒まんじゅうのお話で、火・金の放送が続きます。",
+  "source": "アニメ！アニメ！",
+  "src": "https://animeanime.jp/article/2026/12/25/105948.html",
+  "itemId": "",
+  "addedAt": "2026-12-25"
+ },
+ {
+  "id": "20261225-chiikawayaki-shisa-furuhonya",
+  "date": "2026-12-25",
+  "tag": "goods",
+  "title": "ちいかわ焼きにシーサーと古本屋が1/12から登場",
+  "sum": "シーサーは黒糖クリーム、古本屋はミルククリーム味で各350円。幕張・横浜・名古屋の3店で店ごとに決まった日に販売し、冬の限定味も2/28まで続きます。",
+  "source": "PR TIMES",
+  "src": "https://prtimes.jp/main/html/rd/p/000000030.000157539.html",
+  "itemId": "20270112-chiikawayaki-shisa-furuhonya",
+  "addedAt": "2026-12-25"
+ },
+ {
+  "id": "20261225-clinic-gpsbox-vol2",
+  "date": "2026-12-25",
+  "tag": "goods",
+  "title": "クリニックのナース姿フィギュア第2弾、1/8発売",
+  "sum": "うさぎ・モモンガ・ラッコ・古本屋の全4種で1個1,650円。ちいかわらんどやクリニック会場、ちいかわマーケット（11時〜）で1/8に発売されます。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/25/193327.html",
+  "itemId": "20270108-market-0108-lineup",
+  "addedAt": "2026-12-25"
+ },
+ {
+  "id": "20261225-mogumogu-kamakura-jan",
+  "date": "2026-12-25",
+  "tag": "event",
+  "title": "もぐもぐ本舗鎌倉店、1月末まで入店は抽選予約に",
+  "sum": "鎌倉店の入店予約制が1/31まで続くことに。1/12〜17分の抽選はLINEで12/28 18時〜12/31 18時に受け付け、その後も週ごとに申し込みがあります。",
+  "source": "ちいかわもぐもぐ本舗",
+  "src": "https://chiikawamogumogu.jp/2026/12/25/post-3024",
+  "itemId": "20261221-mogumogu-kamakura",
+  "addedAt": "2026-12-25"
+ },
+ {
+  "id": "20261225-hawaii-hiyake-plush",
+  "date": "2026-12-25",
+  "tag": "overseas",
+  "title": "日焼けしたちいかわたちのぬいぐるみがハワイ限定で",
+  "sum": "ちいかわ・ハチワレ・うさぎの日焼けぬいぐるみが、1/1からハワイの一部のABCストアで発売。クリップ付きの小さいサイズと約15cmの2サイズです。",
+  "source": "にじめん",
+  "src": "https://nijimen.kusuguru.co.jp/articles/693179",
+  "itemId": "20270101-hawaii-abc-hiyake-plush",
+  "addedAt": "2026-12-25"
+ },
+ {
+  "id": "20261225-workshop-higashiura",
+  "date": "2026-12-25",
+  "tag": "event",
+  "title": "イオンモール東浦で12/26・27にちいかわ工作体験",
+  "sum": "「ちいかわ わーくしょっぷのじかん」が開かれ、26日はビニペタ、27日はアートタオルの工作ができます。当日10時から整理券を配り、各日先着200名です。",
+  "source": "にじめん",
+  "src": "https://nijimen.kusuguru.co.jp/articles/693183",
+  "itemId": "20261226-workshop-aeon-higashiura",
+  "addedAt": "2026-12-25"
+ },
+ {
   "id": "20261224-xmas-market-chiikawaman-stop",
   "date": "2026-12-24",
   "tag": "event",
