@@ -10488,7 +10488,7 @@
   "q": "",
   "src": "https://www.aeon.jp/sc/ibaraki/event/event_e95633_as.html",
   "srcType": "partner",
-  "verifiedAt": "2026-12-12",
+  "verifiedAt": "2026-12-28",
   "how": [
    "館内のポイントで自分のスマートフォンを使ってスタンプを集める（キャラクターの近くのQRコードを読み取る）",
    "整理券の配布はなし",
@@ -10497,7 +10497,10 @@
   "note": "館内にかくれたちいかわたちを探すスマホのフォトスタンプラリー。",
   "autoAdded": true,
   "addedAt": "2026-12-04",
-  "updatedAt": "2026-12-04"
+  "updatedAt": "2026-12-04",
+  "srcs": [
+   "https://www.aeon.jp/sc/lp/joint-mall/2026eventnews/"
+  ]
  },
  {
   "id": "20261218-market-fukunokami-strap",
@@ -11212,7 +11215,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-08",
   "updatedAt": "2026-12-13",
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-28",
   "src": "https://yz-store.com/pages/9090-chiikawa",
   "srcType": "partner",
   "sp": "day",
@@ -11259,7 +11262,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-08",
   "updatedAt": "2026-12-13",
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-28",
   "src": "https://yz-store.com/pages/9090-chiikawa",
   "srcType": "partner",
   "sp": "day",
@@ -11306,7 +11309,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-08",
   "updatedAt": "2026-12-13",
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-28",
   "src": "https://yz-store.com/pages/9090-chiikawa",
   "srcType": "partner",
   "sp": "day",
@@ -11353,7 +11356,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-08",
   "updatedAt": "2026-12-08",
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-28",
   "src": "https://yz-store.com/pages/9090-chiikawa",
   "srcType": "partner",
   "sp": "day",
@@ -11384,7 +11387,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-08",
   "updatedAt": "2026-12-08",
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-28",
   "src": "https://yz-store.com/pages/9090-chiikawa",
   "srcType": "partner",
   "sp": "day",
@@ -13450,7 +13453,7 @@
   "srcs": [
    "https://chiikawapark-tokyo.jp/"
   ],
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-28",
   "org": {
    "name": "株式会社Juice",
    "url": "https://chiikawapark-tokyo.jp/",
@@ -14055,5 +14058,55 @@
   "autoAdded": true,
   "addedAt": "2026-12-27",
   "updatedAt": "2026-12-27"
+ },
+ {
+  "region": "cn",
+  "t": "9090×ちいかわ POP UP（上海・会場は後日発表）",
+  "cat": "event",
+  "s": "2027-01-09",
+  "sp": "day",
+  "e": "2027-02-14",
+  "time": "",
+  "eNote": "",
+  "place": "上海（会場は後日発表）",
+  "area": "上海",
+  "price": "",
+  "q": "",
+  "src": "https://yz-store.com/pages/9090-chiikawa",
+  "srcType": "partner",
+  "srcs": [
+   "https://matcha-jp.com/ko/27985"
+  ],
+  "verifiedAt": "2026-12-28",
+  "note": "9090×ちいかわ第2弾のPOP UPツアーの海外会場。会場は9090の公式ページで「後日発表」。海外のPOP UP限定でOGロゴTシャツを販売。都市名は報道で確認。",
+  "autoAdded": true,
+  "addedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "id": "20270109-cn-9090-chiikawa-shanghai"
+ },
+ {
+  "region": "kr",
+  "t": "9090×ちいかわ POP UP（ソウル・会場は後日発表）",
+  "cat": "event",
+  "s": "2027-01-27",
+  "sp": "day",
+  "e": "2027-01-31",
+  "time": "",
+  "eNote": "",
+  "place": "ソウル（会場は後日発表）",
+  "area": "ソウル",
+  "price": "",
+  "q": "",
+  "src": "https://yz-store.com/pages/9090-chiikawa",
+  "srcType": "partner",
+  "srcs": [
+   "https://matcha-jp.com/ko/27985"
+  ],
+  "verifiedAt": "2026-12-28",
+  "note": "9090×ちいかわ第2弾のPOP UPツアーの海外会場。会場は9090の公式ページで「後日発表」。海外のPOP UP限定でOGロゴTシャツを販売。都市名は報道で確認。",
+  "autoAdded": true,
+  "addedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "id": "20270127-kr-9090-chiikawa-seoul"
  }
 ]
