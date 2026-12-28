@@ -1,5 +1,27 @@
 [
  {
+  "id": "20261228-movie-1985oku",
+  "date": "2026-12-28",
+  "tag": "anime",
+  "title": "映画ちいかわ、興収198.5億円・1360万人に",
+  "sum": "公開157日で興行収入198.5億円、観客は約1360万人に。元日からは第13弾の特典「コマフィルム」の配布が始まり、200億円が近づいています。",
+  "source": "山陰中央新報",
+  "src": "https://sanin-chuo.co.jp/articles/-/1143303",
+  "itemId": "20270101-tokuten13",
+  "addedAt": "2026-12-28"
+ },
+ {
+  "id": "20261228-citen-resale",
+  "date": "2026-12-28",
+  "tag": "goods",
+  "title": "ちいかわ×CITENのコラボ6品、1/8に再販",
+  "sum": "ルームウェアやミラー付きポーチなど9月に出たCITENコラボ全6品が、1月8日12時からユナイテッドアローズの公式通販で再び販売されます。",
+  "source": "インサイド",
+  "src": "https://www.inside-games.jp/article/2026/12/28/193452.html",
+  "itemId": "20270108-citen-resale",
+  "addedAt": "2026-12-28"
+ },
+ {
   "id": "20261228-courrier-100-japanese",
   "date": "2026-12-28",
   "tag": "topic",

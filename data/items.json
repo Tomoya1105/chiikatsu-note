@@ -10980,7 +10980,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-28",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -11016,7 +11016,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-28",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -11560,7 +11560,7 @@
   "srcs": [
    "https://chiikawapark-tokyo.jp/"
   ],
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-28",
   "org": {
    "name": "株式会社Juice",
    "url": "https://chiikawapark-tokyo.jp/",
@@ -12268,7 +12268,7 @@
   "srcs": [
    "https://www.inside-games.jp/article/2026/12/14/192624.html"
   ],
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-28",
   "how": [
    "ゲームセンターなどのクレーンゲームの景品（プライズ）。①②は2027年1月ごろ、③は2月ごろから順次登場予定"
   ],
@@ -12820,7 +12820,7 @@
   "srcs": [
    "https://x.com/chiikawa_land/status/2133491885281087558"
   ],
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-28",
   "how": [
    "初売り日は店舗ごとに2027年1/1(金・祝)〜1/3(日)",
    "国内のちいかわらんどは初売り日から事前予約（LINE）による入店制限",
@@ -13560,7 +13560,7 @@
   "srcs": [
    "https://inside-games.jp/article/2026/12/24/193257.html"
   ],
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-28",
   "how": [
    "ちいかわぽけっとグッズストアで12/26(土)11:00〜2027/1/10(日)23:59に受付。入場チケットがなくても注文できる",
    "対象商品は各1個まで、ランダム商品は各8個まで",
@@ -13597,7 +13597,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p27/pus_ksjm/"
   ],
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-28",
   "how": [
    "1/7(木)〜1/11(月)は入場整理券を配布（混雑状況によりフリー入場に切り替えあり。詳細はちいかわPOP UP STORE公式X）",
    "関連商品の購入ごとにオリジナルステッカー1枚、税込2,200円以上で専用ショッパー1枚（1会計1枚まで・なくなり次第終了・カプセルトイは対象外）",
@@ -14141,6 +14141,33 @@
     "t": "1/15からの開催を追加しました"
    }
   ],
+  "autoAdded": true,
+  "addedAt": "2026-12-28",
+  "updatedAt": "2026-12-28"
+ },
+ {
+  "id": "20270108-citen-resale",
+  "region": "jp",
+  "t": "ちいかわ×CITEN スペシャルコレクション 再販（全6アイテム）",
+  "cat": "goods",
+  "s": "2027-01-08",
+  "sp": "day",
+  "e": null,
+  "time": "12:00〜",
+  "eNote": "",
+  "place": "ユナイテッドアローズ公式オンラインストア（一部商品はTalkingでも販売）",
+  "area": "",
+  "price": "サテンルームウェア・ベロアルームウェア 各8,910円、トートバッグ 2,530円、PCケース 2,970円、ミラー付きリップケースキーリング 2,530円、ミラー付きポーチ 2,970円",
+  "q": "",
+  "qNone": "ユナイテッドアローズ公式オンラインストア・Talkingでの販売で、楽天で同じ商品を特定できない",
+  "src": "https://www.inside-games.jp/article/2026/12/28/193452.html",
+  "srcType": "news",
+  "verifiedAt": "2026-12-28",
+  "how": [
+   "1/8(金) 12:00から、ユナイテッドアローズ公式オンラインストアで再販",
+   "一部の商品は同じ日にTalkingでも販売。店頭での販売はない"
+  ],
+  "note": "2026年9月に発売したコラボの再販。ユナイテッドアローズの公式ページ（store.united-arrows.co.jp）はこの環境から読めず、報道で確認。",
   "autoAdded": true,
   "addedAt": "2026-12-28",
   "updatedAt": "2026-12-28"
