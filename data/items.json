@@ -2636,7 +2636,7 @@
   "qNone": "くじ（店頭販売）",
   "src": "https://1kuji.com/products/chiikawa5",
   "srcType": "partner",
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-28",
   "note": "遊園地がテーマ。賞品のラインナップは後日発表。店舗によって発売時期が異なる場合あり（4/17から順次発売）。",
   "autoAdded": true,
   "addedAt": "2026-10-09",
@@ -8786,7 +8786,7 @@
   "srcs": [
    "https://www.kadokawa.co.jp/product/322609000541/"
   ],
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-28",
   "org": {
    "name": "株式会社KADOKAWA",
    "url": "https://www.kadokawa.co.jp/product/322609000541/",
@@ -10323,7 +10323,7 @@
    "https://www.chiikawamogumogu.jp/2026/12/21/post-2972",
    "https://www.chiikawamogumogu.jp/2026/12/21/post-2981"
   ],
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-28",
   "how": [
    "12/25〜2027/1/11は、入店にデジタルチケットの事前取得が必要（3店とも）",
    "チケットは来店日の前日20時から、ちいかわもぐもぐ本舗のLINE公式アカウントで先着順に配布",
@@ -10402,7 +10402,7 @@
   "qNone": "コンビニの予約商品で楽天では買えない",
   "src": "https://www.sej.co.jp/cmp/ck2612/collabo/",
   "srcType": "partner",
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-28",
   "rs": "2026-12-21T10:01",
   "rsv": [
    {
@@ -10944,7 +10944,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-28",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -11887,7 +11887,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/kawagoe/"
   ],
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-28",
   "how": [
    "会期中は入場整理券を配布（混雑状況によりフリー入場に切り替えあり。詳細はちいかわPOP UP STORE公式X）",
    "ちいかわ寿司グッズ2,200円（税込）ごとに「お皿みたいなトレーディングカード」（全8種ランダム）を1枚。なくなり次第終了",
@@ -11924,7 +11924,7 @@
    "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/kyoto_tk/",
    "https://chiikawa-info.jp/p26/pus_ktsc/"
   ],
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-28",
   "how": [
    "入場整理券を配布（混雑状況によりフリー入場に切り替えあり。詳細はちいかわPOP UP STORE公式X）"
   ],
@@ -14108,5 +14108,41 @@
   "addedAt": "2026-12-28",
   "updatedAt": "2026-12-28",
   "id": "20270127-kr-9090-chiikawa-seoul"
+ },
+ {
+  "id": "20270115-pus-kochi-tsutaya",
+  "region": "jp",
+  "t": "ちいかわPOP UP STORE＠高知 蔦屋書店",
+  "cat": "event",
+  "s": "2027-01-15",
+  "sp": "day",
+  "e": "2027-01-26",
+  "time": "10:00〜22:00（最終日は18:00まで）",
+  "eNote": "",
+  "place": "高知 蔦屋書店 1F 中央広場（高知県高知市）",
+  "area": "高知",
+  "price": "",
+  "src": "https://chiikawa-info.jp/p27/pus_kcts/index.html",
+  "srcType": "official",
+  "srcs": [
+   "https://nijimen.kusuguru.co.jp/articles/693149"
+  ],
+  "verifiedAt": "2026-12-28",
+  "how": [
+   "1/15(金)〜1/17(日)は入場整理券を配布（混雑状況によりフリー入場に切り替えあり）",
+   "関連商品の購入ごとにオリジナルステッカー1枚、税込2,200円以上で専用ショッパー1枚（1会計1枚まで・なくなり次第終了・カプセルトイは対象外）",
+   "ふわふわヘアバンド（各1会計1点まで）・トレーディングおかおポーチ（1会計8点まで）を初日から取り扱い"
+  ],
+  "note": "会場と会期はちいかわインフォの告知ページの題名と記事で一致（告知ページの本文は読み込めず）。",
+  "xpostNote": "2026-12-28 検索（chiikawa_popup 高知 蔦屋書店）。今回の回の公式の告知は見つからず（2026年5月の回の投稿のみ）",
+  "log": [
+   {
+    "d": "2026-12-28",
+    "t": "1/15からの開催を追加しました"
+   }
+  ],
+  "autoAdded": true,
+  "addedAt": "2026-12-28",
+  "updatedAt": "2026-12-28"
  }
 ]
