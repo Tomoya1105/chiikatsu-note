@@ -11116,7 +11116,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-08",
   "updatedAt": "2026-12-26",
-  "verifiedAt": "2026-12-26",
+  "verifiedAt": "2026-12-30",
   "src": "https://yz-store.com/pages/9090-chiikawa",
   "srcType": "partner",
   "sp": "day",
@@ -11161,7 +11161,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-08",
   "updatedAt": "2026-12-26",
-  "verifiedAt": "2026-12-26",
+  "verifiedAt": "2026-12-30",
   "src": "https://yz-store.com/pages/9090-chiikawa",
   "srcType": "partner",
   "sp": "day",
@@ -12313,7 +12313,7 @@
   "srcs": [
    "https://chiikawamarket.jp/products/4571609413806-01"
   ],
-  "verifiedAt": "2026-12-25",
+  "verifiedAt": "2026-12-30",
   "how": [
    "ちいかわマーケットで数量限定の予約販売（受注生産ではなく、数に限りあり）",
    "2027年4月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）",
@@ -12719,7 +12719,7 @@
   "q": "",
   "src": "https://www.sej.co.jp/cmp/ck2612/",
   "srcType": "partner",
-  "verifiedAt": "2026-12-26",
+  "verifiedAt": "2026-12-30",
   "how": [
    "店内のQRコードを読み取ってちいかわのスタンプ（全4種）を集める",
    "スタンプ2個で限定デザインのスマホ壁紙、4個でおみくじ",
@@ -13078,7 +13078,7 @@
   "srcs": [
    "https://www.inside-games.jp/article/2026/12/22/193128.html"
   ],
-  "verifiedAt": "2026-12-26",
+  "verifiedAt": "2026-12-30",
   "how": [
    "ちいかわマーケットで1会計8,800円（税込）以上買うと1個（送料は含まない）",
    "予約商品・商品名に対象外とある商品・eギフトは対象外。国内のみ",
@@ -13175,7 +13175,7 @@
   "srcs": [
    "https://www.toonippo.co.jp/articles/-/2429790"
   ],
-  "verifiedAt": "2026-12-26",
+  "verifiedAt": "2026-12-30",
   "how": [
    "鑑賞1回につき1人1つ、シアター入場時に配布（入場前・退場後の配布はなし）",
    "劇場ごとに数量限定で、なくなり次第終了",
@@ -13868,7 +13868,7 @@
   "q": "",
   "src": "https://news.yahoo.co.jp/articles/f9d60f38535823c28463e50a766796adcda40987",
   "srcType": "news",
-  "verifiedAt": "2026-12-26",
+  "verifiedAt": "2026-12-30",
   "how": [
    "1/15〜1/17は入場整理券を配布（徳島新聞の記事）",
    "グッズを買った人にPOP UP限定のステッカー",
@@ -13902,7 +13902,7 @@
   "q": "",
   "src": "https://nijimen.kusuguru.co.jp/articles/693197",
   "srcType": "news",
-  "verifiedAt": "2026-12-26",
+  "verifiedAt": "2026-12-30",
   "how": [
    "撮影会の参加券は当日9:00からグランドームで先着順に配布",
    "ARラリーは先着300名",
@@ -14254,6 +14254,35 @@
    "見面会のチケットには特典が4点つきます（数量限定）"
   ],
   "note": "香港の配給・羚邦（Medialink）の発表（公式はInstagramのみ）を報じた記事で確認。原文：見面會（Hi-Bye）。",
+  "autoAdded": true,
+  "addedAt": "2026-12-30",
+  "updatedAt": "2026-12-30"
+ },
+ {
+  "id": "20270101-parade-beads-light-2",
+  "region": "jp",
+  "t": "ちいかわ ビーズライト②（プライズ）うさぎ・モモンガ",
+  "cat": "goods",
+  "s": "2027-01-01",
+  "sp": "month",
+  "e": null,
+  "time": "",
+  "eNote": "",
+  "place": "全国のアミューズメント施設（パレードのプライズ）",
+  "area": "",
+  "price": "",
+  "q": "",
+  "qNone": "プライズ（ゲームセンターの景品）",
+  "src": "https://x.com/parade_prize/status/2138107824219808143",
+  "srcType": "partner",
+  "srcs": [
+   "https://nijimen.kusuguru.co.jp/articles/693533"
+  ],
+  "verifiedAt": "2026-12-30",
+  "how": [
+   "ゲームセンターなどのクレーンゲームの景品（プライズ）。2027年1月に登場予定で、詳しい日程は後日発表"
+  ],
+  "note": "つぶつぶの質感のビーズライト。点灯するとうさぎ・モモンガが黄色い光をまとう。パレード プライズ公式Xで予告。",
   "autoAdded": true,
   "addedAt": "2026-12-30",
   "updatedAt": "2026-12-30"
