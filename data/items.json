@@ -10403,7 +10403,7 @@
   "qNone": "コンビニの予約商品で楽天では買えない",
   "src": "https://www.sej.co.jp/cmp/ck2612/collabo/",
   "srcType": "partner",
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2026-12-31",
   "rs": "2026-12-21T10:01",
   "rsv": [
    {
@@ -10744,7 +10744,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-05",
   "updatedAt": "2026-12-05",
-  "verifiedAt": "2026-12-27",
+  "verifiedAt": "2026-12-31",
   "id": "20261218-pus-aeon-shinrifu",
   "t": "ちいかわPOP UP STORE＠イオンモール新利府",
   "s": "2026-12-18",
@@ -10959,7 +10959,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2026-12-31",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -11902,7 +11902,7 @@
   "srcs": [
    "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/kawagoe/"
   ],
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2026-12-31",
   "how": [
    "会期中は入場整理券を配布（混雑状況によりフリー入場に切り替えあり。詳細はちいかわPOP UP STORE公式X）",
    "ちいかわ寿司グッズ2,200円（税込）ごとに「お皿みたいなトレーディングカード」（全8種ランダム）を1枚。なくなり次第終了",
@@ -13160,7 +13160,7 @@
   "qNone": "ちいかわ以外のキャラクターも入ったムックで、楽天の検索語で1つに決められない（楽天ブックスの商品ページ未確認）",
   "src": "https://prtimes.jp/main/html/rd/p/000009737.000002535.html",
   "srcType": "press",
-  "verifiedAt": "2026-12-27",
+  "verifiedAt": "2026-12-31",
   "how": [
    "12/18から予約受付中。全国の書店・オンライン書店で発売",
    "付録のシールとキットで、めじるしキーホルダーを7個作れます"
@@ -13199,7 +13199,7 @@
   "autoAdded": true,
   "addedAt": "2026-12-22",
   "updatedAt": "2026-12-22",
-  "xpostNote": "2026-12-31 再検索（chiikawa_movie 入場者特典 第13弾 コマフィルム 1月1日）。第13弾を告知した公式の投稿は検索に出ず／2026-12-24 検索（chiikawa_movie 入場者特典 第13弾 コマフィルム）。投稿のURLを確かめられず未登録／2026-12-27 再検索（chiikawa_movie 入場者特典 第13弾 コマフィルム 1月1日）。第13弾の告知ポストのURLは検索に出ず"
+  "xpostNote": "2026-12-31 再検索（chiikawa_movie 入場者特典 第13弾 コマフィルム 1月1日）。第13弾を告知した公式の投稿は検索に出ず／2026-12-24 検索（chiikawa_movie 入場者特典 第13弾 コマフィルム）。投稿のURLを確かめられず未登録／2026-12-27 再検索（chiikawa_movie 入場者特典 第13弾 コマフィルム 1月1日）。第13弾の告知ポストのURLは検索に出ず／2026-12-31 再検索（chiikawa_movie 入場者特典 第13弾 コマフィルム）。第13弾の告知ポストのURLは検索に出ず"
  },
  {
   "id": "20270123-tokuten14",
@@ -13310,7 +13310,7 @@
   "srcs": [
    "https://www.toonippo.co.jp/articles/-/2429790"
   ],
-  "verifiedAt": "2026-12-27",
+  "verifiedAt": "2026-12-31",
   "how": [
    "鑑賞1回につき1人1つ、シアター入場時に配布（入場前・退場後の配布はなし）",
    "劇場ごとに数量限定で、なくなり次第終了",
@@ -13796,7 +13796,8 @@
     "d": "2026-12-25",
     "t": "1/2・1/3の開催を追加しました"
    }
-  ]
+  ],
+  "xpostNote": "2026-12-31 検索（chiikawa_kouhou ゆめタウン山口 撮影会）。今回の回の公式の投稿は見つからず"
  },
  {
   "region": "jp",
@@ -14072,7 +14073,7 @@
   "qNone": "期間限定ショップ（店頭販売）",
   "src": "https://x.com/Juice_inc_/status/2133869176863473861",
   "srcType": "partner",
-  "verifiedAt": "2026-12-27",
+  "verifiedAt": "2026-12-31",
   "note": "グレイ・パーカー・サービス（GPSBOX・Kiramekko など）の期間限定ショップ。ちいかわのほか mofusand などのグッズも並びます。",
   "autoAdded": true,
   "addedAt": "2026-12-27",
@@ -14181,7 +14182,7 @@
   "qNone": "ユナイテッドアローズ公式オンラインストア・Talkingでの販売で、楽天で同じ商品を特定できない",
   "src": "https://www.inside-games.jp/article/2026/12/28/193452.html",
   "srcType": "news",
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2026-12-31",
   "how": [
    "1/8(金) 12:00から、ユナイテッドアローズ公式オンラインストアで再販",
    "一部の商品は同じ日にTalkingでも販売。店頭での販売はない"
@@ -14189,7 +14190,11 @@
   "note": "2026年9月に発売したコラボの再販。ユナイテッドアローズの公式ページ（store.united-arrows.co.jp）はこの環境から読めず、報道で確認。",
   "autoAdded": true,
   "addedAt": "2026-12-28",
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-28",
+  "srcs": [
+   "https://x.com/CITEN_OFFICIAL/status/2137354589980778757"
+  ],
+  "xpostNote": "2026-12-31 検索（chiikawa_kouhou CITEN 再販 1月8日）。CITEN公式（一覧にないアカウント）の投稿のみで、公式のリポストは確かめられず"
  },
  {
   "id": "20270225-gourmandise-charge-dock",
