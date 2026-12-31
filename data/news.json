@@ -1,5 +1,27 @@
 [
  {
+  "id": "20270101-chiipoke-shinshun2027",
+  "date": "2027-01-01",
+  "tag": "topic",
+  "title": "ちいぽけで新春2027イベント、みくじ企画も",
+  "sum": "アプリ『ちいかわぽけっと』で1/1から1/29まで新春イベント。6キャラの新春衣装が登場し、1/5までは公式Xで「ちいぽけみくじ2027」の投稿キャンペーンも行われます。",
+  "source": "PASH! PLUS",
+  "src": "https://pashplus.jp/game_app/509800",
+  "itemId": "",
+  "addedAt": "2027-01-01"
+ },
+ {
+  "id": "20261231-kohaku-sp-stage-done",
+  "date": "2026-12-31",
+  "tag": "anime",
+  "title": "紅白でちいかわSPステージ、4曲を披露",
+  "sum": "大みそかの紅白歌合戦で「ちいかわ紅白SPステージ」があり、「島のうた」「うさぎラップ」など4曲を披露。終わりにはナガノさんの描きおろしイラストも映されました。",
+  "source": "アニメ！アニメ！",
+  "src": "https://animeanime.jp/article/2026/12/31/106103.html",
+  "itemId": "",
+  "addedAt": "2027-01-01"
+ },
+ {
   "id": "20261231-kohaku-timetable-19ji",
   "date": "2026-12-31",
   "tag": "topic",
@@ -75,6 +97,17 @@
   "src": "https://nijimen.kusuguru.co.jp/articles/693533",
   "itemId": "20270101-parade-beads-light-2",
   "addedAt": "2026-12-30"
+ },
+ {
+  "id": "20261229-tw-sushi-huashan",
+  "date": "2026-12-29",
+  "tag": "overseas",
+  "title": "台北・華山にちいかわ寿司のPOP UPが再び",
+  "sum": "主催の0% TAIPEIによると、「ちいかわ寿司」のPOP UPが1/15〜2/14に台北の華山1914で開かれます。商品や入場方法は後日発表の予定です。",
+  "source": "NOWnews",
+  "src": "https://www.nownews.com/news/6904449",
+  "itemId": "20270115-tw-sushi-huashan",
+  "addedAt": "2027-01-01"
  },
  {
   "id": "20261229-chiikawababy-big-blanket",

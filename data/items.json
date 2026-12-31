@@ -10324,7 +10324,7 @@
    "https://www.chiikawamogumogu.jp/2026/12/21/post-2972",
    "https://www.chiikawamogumogu.jp/2026/12/21/post-2981"
   ],
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2027-01-01",
   "how": [
    "12/25〜2027/1/11は、入店にデジタルチケットの事前取得が必要（3店とも）",
    "チケットは来店日の前日20時から、ちいかわもぐもぐ本舗のLINE公式アカウントで先着順に配布",
@@ -10995,7 +10995,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2027-01-01",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -11031,7 +11031,7 @@
    "https://chiikawa-pocket-goods-store.com/",
    "https://jp.chiikawa-pocket.com/ja/"
   ],
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2027-01-01",
   "org": {
    "name": "株式会社アプリボット",
    "url": "https://jp.chiikawa-pocket.com/ja/",
@@ -11575,7 +11575,7 @@
   "srcs": [
    "https://chiikawapark-tokyo.jp/"
   ],
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2027-01-01",
   "org": {
    "name": "株式会社Juice",
    "url": "https://chiikawapark-tokyo.jp/",
@@ -11939,7 +11939,7 @@
    "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/kyoto_tk/",
    "https://chiikawa-info.jp/p26/pus_ktsc/"
   ],
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2027-01-01",
   "how": [
    "入場整理券を配布（混雑状況によりフリー入場に切り替えあり。詳細はちいかわPOP UP STORE公式X）"
   ],
@@ -12283,7 +12283,7 @@
   "srcs": [
    "https://www.inside-games.jp/article/2026/12/14/192624.html"
   ],
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2027-01-01",
   "how": [
    "ゲームセンターなどのクレーンゲームの景品（プライズ）。①②は2027年1月ごろ、③は2月ごろから順次登場予定"
   ],
@@ -13576,7 +13576,7 @@
   "srcs": [
    "https://inside-games.jp/article/2026/12/24/193257.html"
   ],
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2027-01-01",
   "how": [
    "ちいかわぽけっとグッズストアで12/26(土)11:00〜2027/1/10(日)23:59に受付。入場チケットがなくても注文できる",
    "対象商品は各1個まで、ランダム商品は各8個まで",
@@ -14305,5 +14305,36 @@
   "autoAdded": true,
   "addedAt": "2026-12-30",
   "updatedAt": "2026-12-30"
+ },
+ {
+  "id": "20270115-tw-sushi-huashan",
+  "region": "tw",
+  "t": "むちゃうま!!ちいかわ寿司 POP UP STORE（台北・華山1914）",
+  "cat": "event",
+  "s": "2027-01-15",
+  "sp": "day",
+  "e": "2027-02-14",
+  "time": "11:00〜21:00（2/5は休み・報道）",
+  "eNote": "",
+  "place": "台北・華山1914文化創意產業園區 中2館",
+  "area": "台北",
+  "price": "",
+  "q": "",
+  "src": "https://www.nownews.com/news/6904449",
+  "srcType": "news",
+  "verifiedAt": "2027-01-01",
+  "how": [
+   "2/5（旧暦の大みそか）は休み。商品・価格・特典・入場方法は主催者（0% TAIPEI）が後日発表（報道）"
+  ],
+  "note": "台北・華山で2025年にも開かれた「ちいかわ寿司」のPOP UPが再び開かれる。原文：超好吃!!Chiikawa壽司 POP UP STORE。公式サイト（ちいかわインフォ）が読めないため報道で確認。",
+  "log": [
+   {
+    "d": "2027-01-01",
+    "t": "1/15〜2/14の開催を追加しました（報道）"
+   }
+  ],
+  "autoAdded": true,
+  "addedAt": "2027-01-01",
+  "updatedAt": "2027-01-01"
  }
 ]
